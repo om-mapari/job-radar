@@ -115,8 +115,7 @@ tracked_companies:
     careers_url: "https://careers.cred.club/openings"
     api: "https://api.lever.co/v0/postings/cred?mode=json"
   - name: "PhonePe"
-    careers_url: "https://www.phonepe.com/careers/job-openings/?department=engineering"
-    api: "https://boards-api.greenhouse.io/v1/boards/phonepe/jobs"
+    careers_url: "https://jobs.smartrecruiters.com/PHONEPELIMITED"
   - name: "Meesho"
     careers_url: "https://jobs.lever.co/meesho"
     api: "https://api.lever.co/v0/postings/meesho?mode=json"
@@ -137,8 +136,9 @@ tracked_companies:
     careers_url: "https://job-boards.greenhouse.io/coinbase"
     api: "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
   - name: "Postman"
-    careers_url: "https://job-boards.greenhouse.io/postman"
-    api: "https://boards-api.greenhouse.io/v1/boards/postman/jobs"
+    careers_url: "https://www.postman.com/company/careers/open-positions/"
+    enabled: false
+    notes: "Its Greenhouse board no longer exists (404). The current job board could not be found."
   - name: "Setu (Pine Labs)"
     careers_url: "https://setu.co/careers/"
     enabled: false
