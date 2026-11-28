@@ -1,0 +1,23 @@
+{
+  "name": "job-radar",
+  "version": "0.1.0",
+  "description": "Scheduled, script-only check for new openings at a list of tracked companies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "scan": "node scan.mjs",
+    "baseline": "node scan.mjs --baseline",
+    "validate": "node validate-config.mjs",
+    "providers": "node list-providers.mjs",
+    "sync": "node sync/sync-providers.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^5.3.0",
+    "undici": "^7.30.1"
+  }
+}

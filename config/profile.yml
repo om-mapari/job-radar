@@ -1,0 +1,7 @@
+# Read by a few providers (gupy, jobbankca, jobscz, mycareersfuture) as a fallback when a
+# portals.yml entry for that provider has no `keywords:` of its own.
+# Keep it in step with title_filter.positive in portals.yml.
+target_roles:
+  primary:
+    - engineer
+    - developer

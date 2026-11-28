@@ -1,0 +1,12 @@
+Third-party notices
+===================
+
+The files under `providers/`, `lib/`, and the root-level support files listed
+in `sync/manifest.json` were copied from an MIT-licensed open-source project.
+They are used under the MIT License, reproduced in full in `LICENSE`, which
+keeps the original copyright notice as that license requires:
+
+  Copyright (c) 2026 Santiago Fernández de Valderrama
+
+The npm dependency `js-yaml` is MIT-licensed (Copyright (C) 2011-2015 by
+Vitaly Puzrin) and is installed from the npm registry, not vendored.

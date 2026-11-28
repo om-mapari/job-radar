@@ -1,0 +1,595 @@
+# job-radar configuration. Public repo: everything in this file is visible.
+#
+# title_filter: a posting is kept when its title matches ANY positive entry and NO negative entry.
+#   - Matching ignores case and accents and is a substring match, except that a 2-3 letter entry
+#     ("AI", "SRE") must be a whole word.
+#   - "word:Intern" matches the whole word only; "stem:agent" must start a word.
+#   - "backend + senior" in positive means both terms must appear.
+#
+# location_filter (optional): allow / block lists matched against the posting's location.
+#   A posting with no location is kept. "allow" wins over "block".
+#
+# tracked_companies: one entry per company.
+#   name         label shown in the report (required, unique)
+#   careers_url  the company's public careers page, used to pick the provider
+#   provider     optional: force a provider id (run `npm run providers -- --list` for the ids)
+#   api          optional: the provider's API URL when careers_url is not enough
+#   enabled      optional: false skips the company
+#   title_filter optional: per-company positive/negative lists that replace the global ones
+#
+# settings (all optional):
+#   concurrency              companies fetched at once (default 6)
+#   company_timeout_seconds  give up on one company after this long (default 120)
+#   close_after_missed_runs  runs a posting must be missing before it counts as closed (default 2)
+#   keep_closed_days         days a closed posting stays under "Recently closed" (default 7)
+#   new_window_days          days a posting stays under "New" (default 7)
+
+title_filter:
+  positive:
+    - "DevOps"
+    - "Cloud Engineer"
+    - "Platform Engineer"
+    - "Site Reliability"
+    - "SRE"
+    - "Infrastructure Engineer"
+    - "Cloud Architect"
+    - "Solutions Architect"
+    - "DevSecOps"
+    - "MLOps"
+    - "DataOps"
+    - "AWS Engineer"
+    - "AWS Architect"
+    - "Cloud Operations"
+    - "AI Engineer"
+    - "Applied AI"
+    - "AI Infrastructure"
+    - "LLMOps"
+    - "GenAI"
+    - "AI Platform"
+    - "Backend Engineer"
+    - "Software Engineer"
+    - "Full Stack Engineer"
+    - "Founding Engineer"
+  negative:
+    - "Junior"
+    - "word:Intern"
+    - "word:Interns"
+    - "Internship"
+    - "iOS"
+    - "Android"
+    - "PHP"
+    - "Ruby"
+    - "Embedded"
+    - "Firmware"
+    - "FPGA"
+    - "Blockchain"
+    - "Web3"
+    - "Crypto"
+    - "SAP "
+    - "Mainframe"
+    - "COBOL"
+    - "Salesforce Admin"
+    - "QA Engineer"
+    - "Manual Tester"
+
+location_filter:
+  allow:
+    - "India"
+    - "Bangalore"
+    - "Bengaluru"
+    - "Pune"
+    - "Mumbai"
+    - "Hyderabad"
+    - "Chennai"
+    - "Delhi"
+    - "Gurugram"
+    - "Noida"
+    - "Remote"
+    - "Remote India"
+    - "Hybrid"
+  block:
+    - "United States"
+    - "United Kingdom"
+    - "Germany"
+    - "France"
+    - "Canada"
+    - "Australia"
+    - "Singapore"
+    - "Dubai"
+    - "UAE"
+
+tracked_companies:
+  - name: "Atlassian"
+    careers_url: "https://www.atlassian.com/company/careers/all-jobs"
+  - name: "Freshworks"
+    careers_url: "https://careers.smartrecruiters.com/Freshworks/gtm"
+    api: "https://api.smartrecruiters.com/v1/companies/Freshworks/postings"
+  - name: "Razorpay"
+    careers_url: "https://razorpay.com/jobs/"
+    api: "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs"
+  - name: "Zepto"
+    careers_url: "https://zepto.talentrecruit.com/career-page"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "CRED"
+    careers_url: "https://careers.cred.club/openings"
+    api: "https://api.lever.co/v0/postings/cred?mode=json"
+  - name: "PhonePe"
+    careers_url: "https://www.phonepe.com/careers/job-openings/?department=engineering"
+    api: "https://boards-api.greenhouse.io/v1/boards/phonepe/jobs"
+  - name: "Meesho"
+    careers_url: "https://jobs.lever.co/meesho"
+    api: "https://api.lever.co/v0/postings/meesho?mode=json"
+  - name: "Swiggy"
+    careers_url: "https://careers.swiggy.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Groww"
+    careers_url: "https://groww.in/careers"
+    api: "https://boards-api.greenhouse.io/v1/boards/groww/jobs"
+  - name: "Navi Technologies"
+    careers_url: "https://navi.turbohire.co/dashboardv2?orgId=3e818601-0baa-429c-b6f8-4b21903ae0e6&type=0"
+  - name: "Walmart Global Tech India"
+    careers_url: "https://tech.walmart.com/content/walmart-global-tech/en_us/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Coinbase India"
+    careers_url: "https://job-boards.greenhouse.io/coinbase"
+    api: "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
+  - name: "Postman"
+    careers_url: "https://job-boards.greenhouse.io/postman"
+    api: "https://boards-api.greenhouse.io/v1/boards/postman/jobs"
+  - name: "Setu (Pine Labs)"
+    careers_url: "https://setu.co/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Amazon"
+    careers_url: "https://www.amazon.jobs/en/"
+  - name: "Optum"
+    careers_url: "https://www.optum.in/about/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Microsoft"
+    careers_url: "https://careers.microsoft.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "NetApp"
+    careers_url: "https://careers.netapp.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Five9"
+    careers_url: "https://www.five9.com/about/careers"
+    api: "https://boards-api.greenhouse.io/v1/boards/five9/jobs"
+  - name: "Oracle"
+    careers_url: "https://www.oracle.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Booking Holdings"
+    careers_url: "https://careers.booking.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "eBay"
+    careers_url: "https://jobs.ebayinc.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Workday"
+    careers_url: "https://workday.wd5.myworkdayjobs.com/Workday"
+  - name: "Salesforce"
+    careers_url: "https://www.salesforce.com/in/company/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "QRT"
+    careers_url: "https://www.qube-rt.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Cisco"
+    careers_url: "https://www.cisco.com/c/en/us/about/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "CoinDCX"
+    careers_url: "https://careers.coindcx.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Rippling"
+    careers_url: "https://www.rippling.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Sprinklr"
+    careers_url: "https://www.sprinklr.com/careers/find-your-team/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "HighRadius"
+    careers_url: "https://www.highradius.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Omnissa"
+    careers_url: "https://www.omnissa.com/careers/jobs/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "JPMorgan Chase"
+    careers_url: "https://careers.jpmorgan.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Walmart"
+    careers_url: "https://tech.walmart.com/content/walmart-global-tech/en_us/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Keka HR"
+    careers_url: "https://www.keka.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "IDFC First Bank"
+    careers_url: "https://careers.idfcfirstbank.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Arcana.io"
+    careers_url: "https://boards.greenhouse.io/arcanaanalytics"
+  - name: "Synopsys"
+    careers_url: "https://careers.synopsys.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Sigmoid"
+    careers_url: "https://www.sigmoid.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Citi"
+    careers_url: "https://careers.citigroup.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Piramal"
+    careers_url: "https://www.piramal.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Blinkit"
+    careers_url: "https://blinkit.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Adyen"
+    careers_url: "https://careers.adyen.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "DocuSign"
+    careers_url: "https://careers.docusign.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Mercans"
+    careers_url: "https://www.mercans.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Goldman Sachs"
+    careers_url: "https://www.goldmansachs.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Teradata"
+    careers_url: "https://careers.teradata.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Kotak Mahindra Bank"
+    careers_url: "https://www.kotak.com/en/about-us/careers/tech-jobs.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "SentinelOne"
+    careers_url: "https://www.sentinelone.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Licious"
+    careers_url: "https://www.licious.in/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "MoEngage"
+    careers_url: "https://www.moengage.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Wells Fargo"
+    careers_url: "https://www.wellsfargojobs.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Slice"
+    careers_url: "https://sliceit.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Google"
+    careers_url: "https://careers.google.com"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "JFrog"
+    careers_url: "https://job-boards.greenhouse.io/jfrog"
+    api: "https://boards-api.greenhouse.io/v1/boards/jfrog/jobs"
+  - name: "Marvell"
+    careers_url: "https://www.marvell.com/company/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Arcesium"
+    careers_url: "https://www.arcesium.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "SingleStore"
+    careers_url: "https://job-boards.greenhouse.io/singlestore"
+    api: "https://boards-api.greenhouse.io/v1/boards/singlestore/jobs"
+  - name: "Cloudera"
+    careers_url: "https://cloudera.wd5.myworkdayjobs.com/External_Career"
+  - name: "Sixt"
+    careers_url: "https://www.sixt.jobs/in/corporate-functions"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Adobe"
+    careers_url: "https://www.adobe.com/careers.html"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Airbnb"
+    careers_url: "https://careers.airbnb.com/"
+    api: "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs"
+  - name: "Apple"
+    careers_url: "https://www.apple.com/jobs/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Arista Networks"
+    careers_url: "https://www.arista.com/en/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Bloomberg"
+    careers_url: "https://www.bloomberg.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "ByteDance"
+    careers_url: "https://bytedance.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Calendly"
+    careers_url: "https://calendly.com/pages/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Canva"
+    careers_url: "https://www.canva.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Cashfree"
+    careers_url: "https://www.cashfree.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Celigo"
+    careers_url: "https://www.celigo.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Celonis"
+    careers_url: "https://www.celonis.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Cloudflare"
+    careers_url: "https://www.cloudflare.com/careers/"
+    api: "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
+  - name: "Cockroach Labs"
+    careers_url: "https://www.cockroachlabs.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Cohesity"
+    careers_url: "https://www.cohesity.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Coinswitch Kuber"
+    careers_url: "https://recruiterflow.com/coinswitch/jobs"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Confluent"
+    careers_url: "https://careers.confluent.io/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Crowdstrike"
+    careers_url: "https://www.crowdstrike.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Databricks"
+    careers_url: "https://databricks.com/company/careers"
+    api: "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
+  - name: "Datadog"
+    careers_url: "https://careers.datadoghq.com/all-jobs"
+    api: "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
+  - name: "DE Shaw"
+    careers_url: "https://www.deshaw.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "DigitalOcean"
+    careers_url: "https://www.digitalocean.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "DoorDash"
+    careers_url: "https://careers.doordash.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Dream11"
+    careers_url: "https://www.dreamsports.group/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Dropbox"
+    careers_url: "https://www.dropbox.jobs/en/jobs/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Druva"
+    careers_url: "https://www.druva.com/about/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Expedia"
+    careers_url: "https://careers.expediagroup.com/jobs/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Figma"
+    careers_url: "https://www.figma.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Flexport"
+    careers_url: "https://www.flexport.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Flipkart"
+    careers_url: "https://www.flipkartcareers.com/#!/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "GitHub"
+    careers_url: "https://github.com/about/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "GitLab"
+    careers_url: "https://about.gitlab.com/jobs/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "GoDaddy"
+    careers_url: "https://careers.godaddy.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Gojek"
+    careers_url: "https://www.gojek.io/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Grab"
+    careers_url: "https://grab.careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Harness"
+    careers_url: "https://www.harness.io/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "HashiCorp"
+    careers_url: "https://www.ibm.com/careers/search?q=hashicorp"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Hotstar"
+    careers_url: "https://careers.hotstar.com/jobs"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "IBM"
+    careers_url: "https://www.ibm.com/employment/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "InMobi"
+    careers_url: "https://www.inmobi.com/company/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Intuit"
+    careers_url: "https://careers.intuit.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Makemytrip"
+    careers_url: "https://careers.makemytrip.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "MindTickle"
+    careers_url: "https://www.mindtickle.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "MongoDB"
+    careers_url: "https://www.mongodb.com/careers"
+    api: "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs"
+  - name: "Myntra"
+    careers_url: "https://careers.myntra.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Netflix"
+    careers_url: "https://jobs.netflix.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Nutanix"
+    careers_url: "https://www.nutanix.com/company/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Nvidia"
+    careers_url: "https://www.nvidia.com/en-us/about-nvidia/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Okta"
+    careers_url: "https://www.okta.com/company/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "OpenText"
+    careers_url: "https://careers.opentext.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Palo Alto Networks"
+    careers_url: "https://www.paloaltonetworks.com/company/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Paytm"
+    careers_url: "https://paytm.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "PayPal"
+    careers_url: "https://www.paypal.com/in/webapps/mpp/jobs"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "PayU"
+    careers_url: "https://www.payu.in/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Pine Labs"
+    careers_url: "https://www.pinelabs.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Publicis Sapient"
+    careers_url: "https://www.publicissapient.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Qualcomm"
+    careers_url: "https://www.qualcomm.com/company/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Rubrik"
+    careers_url: "https://www.rubrik.com/company/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Saviynt"
+    careers_url: "https://saviynt.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "ServiceNow"
+    careers_url: "https://careers.servicenow.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "ShareChat"
+    careers_url: "https://sharechat.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Shopify"
+    careers_url: "https://www.shopify.in/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Snowflake"
+    careers_url: "https://careers.snowflake.com/us/en"
+    api: "https://api.ashbyhq.com/posting-api/job-board/snowflake"
+  - name: "Spotify"
+    careers_url: "https://www.spotifyjobs.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Stripe"
+    careers_url: "https://stripe.com/jobs"
+    api: "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
+  - name: "Twilio"
+    careers_url: "https://jobs.twilio.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Uber"
+    careers_url: "https://www.uber.com/in/en/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Upstox"
+    careers_url: "https://upstox.com/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Wayfair"
+    careers_url: "https://www.wayfair.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Zensar Technologies"
+    careers_url: "https://www.zensar.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Zeta"
+    careers_url: "https://www.zeta.tech/us/careers/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Zoho"
+    careers_url: "https://careers.zohocorp.com/"
+    enabled: false
+    notes: "No provider reads this careers page yet."
+  - name: "Zomato"
+    careers_url: "https://www.zomato.com/careers"
+    enabled: false
+    notes: "No provider reads this careers page yet."

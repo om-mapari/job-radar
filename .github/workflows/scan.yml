@@ -1,0 +1,66 @@
+name: scan
+
+on:
+  schedule:
+    # Once a day. GitHub may start a scheduled run a few minutes late.
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      baseline:
+        description: 'Record everything currently open as already seen'
+        type: boolean
+        default: false
+
+# The job commits data/ back to the repository, so it needs write access to contents.
+permissions:
+  contents: write
+
+# Two runs at once would race on data/seen.tsv.
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Keep going after a failed scan so the "Could not check" section still gets committed.
+      - name: Scan
+        id: scan
+        continue-on-error: true
+        env:
+          BASELINE: ${{ inputs.baseline }}
+        run: |
+          if [ "$BASELINE" = "true" ]; then
+            node scan.mjs --baseline
+          else
+            node scan.mjs
+          fi
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen.tsv data/openings.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update openings"
+            git push
+          fi
+
+      - name: Fail the run if the scan failed
+        if: steps.scan.outcome == 'failure'
+        run: |
+          echo "The scan failed. See the Scan step above."
+          exit 1
