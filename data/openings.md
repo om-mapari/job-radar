@@ -1,6 +1,6 @@
 # Openings
 
-_Last checked 2026-11-28 (UTC). 21 companies checked, 3 could not be checked. Baseline run: everything currently open was recorded as already seen. 0 new postings in the last 7 days, 376 postings open now._
+_Last checked 2026-11-28 (UTC). 22 companies checked, 1 could not be checked. Baseline run: everything currently open was recorded as already seen. 0 new postings in the last 7 days, 397 postings open now._
 
 ## New in the last 7 days
 
@@ -33,8 +33,8 @@ _Nothing yet. New postings will appear here from the next run._
 - [Sr Partner Solutions Architect, AWS Partner Field India, AWS Partner Field, India](https://www.amazon.jobs/en/jobs/10571568/sr-partner-solutions-architect-aws-partner-field-india-aws-partner-field-india) · Bengaluru, Karnataka, IND · first seen 2026-11-28
 - [Sr Partner Solutions Architect, AWS Partner Field, India](https://www.amazon.jobs/en/jobs/10590857/sr-partner-solutions-architect-aws-partner-field-india) · Bengaluru, Karnataka, IND · first seen 2026-11-28
 - [Sr Software Engineer, Amazon Now](https://www.amazon.jobs/en/jobs/10579742/sr-software-engineer-amazon-now) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Solutions Architect, AWS Industries India - S&T](https://www.amazon.jobs/en/jobs/10598923/sr-solutions-architect-aws-industries-india-s-t) · Gurugram, Haryana, IND · first seen 2026-11-28
 - [Sr Solutions Architect, AWS Industries India - S&T](https://www.amazon.jobs/en/jobs/10568797/sr-solutions-architect-aws-industries-india-s-t) · Bengaluru, Karnataka, IND · first seen 2026-11-28
+- [Sr Solutions Architect, AWS Industries India - S&T](https://www.amazon.jobs/en/jobs/10598923/sr-solutions-architect-aws-industries-india-s-t) · Gurugram, Haryana, IND · first seen 2026-11-28
 - [Sr. Software Engineer, AI Trust and Innovation](https://www.amazon.jobs/en/jobs/10596568/sr-software-engineer-ai-trust-and-innovation) · Bengaluru, Karnataka, IND · first seen 2026-11-28
 
 ### Arcana.io (4)
@@ -56,9 +56,9 @@ _Nothing yet. New postings will appear here from the next run._
 - [Principal Software Engineer - Encryption](https://globalcareers-atlassian.icims.com/jobs/26552/principal-software-engineer---encryption/job) · first seen 2026-11-28
 - [Principal Software Engineer - Trusted Data Platform](https://globalcareers-atlassian.icims.com/jobs/26748/principal-software-engineer---trusted-data-platform/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
 - [Principal Solutions Architect \| DX](https://careers-americas.icims.com/jobs/26318/principal-solutions-architect-%7c-dx/job) · Salt Lake City - United States - Salt Lake City, Utah 84044 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Backend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/25569/senior-backend-software-engineer/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
 - [Senior Backend Software Engineer](https://careers-americas.icims.com/jobs/25558/senior-backend-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
 - [Senior Backend Software Engineer](https://careers-americas.icims.com/jobs/27790/senior-backend-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
+- [Senior Backend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/25569/senior-backend-software-engineer/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
 - [Senior Backend Software Engineer, DX](https://careers-americas.icims.com/jobs/27730/senior-backend-software-engineer%2c-dx/job) · Remote - Americas - Remote; Remote - Remote · first seen 2026-11-28
 - [Senior Data Platform Engineer](https://careers-apac-atlassian.icims.com/jobs/27230/senior-data-platform-engineer/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
 - [Senior Frontend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/25698/senior-frontend-software-engineer/job) · Remote - India - Remote; Remote - Remote · first seen 2026-11-28
@@ -128,10 +128,10 @@ _Nothing yet. New postings will appear here from the next run._
 ### Coinbase India (64)
 
 - [Senior Machine Learning Platform Engineer - Identity](https://www.coinbase.com/careers/positions/8211490?gh_jid=8211490) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer](https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072) · Remote - Brazil · first seen 2026-11-28
 - [Senior Software Engineer](https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213) · Remote - India · first seen 2026-11-28
+- [Senior Software Engineer](https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072) · Remote - Brazil · first seen 2026-11-28
 - [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407) · Remote - USA · first seen 2026-11-28
+- [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213) · Remote - India · first seen 2026-11-28
 - [Senior Software Engineer (EAA)](https://www.coinbase.com/careers/positions/7483221?gh_jid=7483221) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer (Institutional, Client Lifecycle)](https://www.coinbase.com/careers/positions/8193862?gh_jid=8193862) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer (Institutional, Settlements & Transfers)](https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716) · Remote - USA · first seen 2026-11-28
@@ -144,15 +144,15 @@ _Nothing yet. New postings will appear here from the next run._
 - [Senior Software Engineer, Certificates Management](https://www.coinbase.com/careers/positions/8326127?gh_jid=8326127) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Compute Platform](https://www.coinbase.com/careers/positions/7701645?gh_jid=7701645) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Core Infra Systems](https://www.coinbase.com/careers/positions/8172100?gh_jid=8172100) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Core Reliability](https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Core Reliability](https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944) · Remote - USA · first seen 2026-11-28
+- [Senior Software Engineer, Core Reliability](https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Data Engineering Platform](https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Financial Integrity](https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Mobile (Platform - Identity)](https://www.coinbase.com/careers/positions/8165015?gh_jid=8165015) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Mobile QA](https://www.coinbase.com/careers/positions/8241748?gh_jid=8241748) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8241724?gh_jid=8241724) · Remote - USA · first seen 2026-11-28
+- [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Native Mobile - International](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) · Remote - Singapore · first seen 2026-11-28
 - [Senior Software Engineer, Simple Trade Experience](https://www.coinbase.com/careers/positions/8103569?gh_jid=8103569) · Remote - USA · first seen 2026-11-28
 - [Senior Software Engineer, Tax Engineering](https://www.coinbase.com/careers/positions/8337715?gh_jid=8337715) · Remote - Canada · first seen 2026-11-28
@@ -167,8 +167,8 @@ _Nothing yet. New postings will appear here from the next run._
 - [Software Engineer, Wallets, Liquidity and Bridging Team](https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750) · Remote - USA · first seen 2026-11-28
 - [Staff Software Engineer](https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618) · Remote - USA · first seen 2026-11-28
 - [Staff Software Engineer](https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650) · Remote - Israel · first seen 2026-11-28
-- [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515) · Remote - Canada · first seen 2026-11-28
 - [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846) · Remote - USA · first seen 2026-11-28
+- [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515) · Remote - Canada · first seen 2026-11-28
 - [Staff Software Engineer (Institutional, FCM)](https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342) · Remote - USA · first seen 2026-11-28
 - [Staff Software Engineer (Platform - Access & Authorization)](https://www.coinbase.com/careers/positions/8114877?gh_jid=8114877) · Remote - USA · first seen 2026-11-28
 - [Staff Software Engineer (Platform - Financial Engineering)](https://www.coinbase.com/careers/positions/8204243?gh_jid=8204243) · Remote - USA · first seen 2026-11-28
@@ -213,28 +213,28 @@ _Nothing yet. New postings will appear here from the next run._
 - [Delivery Solutions Architect - Public Sector (SLED)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899465002) · United States · first seen 2026-11-28
 - [Delivery Solutions Architect - Startups & Emerging Enterprise](https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002) · Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - New York; Remote - Oregon; Remote - Texas; Remote - Washington · first seen 2026-11-28
 - [Director, Delivery Solutions Architects - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) · Remote - Germany · first seen 2026-11-28
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) · Remote - United Kingdom · first seen 2026-11-28
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002) · Remote - Sweden · first seen 2026-11-28
 - [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002) · Remote - France · first seen 2026-11-28
+- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) · Remote - Germany · first seen 2026-11-28
 - [Manager, Delivery Solutions Architects](https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002) · Sao Paulo, Brazil · first seen 2026-11-28
 - [Manager, Delivery Solutions Architects - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8821959002) · Illinois; Massachusetts; New York; Texas; Washington, D.C. · first seen 2026-11-28
 - [Manager, Delivery Solutions Architects - Healthcare & Life Sciences (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8896139002) · United States · first seen 2026-11-28
 - [Manager, Delivery Solutions Architects - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8926037002) · Central - United States; Northeast - United States; Southeast - United States · first seen 2026-11-28
 - [Senior Software Engineer - Backend Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Software Engineer - Data + AI Observability](https://databricks.com/company/careers/open-positions/job?gh_jid=7897431002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002) · Austin, Texas; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; United States · first seen 2026-11-28
 - [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002) · Bengaluru, India · first seen 2026-11-28
+- [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002) · Austin, Texas; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; United States · first seen 2026-11-28
 - [Senior Solutions Architect - DNB Named B2B accounts](https://databricks.com/company/careers/open-positions/job?gh_jid=8893776002) · Central - United States; Northeast - United States; Southeast - United States · first seen 2026-11-28
+- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002) · London, United Kingdom · first seen 2026-11-28
 - [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002) · Paris, France · first seen 2026-11-28
+- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002) · Amsterdam, Netherlands · first seen 2026-11-28
 - [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720253002) · Berlin, Germany; Munich, Germany · first seen 2026-11-28
 - [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002) · Milan, Italy · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002) · London, United Kingdom · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002) · Amsterdam, Netherlands · first seen 2026-11-28
 - [Senior Solutions Architect (Lakebase)](https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002) · Mumbai, India · first seen 2026-11-28
 - [Senior Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002) · Bengaluru, India · first seen 2026-11-28
+- [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Staff Software Engineer- Networking](https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Staff Software Engineer- Search Quality](https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002) · Bengaluru, India · first seen 2026-11-28
 - [Software Engineer, Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · first seen 2026-11-28
@@ -243,10 +243,10 @@ _Nothing yet. New postings will appear here from the next run._
 - [Solutions Architect - Adtech](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002) · United States · first seen 2026-11-28
 - [Solutions Architect - Agencies](https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002) · Northeast - United States · first seen 2026-11-28
 - [Solutions Architect - Banking and Capital Markets (FINS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002) · New Jersey; New York City, New York; Remote - New York · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002) · Denver, Colorado · first seen 2026-11-28
+- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002) · Remote - Colorado · first seen 2026-11-28
 - [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002) · Remote - New York · first seen 2026-11-28
 - [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002) · Remote - Pennsylvania · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002) · Remote - Colorado · first seen 2026-11-28
+- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002) · Denver, Colorado · first seen 2026-11-28
 - [Solutions Architect - Consumer Packaged Goods (CPG)](https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002) · Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington D.C.; South Carolina; Southeast - United States · first seen 2026-11-28
 - [Solutions Architect - Core FSI](https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002) · Mumbai, India · first seen 2026-11-28
 - [Solutions Architect - Digital Native Business (DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002) · Remote - California; San Francisco, California · first seen 2026-11-28
@@ -258,19 +258,19 @@ _Nothing yet. New postings will appear here from the next run._
 - [Solutions Architect - Financial Services (Insurance)](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) · Illinois; Massachusetts; New Jersey; New York · first seen 2026-11-28
 - [Solutions Architect - Financial Services (Wealth and Asset Management)](https://databricks.com/company/careers/open-positions/job?gh_jid=8920872002) · Massachusetts; New Jersey; New York · first seen 2026-11-28
 - [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002) · West Coast - United States · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002) · California · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002) · Washington · first seen 2026-11-28
 - [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002) · Arizona · first seen 2026-11-28
-- [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002) · Remote - California · first seen 2026-11-28
+- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002) · Washington · first seen 2026-11-28
+- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002) · California · first seen 2026-11-28
 - [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002) · Remote - Illinois · first seen 2026-11-28
+- [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002) · Remote - California · first seen 2026-11-28
 - [Solutions Architect - Manufacturing](https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002) · Remote - Illinois; Remote - Michigan; Remote - New York · first seen 2026-11-28
 - [Solutions Architect - Public Sector (Federal Civilian)](https://databricks.com/company/careers/open-positions/job?gh_jid=8893778002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
 - [Solutions Architect - Retail](https://databricks.com/company/careers/open-positions/job?gh_jid=8893728002) · Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee · first seen 2026-11-28
 - [Solutions Architect - Retail, Consumer Goods, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=8615016002) · Central - United States; Northeast - United States; Remote - New York; Southeast - United States · first seen 2026-11-28
 - [Solutions Architect - Retail, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=6049142002) · Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States · first seen 2026-11-28
 - [Solutions Architect - Strategic High Tech](https://databricks.com/company/careers/open-positions/job?gh_jid=8563159002) · Remote - California; San Francisco, California · first seen 2026-11-28
-- [Solutions Architect - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8929038002) · Denver, Colorado · first seen 2026-11-28
 - [Solutions Architect - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8880391002) · Atlanta, Georgia · first seen 2026-11-28
+- [Solutions Architect - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8929038002) · Denver, Colorado · first seen 2026-11-28
 - [Solutions Architect (Genie)](https://databricks.com/company/careers/open-positions/job?gh_jid=8657549002) · Bengaluru, India; Delhi, India; India; Mumbai, India · first seen 2026-11-28
 - [Solutions Architect (Media, Entertainment and Agencies) x2 New roles](https://databricks.com/company/careers/open-positions/job?gh_jid=8733726002) · London, United Kingdom · first seen 2026-11-28
 - [Solutions Architect (Portuguese Speaking) Madrid Spain](https://databricks.com/company/careers/open-positions/job?gh_jid=8653583002) · Madrid · first seen 2026-11-28
@@ -282,8 +282,8 @@ _Nothing yet. New postings will appear here from the next run._
 - [Sr. Partner Solutions Architect - Customer Lake & Lakewatch](https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002) · United States · first seen 2026-11-28
 - [Sr. Software Engineer - Observability](https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002) · Bengaluru, India · first seen 2026-11-28
 - [Sr. Software Engineer- Databricks AI](https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002) · Bengaluru, India · first seen 2026-11-28
-- [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002) · Milan, Italy · first seen 2026-11-28
 - [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8476064002) · Bengaluru, India · first seen 2026-11-28
+- [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002) · Milan, Italy · first seen 2026-11-28
 - [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002) · San Francisco, California; Seattle, Washington · first seen 2026-11-28
 - [Sr. Solutions Architect - AI Natives Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002) · San Francisco, California · first seen 2026-11-28
 - [Sr. Solutions Architect - Digital Native Business (Strategic Accounts)](https://databricks.com/company/careers/open-positions/job?gh_jid=8567963002) · Remote - California; San Francisco, California · first seen 2026-11-28
@@ -323,8 +323,8 @@ _Nothing yet. New postings will appear here from the next run._
 
 - [Cloud Platform Engineering Manager](https://www.five9.com/about/careers/job-detail?gh_jid=6238401004) · Colombia (Remote) · first seen 2026-11-28
 - [Senior Backend Engineer - Cortex\| IND](https://www.five9.com/about/careers/job-detail?gh_jid=6184800004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6093668004) · India, Chennai (Hybrid) · first seen 2026-11-28
 - [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=5764001004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
+- [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6093668004) · India, Chennai (Hybrid) · first seen 2026-11-28
 - [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6116497004) · Porto, Portugal (Hybrid) · first seen 2026-11-28
 - [Senior DevOps Engineer - Compute Platforms \| India](https://www.five9.com/about/careers/job-detail?gh_jid=6118721004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
 - [Senior DevOps Engineer - Core DevOps](https://www.five9.com/about/careers/job-detail?gh_jid=6142819004) · Colombia (Remote) · first seen 2026-11-28
@@ -341,14 +341,14 @@ _Nothing yet. New postings will appear here from the next run._
 - [Senior Software Engineer in AI - FrontEnd React/Redux, Java](https://www.five9.com/about/careers/job-detail?gh_jid=6180369004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
 - [Sr Network DevOps Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180766004) · India (Remote) · first seen 2026-11-28
 - [Sr. DevOps Network Engineer \| India](https://www.five9.com/about/careers/job-detail?gh_jid=6227958004) · India (Remote) · first seen 2026-11-28
-- [Sr. DevOps Network Engineer- Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180402004) · India, Chennai (Hybrid) · first seen 2026-11-28
 - [Sr. DevOps Network Engineer- Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180393004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
+- [Sr. DevOps Network Engineer- Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180402004) · India, Chennai (Hybrid) · first seen 2026-11-28
 - [Staff Software Engineer \| AI Automation](https://www.five9.com/about/careers/job-detail?gh_jid=5803570004) · India, Bengaluru · first seen 2026-11-28
 
 ### Freshworks (4)
 
-- [Lead Software Engineer - Full Stack](https://jobs.smartrecruiters.com/Freshworks/744000150608630-lead-software-engineer-full-stack) · Chennai, , India · first seen 2026-11-28
 - [Lead Software Engineer - Full Stack](https://jobs.smartrecruiters.com/Freshworks/744000137424679-lead-software-engineer-full-stack) · Hyderabad, , India · first seen 2026-11-28
+- [Lead Software Engineer - Full Stack](https://jobs.smartrecruiters.com/Freshworks/744000150608630-lead-software-engineer-full-stack) · Chennai, , India · first seen 2026-11-28
 - [Lead Software Engineer - Site Reliability](https://jobs.smartrecruiters.com/Freshworks/744000151772990-lead-software-engineer-site-reliability) · Hyderabad, TS, India · first seen 2026-11-28
 - [Senior Staff Engineer - Site Reliability](https://jobs.smartrecruiters.com/Freshworks/744000163810609-senior-staff-engineer-site-reliability) · Hyderabad, TS, India · first seen 2026-11-28
 
@@ -373,8 +373,8 @@ _Nothing yet. New postings will appear here from the next run._
 - [Senior Software Engineer (Enterprise Advanced)](https://www.mongodb.com/careers/job/?gh_jid=8358101) · Gurugram · first seen 2026-11-28
 - [Senior Software Engineer, AI Builder Experience (ABX)](https://www.mongodb.com/careers/job/?gh_jid=8106099) · Gurugram · first seen 2026-11-28
 - [Senior Software Engineer, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8107301) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727913) · Toronto · first seen 2026-11-28
 - [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727910) · Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC · first seen 2026-11-28
+- [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727913) · Toronto · first seen 2026-11-28
 - [Senior Software Engineer, Query](https://www.mongodb.com/careers/job/?gh_jid=8300245) · Cork, Ireland; Dublin, Ireland · first seen 2026-11-28
 - [Senior Software Engineer, Query Execution](https://www.mongodb.com/careers/job/?gh_jid=8055471) · Ireland · first seen 2026-11-28
 - [Senior Software Engineer, Query Optimization](https://www.mongodb.com/careers/job/?gh_jid=7870876) · Austin; New York City; United States · first seen 2026-11-28
@@ -385,25 +385,49 @@ _Nothing yet. New postings will appear here from the next run._
 - [Senior Solutions Architect (Pre-Sales)](https://www.mongodb.com/careers/job/?gh_jid=8054272) · Toronto · first seen 2026-11-28
 - [Site Reliability Engineer (Senior or Staff), Atlas](https://www.mongodb.com/careers/job/?gh_jid=7727964) · Austin; Boston; Chicago; Miami; New York City; Philadelphia; Pittsburgh; Raleigh; United States; Washington DC · first seen 2026-11-28
 - [Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8065483) · United States · first seen 2026-11-28
-- [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8239047) · Gurugram · first seen 2026-11-28
 - [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8208074) · Gurugram · first seen 2026-11-28
+- [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8239047) · Gurugram · first seen 2026-11-28
 - [Software Engineer 3 - Enterprise Architecture](https://www.mongodb.com/careers/job/?gh_jid=8221290) · Gurugram · first seen 2026-11-28
 - [Software Engineer 3, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8127772) · Gurugram · first seen 2026-11-28
 - [Software Engineer 3, Kubernetes Platform](https://www.mongodb.com/careers/job/?gh_jid=8337438) · Cork, Ireland; Dublin; Ireland · first seen 2026-11-28
 - [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8066544) · Berlin; Cologne; Frankfurt; Hamburg; Munich; Stuttgart · first seen 2026-11-28
+- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8066560) · Germany · first seen 2026-11-28
 - [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8170615) · Germany · first seen 2026-11-28
 - [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8418729) · Bengaluru; Gurugram; Mumbai · first seen 2026-11-28
-- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8066560) · Germany · first seen 2026-11-28
 - [Solutions Architect, German speaker](https://www.mongodb.com/careers/job/?gh_jid=7557618) · Poland · first seen 2026-11-28
 - [Staff Forward Deployed AI Engineer](https://www.mongodb.com/careers/job/?gh_jid=8304154) · Bengaluru · first seen 2026-11-28
+
+### PhonePe (21)
+
+- [Platform Engineer 1](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623-platform-engineer-1) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Platform Engineer 2](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006617-platform-engineer-2) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - AWS (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001812-site-reliability-engineer-aws-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - AWS (7 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001806-site-reliability-engineer-aws-7-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - Big Data (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001523-site-reliability-engineer-big-data-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001753-site-reliability-engineer-on-prem-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004498-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001770-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - OracleDB (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004581-site-reliability-engineer-oracledb-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer (4 to 8 Years) Core Infrastructure Team](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006009-site-reliability-engineer-4-to-8-years-core-infrastructure-team) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer - Backend (5-7) YOE, Core](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006832-software-engineer-backend-5-7-yoe-core) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer - React Native](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001903-software-engineer-react-native) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer (3-5 years), Symphony](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005239-software-engineer-3-5-years-symphony) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer (3-5)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006871-software-engineer-3-5) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer (Data Platform, 3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006778-software-engineer-data-platform-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007003-software-engineer-backend-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005941-software-engineer-backend-3-5-years) · Pune, Maharashtra, India · first seen 2026-11-28
+- [Software Engineer, Backend (5-7 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006997-software-engineer-backend-5-7-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Software Engineer, Backend (7 to 10 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005563-software-engineer-backend-7-to-10-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 
 ### SingleStore (5)
 
 - [Cloud Platform Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7573638) · India · first seen 2026-11-28
 - [Director, AI Infrastructure & Strategic Partnerships](https://job-boards.greenhouse.io/singlestore/jobs/8336688) · United States · first seen 2026-11-28
 - [Senior Software Engineer \| Aura Platform](https://job-boards.greenhouse.io/singlestore/jobs/8159062) · United States · first seen 2026-11-28
-- [Sr./Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7867768) · India · first seen 2026-11-28
 - [Sr./Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7866479) · United States, Portugal, India · first seen 2026-11-28
+- [Sr./Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7867768) · India · first seen 2026-11-28
 
 ### Snowflake (4)
 
@@ -443,9 +467,7 @@ _None._
 
 | Company | Provider | Problem |
 | --- | --- | --- |
-| PhonePe | - | HTTP 404 Not Found |
 | Navi Technologies | - | HTTP 503 Service Unavailable |
-| Postman | - | HTTP 404 Not Found |
 
 Postings for these companies were left as they were. Nothing was marked closed.
 
