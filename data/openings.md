@@ -1,10 +1,10 @@
 # Openings
 
-_Last checked 2026-11-28 (UTC). 22 companies checked, 1 could not be checked. Baseline run: everything currently open was recorded as already seen. 0 new postings in the last 7 days, 397 postings open now._
+_Last checked 2026-11-29 (UTC). 23 companies checked. 0 new postings in the last 7 days, 397 postings open now._
 
 ## New in the last 7 days
 
-_Nothing yet. New postings will appear here from the next run._
+_Nothing new._
 
 ## Open now
 
@@ -237,7 +237,7 @@ _Nothing yet. New postings will appear here from the next run._
 - [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Staff Software Engineer- Networking](https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002) · Bengaluru, India · first seen 2026-11-28
 - [Senior Staff Software Engineer- Search Quality](https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002) · Bengaluru, India · first seen 2026-11-28
-- [Software Engineer, Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · first seen 2026-11-28
+- [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · first seen 2026-11-28
 - [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8605160002) · Arizona; California; Utah · first seen 2026-11-28
 - [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002) · Bengaluru, India · first seen 2026-11-28
 - [Solutions Architect - Adtech](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002) · United States · first seen 2026-11-28
@@ -404,11 +404,11 @@ _Nothing yet. New postings will appear here from the next run._
 - [Site Reliability Engineer - AWS (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001812-site-reliability-engineer-aws-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - AWS (7 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001806-site-reliability-engineer-aws-7-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - Big Data (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001523-site-reliability-engineer-big-data-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - On-Prem (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001753-site-reliability-engineer-on-prem-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004498-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001770-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
+- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004498-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer - OracleDB (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004581-site-reliability-engineer-oracledb-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Site Reliability Engineer (4 to 8 Years) Core Infrastructure Team](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006009-site-reliability-engineer-4-to-8-years-core-infrastructure-team) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer - Backend (5-7) YOE, Core](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006832-software-engineer-backend-5-7-yoe-core) · Bengaluru, Karnataka, India · first seen 2026-11-28
@@ -416,8 +416,8 @@ _Nothing yet. New postings will appear here from the next run._
 - [Software Engineer (3-5 years), Symphony](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005239-software-engineer-3-5-years-symphony) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer (3-5)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006871-software-engineer-3-5) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer (Data Platform, 3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006778-software-engineer-data-platform-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007003-software-engineer-backend-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005941-software-engineer-backend-3-5-years) · Pune, Maharashtra, India · first seen 2026-11-28
+- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007003-software-engineer-backend-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer, Backend (5-7 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006997-software-engineer-backend-5-7-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 - [Software Engineer, Backend (7 to 10 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005563-software-engineer-backend-7-to-10-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
 
@@ -465,11 +465,7 @@ _None._
 
 ## Could not check
 
-| Company | Provider | Problem |
-| --- | --- | --- |
-| Navi Technologies | - | HTTP 503 Service Unavailable |
-
-Postings for these companies were left as they were. Nothing was marked closed.
+_Every company loaded._
 
 ## Read in part
 
