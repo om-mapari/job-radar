@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seen.tsv data/openings.md
+          git add data/seen.tsv data/openings.md data/all-open.md data/openings.csv
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else

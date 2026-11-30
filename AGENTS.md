@@ -68,6 +68,6 @@ Providers are written upstream, not here, so every other install gets them too.
 
 ## Operations
 
-- The workflow `scan.yml` runs once a day and on demand (Actions tab, "Run workflow"; tick `baseline` to re-baseline). It commits only `data/seen.tsv` and `data/openings.md`.
+- The workflow `scan.yml` runs once a day and on demand (Actions tab, "Run workflow"; tick `baseline` to re-baseline). It commits only `data/seen.tsv`, `data/openings.md`, `data/all-open.md` and `data/openings.csv`.
 - GitHub disables scheduled workflows on a public repo after 60 days without repository activity. The daily report carries the date, so each run commits. I have not verified that a commit made with the workflow token counts as activity. If runs stop, re-enable the workflow in the Actions tab.
 - `test.yml` runs `npm test` on pushes and pull requests. It is separate from the scan so a test failure never blocks the daily scan.

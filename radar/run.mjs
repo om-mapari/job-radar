@@ -4,14 +4,14 @@ import { existsSync, readFileSync } from 'node:fs';
 import { enabledEntries, resolveSettings, validateConfig } from './config.mjs';
 import { scanAll } from './scanner.mjs';
 import { applyRun, loadState, saveState } from './state.mjs';
-import { renderReport } from './report.mjs';
+import { renderAllOpen, renderCsv, renderReport } from './report.mjs';
 import { writeFileAtomic } from './fsutil.mjs';
 
 /**
  * @param {object} o
  * @param {object} o.config        parsed portals.yml
  * @param {Map<string, object>} o.providers
- * @param {string} o.dataDir       directory holding seen.tsv and openings.md
+ * @param {string} o.dataDir       directory holding seen.tsv and the report files
  * @param {boolean} [o.dryRun]     compute everything, write nothing
  * @param {boolean} [o.baseline]   record what is open as already seen
  * @param {string[]} [o.only]      scan just these company names
@@ -31,6 +31,8 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
   const today = now.toISOString().slice(0, 10);
   const statePath = path.join(dataDir, 'seen.tsv');
   const reportPath = path.join(dataDir, 'openings.md');
+  const allOpenPath = path.join(dataDir, 'all-open.md');
+  const csvPath = path.join(dataDir, 'openings.csv');
 
   const previous = loadState(statePath);
   let isBaseline = baseline;
@@ -61,19 +63,24 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
     closeAfterMisses: settings.close_after_missed_runs,
     keepClosedDays: settings.keep_closed_days,
   });
-  const report = renderReport(rows, results, {
+  const info = {
     today,
     newWindowDays: settings.new_window_days,
     baseline: isBaseline,
     stats,
     enabledNames: enabledEntries(config).map((e) => e.name),
-  });
+  };
+  const report = renderReport(rows, results, info);
+  const allOpen = renderAllOpen(rows, results, info);
+  const csv = renderCsv(rows, results, info);
 
   if (!dryRun) {
     saveState(statePath, rows);
-    // Keep the file untouched when nothing changed, so git sees no diff.
-    const same = existsSync(reportPath) && readFileSync(reportPath, 'utf8') === report;
-    if (!same) writeFileAtomic(reportPath, report);
+    // Keep a file untouched when nothing changed, so git sees no diff.
+    for (const [file, text] of [[reportPath, report], [allOpenPath, allOpen], [csvPath, csv]]) {
+      const same = existsSync(file) && readFileSync(file, 'utf8') === text;
+      if (!same) writeFileAtomic(file, text);
+    }
   }
-  return { results, rows, stats, report, baseline: isBaseline, today, statePath, reportPath };
+  return { results, rows, stats, report, allOpen, csv, baseline: isBaseline, today, statePath, reportPath, allOpenPath, csvPath };
 }

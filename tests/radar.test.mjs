@@ -3,10 +3,10 @@ import { mkdtempSync, readFileSync, existsSync, rmSync, writeFileSync } from 'no
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { validateConfig, loadConfig } from '../radar/config.mjs';
-import { scanEntry } from '../radar/scanner.mjs';
+import { postedDate, scanEntry } from '../radar/scanner.mjs';
 import { runScan } from '../radar/run.mjs';
 import { applyRun, parseState, serializeState } from '../radar/state.mjs';
-import { mdText, mdUrl, renderReport } from '../radar/report.mjs';
+import { csvCell, headingAnchor, mdText, mdUrl, renderAllOpen, renderCsv, renderReport, shortLocation } from '../radar/report.mjs';
 import { buildLocationFilter } from '../radar/filters.mjs';
 
 // A provider whose postings come from the entry itself, so no network is involved.
@@ -100,7 +100,7 @@ try {
   assert.equal(r.stats.added, 0);
   assert.ok(existsSync(path.join(dir, 'seen.tsv')) && existsSync(path.join(dir, 'openings.md')));
   assert.match(readFileSync(path.join(dir, 'openings.md'), 'utf8'), /Baseline run/);
-  assert.doesNotMatch(readFileSync(path.join(dir, 'openings.md'), 'utf8').split('## Open now')[0], /Backend Engineer/, 'baseline postings are not listed as new');
+  assert.doesNotMatch(readFileSync(path.join(dir, 'openings.md'), 'utf8').split('## Companies')[0], /Backend Engineer/, 'baseline postings are not listed as new');
 
   // Second run: nothing new.
   r = await run(cfg([A, B]), { now: day(2) });
@@ -112,7 +112,9 @@ try {
   r = await run(cfg([A, B, C]), { now: day(3) });
   assert.equal(r.stats.added, 1);
   let report = readFileSync(path.join(dir, 'openings.md'), 'utf8');
-  assert.match(report.split('## Open now')[0], /Platform Engineer/);
+  assert.match(report.split('## Companies')[0], /Platform Engineer/);
+  assert.match(readFileSync(path.join(dir, 'all-open.md'), 'utf8'), /Platform Engineer/);
+  assert.match(readFileSync(path.join(dir, 'openings.csv'), 'utf8'), /Platform Engineer.*,yes,https:/);
 
   // Same data again: report file is untouched and nothing new.
   const before = readFileSync(path.join(dir, 'openings.md'), 'utf8');
@@ -168,6 +170,8 @@ try {
     await runScan({ config: cfg([A]), providers, dataDir: dry, makeCtx, dryRun: true });
     assert.equal(existsSync(path.join(dry, 'seen.tsv')), false);
     assert.equal(existsSync(path.join(dry, 'openings.md')), false);
+    assert.equal(existsSync(path.join(dry, 'all-open.md')), false);
+    assert.equal(existsSync(path.join(dry, 'openings.csv')), false);
   } finally {
     rmSync(dry, { recursive: true, force: true });
   }
@@ -218,6 +222,94 @@ try {
   assert.match(html, /Evil \\\]\(http:\/\/x\) \\<script\\>/);
 }
 
+// ---- posted date and matched keyword ------------------------------------------
+{
+  const now = Date.UTC(2026, 2, 10);
+  assert.equal(postedDate(Date.UTC(2026, 2, 3, 15)), '2026-03-03');
+  assert.equal(postedDate(undefined), '');
+  assert.equal(postedDate(Date.UTC(1999, 0, 1), now), '', 'before 2000 is a parsing slip');
+  assert.equal(postedDate(Date.UTC(2026, 5, 1), now), '', 'far in the future is a parsing slip');
+  const config = { title_filter: { positive: ['Platform Engineer', 'SRE', 'backend + senior'], negative: ['intern'] } };
+  const r = await scanEntry(entry('Dated', [
+    { ...job('Senior Backend Platform Engineer', 'd1'), postedAt: Date.UTC(2026, 2, 3) },
+    job('SRE Lead', 'd2'),
+  ]), config, providers, { timeoutMs: 5000, makeCtx });
+  const byTitle = Object.fromEntries(r.jobs.map((j) => [j.title, j]));
+  assert.equal(byTitle['Senior Backend Platform Engineer'].posted, '2026-03-03');
+  assert.equal(byTitle['Senior Backend Platform Engineer'].matchedOn, 'Platform Engineer, backend + senior');
+  assert.equal(byTitle['SRE Lead'].posted, '', 'no date from the board');
+  assert.equal(byTitle['SRE Lead'].matchedOn, 'SRE');
+  // A per-company positive list is the one reported.
+  const own = await scanEntry(entry('Own', [job('Data Engineer', 'o1')], { title_filter: { positive: ['Data'] } }), config, providers, { timeoutMs: 5000, makeCtx });
+  assert.equal(own.jobs[0].matchedOn, 'Data');
+
+  // State keeps the posted date and fills it into rows saved before the column existed, without making them new.
+  const res = (jobs) => [{ name: 'S', status: 'ok', complete: true, jobs }];
+  const j = { key: 'k1', title: 'SRE', url: 'https://e.com/1', company: 'S', location: 'Pune' };
+  let st = applyRun([], res([{ ...j, posted: '2026-03-01', matchedOn: 'SRE' }]), { today: '2026-03-02' });
+  assert.equal(st.rows[0].posted, '2026-03-01');
+  assert.equal(st.rows[0].matched_on, 'SRE');
+  st = applyRun(st.rows, res([{ ...j, posted: '', matchedOn: 'SRE' }]), { today: '2026-03-03' });
+  assert.equal(st.rows[0].posted, '2026-03-01', 'a later read without a date keeps the known one');
+  const oldFile = 'key\tsource\tcompany\ttitle\turl\tlocation\tfirst_seen\tlast_seen\tstatus\tmissed\tmiss_date\tclosed_at\torigin\n'
+    + 'k1\tS\tS\tSRE\thttps://e.com/1\tPune\t2026-03-01\t2026-03-01\topen\t0\t\t\tbaseline\n';
+  const old = parseState(oldFile);
+  assert.equal(old[0].posted, '', 'old seen.tsv without the new columns still loads');
+  st = applyRun(old, res([{ ...j, posted: '2026-02-20', matchedOn: 'SRE' }]), { today: '2026-03-04' });
+  assert.equal(st.stats.added, 0);
+  assert.equal(st.rows[0].first_seen, '2026-03-01');
+  assert.equal(st.rows[0].posted, '2026-02-20');
+  assert.match(serializeState(st.rows).split('\n')[0], /\tposted\tmatched_on$/);
+}
+// ---- report layout --------------------------------------------------------------
+{
+  assert.equal(shortLocation('San Jose · San Francisco · Seattle · New York · Chicago'), 'San Jose · San Francisco · Seattle +2 more');
+  assert.equal(shortLocation('Pune, Maharashtra, India'), 'Pune, Maharashtra, India', 'commas do not split places');
+  assert.equal(shortLocation('A | B; C'), 'A · B · C');
+  assert.ok(shortLocation('x'.repeat(200)).length <= 80);
+  assert.equal(headingAnchor('Setu (Pine Labs) (3)'), 'setu-pine-labs-3');
+  assert.equal(csvCell('=HYPERLINK("x")'), '"\'=HYPERLINK(""x"")"', 'a formula is defused and quoted');
+  assert.equal(csvCell('-1'), "'-1");
+  assert.equal(csvCell('Pune, India'), '"Pune, India"');
+  assert.equal(csvCell('Plain'), 'Plain');
+  const row = (o) => ({ key: o.key, source: o.source ?? 'Acme', company: o.source ?? 'Acme', title: o.title, url: `https://e.com/${o.key}`, location: o.location ?? 'Pune',
+    first_seen: o.first_seen ?? '2026-03-05', last_seen: '2026-03-05', status: o.status ?? 'open', missed: '0', miss_date: '', closed_at: o.closed_at ?? '', origin: o.origin ?? 'scan',
+    posted: o.posted ?? '', matched_on: o.matched_on ?? 'SRE' });
+  const rows = [
+    row({ key: 'a', title: 'Old SRE', posted: '2026-01-02', origin: 'baseline', first_seen: '2026-03-01' }),
+    row({ key: 'b', title: 'Fresh SRE', posted: '2026-03-04' }),
+    row({ key: 'c', title: 'Undated SRE' }),
+    row({ key: 'd', title: 'Gone SRE', status: 'closed', closed_at: '2026-03-05' }),
+  ];
+  const results = [
+    { name: 'Acme', provider: 'greenhouse', status: 'ok', complete: true, fetched: 40, jobs: [], note: '' },
+    { name: 'Big', provider: 'amazon', status: 'ok', complete: false, fetched: 10000, jobs: [], note: 'partial read (page-cap)' },
+    { name: 'Down', provider: 'darwinbox', status: 'error', complete: false, fetched: 0, jobs: [], note: 'HTTP 403 Forbidden' },
+  ];
+  const info = { today: '2026-03-05', newWindowDays: 7, baseline: false, stats: {}, enabledNames: ['Acme', 'Big', 'Down'] };
+  const md = renderReport(rows, results, info);
+  const newPart = md.split('## Companies')[0];
+  assert.match(newPart, /\| First seen \| Posted \| Company \| Role \| Location \| Matched on \|/);
+  assert.match(newPart, /\| 2026-03-05 \| 2026-03-04 \| Acme \| \[Fresh SRE\]/);
+  assert.match(newPart, /\| 2026-03-05 \| - \| Acme \| \[Undated SRE\]/, 'no posted date shows a dash');
+  assert.doesNotMatch(newPart, /Old SRE/, 'a baseline row is not new');
+  assert.ok(newPart.indexOf('Fresh SRE') < newPart.indexOf('Undated SRE'), 'dated before undated on the same day');
+  assert.match(md, /\| Acme \| greenhouse \| 40 \| 3 \| 2 \| complete \|/);
+  assert.match(md, /\| Big \| amazon \| 10000 \| 0 \| 0 \| \*\*partial\*\* \|/);
+  assert.match(md, /\| Down \| darwinbox \| - \| 0 \| 0 \| \*\*failed\*\* \|/);
+  assert.match(md.split('## Recently closed')[1], /\| 2026-03-05 \| Acme \| Gone SRE \|/);
+  assert.match(md, /2 companies checked, 1 could not be checked, 1 read in part/);
+  const all = renderAllOpen(rows, results, info);
+  assert.match(all, /\[Acme \(3\)\]\(#acme-3\)/);
+  const acme = all.split('## Acme (3)')[1];
+  assert.ok(acme.indexOf('Fresh SRE') < acme.indexOf('Old SRE') && acme.indexOf('Old SRE') < acme.indexOf('Undated SRE'), 'newest posted first, undated last');
+  assert.doesNotMatch(all, /Gone SRE/, 'closed postings are not in all-open.md');
+  const csv = renderCsv(rows, results, info).trim().split('\n');
+  assert.equal(csv[0], 'first_seen,posted,company,title,location,matched_on,new,url');
+  assert.equal(csv.length, 4, 'header plus the three open postings');
+  assert.equal(csv[1], '2026-03-05,2026-03-04,Acme,Fresh SRE,Pune,SRE,yes,https://e.com/b');
+  assert.match(csv[3], /^2026-03-01,2026-01-02,Acme,Old SRE,Pune,SRE,,https:/);
+}
 // ---- loadConfig errors -----------------------------------------------------------
 assert.throws(() => loadConfig(path.join(tmpdir(), 'jr-does-not-exist.yml')), /not found/);
 

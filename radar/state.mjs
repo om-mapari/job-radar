@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { writeFileAtomic } from './fsutil.mjs';
 
-export const COLUMNS = ['key', 'source', 'company', 'title', 'url', 'location', 'first_seen', 'last_seen', 'status', 'missed', 'miss_date', 'closed_at', 'origin'];
+export const COLUMNS = ['key', 'source', 'company', 'title', 'url', 'location', 'first_seen', 'last_seen', 'status', 'missed', 'miss_date', 'closed_at', 'origin', 'posted', 'matched_on'];
 
 const clean = (v) => String(v ?? '').replace(/[\t\r\n\u0000-\u001f]+/g, ' ').trim();
 
@@ -63,7 +63,12 @@ export function applyRun(rows, results, { today, baseline = false, closeAfterMis
       const id = idOf(res.name, job.key);
       seenIds.add(id);
       const prev = byId.get(id);
-      const fields = { company: job.company, title: job.title, url: job.url, location: job.location };
+      const fields = {
+        company: job.company, title: job.title, url: job.url, location: job.location,
+        // Keep a known posted date when a later read of the same posting has none.
+        posted: job.posted || prev?.posted || '',
+        matched_on: job.matchedOn ?? prev?.matched_on ?? '',
+      };
       if (!prev) {
         byId.set(id, {
           key: job.key, source: res.name, ...fields,

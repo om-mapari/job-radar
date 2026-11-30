@@ -7,12 +7,15 @@ A small, script-only tool that checks a list of companies for new job openings a
 1. `portals.yml` lists the companies you track and the job-title keywords you care about.
 2. `scan.mjs` asks each company's public job board (an API, a feed or a public page) for its current postings.
 3. Postings whose titles match your keywords (and, if you set `location_filter`, whose location is allowed) are compared with `data/seen.tsv`, the list of postings already seen.
-4. `data/openings.md` is rewritten with:
-   - **New in the last 7 days**
-   - **Open now**, grouped by company
-   - **Recently closed**
-   - **Could not check**, for companies whose board failed to load
-   - **Read in part**, for boards that could only be read partly
+4. Three report files in `data/` are rewritten:
+   - `openings.md`, the daily read:
+     - **New in the last 7 days**, a table with the date first seen, the date the board says it was posted (when it gives one), the location and the title keyword that matched
+     - **Companies**, one row per company: its job board, how many postings the board listed, how many match, how many are new, and whether the board was read completely
+     - **Recently closed**
+     - **Could not check**, for companies whose board failed to load
+     - **Read in part**, for boards that could only be read partly
+   - `all-open.md`, every open matching posting, grouped by company, newest posted first
+   - `openings.csv`, the same postings one per row. GitHub shows it as a table with a search box, and it opens in a spreadsheet.
 5. A GitHub Actions workflow (`.github/workflows/scan.yml`) runs this once a day and commits the updated files in `data/`.
 
 A posting counts as closed only after it is missing on two separate days and the whole board was read. A company that fails to load never closes anything.
@@ -63,7 +66,7 @@ The provider is picked from the URL. If `npm run validate` says no provider reco
 | `scan.mjs`, `validate-config.mjs` | command-line entry points |
 | `radar/` | config checks, scanning, state and report code |
 | `providers/`, `lib/`, root support files | job-board readers (listed in `sync/manifest.json`) |
-| `data/` | `seen.tsv` (state) and `openings.md` (the report) |
+| `data/` | `seen.tsv` (state), `openings.md` (the daily report), `all-open.md` and `openings.csv` (every open posting) |
 | `tests/` | test suites |
 
 ## Notes

@@ -7,7 +7,7 @@
 //   node scan.mjs --dry-run         print results, write nothing
 //   node scan.mjs --company "Name"  scan one company (repeat the flag for several)
 //   node scan.mjs --config file     use another portals file
-//   node scan.mjs --data-dir dir    keep seen.tsv and openings.md somewhere else
+//   node scan.mjs --data-dir dir    keep seen.tsv and the report files somewhere else
 //
 // Exit codes: 0 ok, 1 invalid config / nothing to scan / every company failed.
 import path from 'node:path';
@@ -68,7 +68,7 @@ try {
     console.log('\nMatching postings (dry run, nothing written):');
     for (const r of run.results.filter((x) => x.status === 'ok')) {
       console.log(`\n${r.name} (${r.jobs.length})`);
-      for (const j of r.jobs) console.log(`  - ${j.title}${j.location ? ` [${j.location}]` : ''}\n    ${j.url}`);
+      for (const j of r.jobs) console.log(`  - ${j.title}${j.location ? ` [${j.location}]` : ''}${j.posted ? ` (posted ${j.posted})` : ''}${j.matchedOn ? ` {${j.matchedOn}}` : ''}\n    ${j.url}`);
     }
   }
   const failed = run.results.filter((r) => r.status !== 'ok').length;

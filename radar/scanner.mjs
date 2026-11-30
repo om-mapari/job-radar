@@ -1,6 +1,7 @@
 // Fetches every enabled entry through its provider and applies the title filter.
 // No AI, no writes: it returns plain results for state.mjs and report.mjs.
 import { makeHttpCtx } from '../providers/_http.mjs';
+import { buildTitleFilter } from '../title-keywords.mjs';
 import { resolveProvider } from '../providers/_registry.mjs';
 import { withConnectionScope } from '../providers/_connection-scope.mjs';
 import { boardTruncation } from '../lib/board-truncation.mjs';
@@ -13,7 +14,8 @@ import { buildLocationFilter } from './filters.mjs';
  * @property {string} name        Entry name from portals.yml.
  * @property {string} provider    Provider id, or '' when none resolved.
  * @property {'ok'|'error'} status
- * @property {{key: string, title: string, url: string, company: string, location: string, postedAt?: number}[]} jobs  Postings that passed the title filter.
+ * @property {{key: string, title: string, url: string, company: string, location: string, posted: string, matchedOn: string, postedAt?: number}[]} jobs
+ *   Postings that passed the filters. `posted` is the board's date (YYYY-MM-DD) or ''; `matchedOn` lists the positive keywords the title matched.
  * @property {number} fetched     Postings the provider returned before filtering.
  * @property {boolean} complete   True only when the whole board was read, so a missing posting may count as closed.
  * @property {string} note        Why the read is partial, or the failure message.
@@ -65,6 +67,19 @@ async function runPool(items, limit, worker) {
   return out;
 }
 
+/** The board's posting date as YYYY-MM-DD, or '' when it is missing or implausible. */
+export function postedDate(postedAt, now = Date.now()) {
+  if (!Number.isFinite(postedAt)) return '';
+  // Before 2000 or more than two days ahead is a parsing slip, not a real date.
+  if (postedAt < Date.UTC(2000, 0, 1) || postedAt > now + 2 * 86_400_000) return '';
+  return new Date(postedAt).toISOString().slice(0, 10);
+}
+/** For each positive keyword, a matcher of its own, so the report can say which keyword let a title in. */
+function keywordMatchers(config, entry) {
+  const list = entry?.title_filter?.positive ?? config?.title_filter?.positive;
+  if (!Array.isArray(list)) return [];
+  return list.filter((k) => typeof k === 'string' && k.trim()).map((k) => ({ keyword: k.trim(), test: buildTitleFilter({ positive: [k] }) }));
+}
 /** Scan one entry. Never throws: a failure becomes an `error` result. */
 export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx = makeHttpCtx } = {}) {
   const started = Date.now();
@@ -77,6 +92,7 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
     const { provider } = resolved;
     const filter = entryTitleFilter(config, entry);
     const locationOk = buildLocationFilter(config?.location_filter);
+    const keywords = keywordMatchers(config, entry);
     const ctx = { ...makeCtx(), titleWanted: (title) => filter(title) };
     const raw = await withDeadline(() => provider.fetch(entry, ctx), timeoutMs ?? resolveSettings(config).company_timeout_seconds * 1000);
     if (!Array.isArray(raw)) return done({ provider: provider.id, note: 'provider returned something other than a list' });
@@ -93,7 +109,11 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
       seen.add(key);
       if (!filter(title)) continue;
       if (!locationOk(job)) continue;
-      const row = { key, title, url, company: cleanText(job.company) || entry.name, location: cleanText(job.location) };
+      const row = {
+        key, title, url, company: cleanText(job.company) || entry.name, location: cleanText(job.location),
+        posted: postedDate(job.postedAt),
+        matchedOn: keywords.filter((k) => k.test(title)).map((k) => k.keyword).join(', '),
+      };
       if (Number.isFinite(job.postedAt)) row.postedAt = job.postedAt;
       jobs.push(row);
     }
