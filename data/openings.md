@@ -1,2010 +1,202 @@
 # Openings
 
-_Last checked 2026-11-30 (UTC). 97 companies checked, 1 could not be checked. Baseline run: everything currently open was recorded as already seen. 0 new postings in the last 7 days, 1776 postings open now._
+_Last checked 2026-11-30 (UTC). 96 companies checked, 2 could not be checked, 5 read in part. 82 new postings in the last 7 days, 1858 postings open now._
+
+Every open posting: [all-open.md](all-open.md). Searchable table: [openings.csv](openings.csv).
+
+**Posted** is the date the job board gives (`-` when it gives none). **First seen** is the day this scanner first found the posting. **Matched on** is the title keyword that let the posting in.
 
 ## New in the last 7 days
 
-_Nothing yet. New postings will appear here from the next run._
-
-## Open now
-
-### Adobe (1)
-
-- [Senior AI Systems Engineer — C++ / Applied AI](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076) · San Jose · San Francisco · Seattle · New York · Chicago · Remote California · first seen 2026-11-30
-
-### Airbnb (8)
-
-- [Senior Mobile Software Engineer, Quality Engineering](https://careers.airbnb.com/positions/7453190?gh_jid=7453190) · Brazil - Remote · first seen 2026-11-28
-- [Senior Software Engineer Guest & Host](https://careers.airbnb.com/positions/8393912?gh_jid=8393912) · Remote, USA · first seen 2026-11-28
-- [Senior Software Engineer, Partner Ecosystems](https://careers.airbnb.com/positions/8406371?gh_jid=8406371) · Remote, USA · first seen 2026-11-28
-- [Senior Staff Software Engineer, Marketing Technology](https://careers.airbnb.com/positions/8095365?gh_jid=8095365) · Remote, USA · first seen 2026-11-28
-- [Senior Staff Software Engineer, Payments](https://careers.airbnb.com/positions/7525479?gh_jid=7525479) · Remote - Bengaluru, India · first seen 2026-11-28
-- [Software Engineer, Payments](https://careers.airbnb.com/positions/8274152?gh_jid=8274152) · Remote, USA · first seen 2026-11-28
-- [Staff Software Engineer, Cloud Infrastructure](https://careers.airbnb.com/positions/8257909?gh_jid=8257909) · Remote, USA · first seen 2026-11-28
-- [Staff Software Engineer, Payments (AirCover Insurance Platform)](https://careers.airbnb.com/positions/8259526?gh_jid=8259526) · Remote - USA · first seen 2026-11-28
-
-### Amazon (15)
-
-- [Associate Solutions Architect, APJ ECT SA (PACE)](https://www.amazon.jobs/en/jobs/10602203/associate-solutions-architect-apj-ect-sa-pace) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [IT Risk & AI Engineer, IT Risk](https://www.amazon.jobs/en/jobs/10595131/it-risk-ai-engineer-it-risk) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Senior Partner Solutions Architect, Migration & Modernization, AWS India](https://www.amazon.jobs/en/jobs/10590856/senior-partner-solutions-architect-migration-modernization-aws-india) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Senior Professional Services Cloud Architect, Professional Services, ProServe India](https://www.amazon.jobs/en/jobs/10586149/senior-professional-services-cloud-architect-professional-services-proserve-india) · Bengaluru, Karnataka, IND · Maharashtra, IND · Mumbai, Maharashtra, IND · first seen 2026-11-28
-- [Senior Solutions Architect, Great Lakes Higher Education](https://www.amazon.jobs/en/jobs/10567366/senior-solutions-architect-great-lakes-higher-education) · Indiana, USA · first seen 2026-11-28
-- [Software Development Engineer, Amazon Fulfillment Technology (AFT), Platform Engineering and Services](https://www.amazon.jobs/en/jobs/10570248/software-development-engineer-amazon-fulfillment-technology-aft-platform-engineering-and-services) · Hyderabad, Telangana, IND · first seen 2026-11-28
-- [Software Engineer II, Selection Monitoring, Selection Monitoring](https://www.amazon.jobs/en/jobs/10603048/software-engineer-ii-selection-monitoring-selection-monitoring) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Solutions Architect, Frontier AI Quality](https://www.amazon.jobs/en/jobs/10588349/solutions-architect-frontier-ai-quality) · Chennai, Tamil Nadu, IND · Hyderabad, Telangana, IND · first seen 2026-11-28
-- [Solutions Architect, MADS Support](https://www.amazon.jobs/en/jobs/10595436/solutions-architect-mads-support) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Partner Solutions Architect, AWS Partner Field India, AWS Partner Field, India](https://www.amazon.jobs/en/jobs/10571568/sr-partner-solutions-architect-aws-partner-field-india-aws-partner-field-india) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Partner Solutions Architect, AWS Partner Field, India](https://www.amazon.jobs/en/jobs/10590857/sr-partner-solutions-architect-aws-partner-field-india) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Software Engineer, Amazon Now](https://www.amazon.jobs/en/jobs/10579742/sr-software-engineer-amazon-now) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Solutions Architect, AWS Industries India - S&T](https://www.amazon.jobs/en/jobs/10568797/sr-solutions-architect-aws-industries-india-s-t) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-- [Sr Solutions Architect, AWS Industries India - S&T](https://www.amazon.jobs/en/jobs/10598923/sr-solutions-architect-aws-industries-india-s-t) · Gurugram, Haryana, IND · first seen 2026-11-28
-- [Sr. Software Engineer, AI Trust and Innovation](https://www.amazon.jobs/en/jobs/10596568/sr-software-engineer-ai-trust-and-innovation) · Bengaluru, Karnataka, IND · first seen 2026-11-28
-
-### Apple (50)
-
-- [Applied AI Engineer](https://jobs.apple.com/en-us/details/200692393-0321/applied-ai-engineer?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Data & AI Engineer - Find My](https://jobs.apple.com/en-us/details/200687173-1052/data-ai-engineer-find-my?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Database Engineer (PostgreSQL SRE)](https://jobs.apple.com/en-us/details/200686703-0321/database-engineer-postgresql-sre?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Database Engineer (PostgreSQL SRE)](https://jobs.apple.com/en-us/details/200686703-1052/database-engineer-postgresql-sre?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [DevOps Engineer - Marcom](https://jobs.apple.com/en-us/details/200684055-1052/devops-engineer-marcom?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [DevOps Engineer, Retail Engineering](https://jobs.apple.com/en-us/details/200682338-1052/devops-engineer-retail-engineering?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Full Stack Engineer - Python](https://jobs.apple.com/en-us/details/200688733-1052/full-stack-engineer-python?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Integration Engineering - Software Engineer](https://jobs.apple.com/en-us/details/200686704-1052/integration-engineering-software-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Integration Engineering - Software Engineer](https://jobs.apple.com/en-us/details/200684375-1052/integration-engineering-software-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Integration Engineering - Software Engineer](https://jobs.apple.com/en-us/details/200676516-1052/integration-engineering-software-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Integration Engineering - Software Engineer](https://jobs.apple.com/en-us/details/200691504-1052/integration-engineering-software-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Java Backend Engineer- Retail Engineering](https://jobs.apple.com/en-us/details/200687867-1052/java-backend-engineer-retail-engineering?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Applied AI Engineer - AiDP](https://jobs.apple.com/en-us/details/200692391-0321/senior-applied-ai-engineer-aidp?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Senior Cloud Software Engineer, Find My](https://jobs.apple.com/en-us/details/200684765-1052/senior-cloud-software-engineer-find-my?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Data Platform Engineer - Ads](https://jobs.apple.com/en-us/details/200694255-1052/senior-data-platform-engineer-ads?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://jobs.apple.com/en-us/details/200663509-1052/senior-site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer](https://jobs.apple.com/en-us/details/200661775-1052/senior-software-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer - Apple Pay](https://jobs.apple.com/en-us/details/200694246-1052/senior-software-engineer-apple-pay?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer – Content Management Systems](https://jobs.apple.com/en-us/details/200684114-0321/senior-software-engineer-content-management-systems?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (Java Backend) ,Retail Engineering](https://jobs.apple.com/en-us/details/200686077-1052/senior-software-engineer-java-backend-retail-engineering?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer (Java, Spring Boot and Microservices), Customer Systems](https://jobs.apple.com/en-us/details/200677847-0321/senior-software-engineer-java-spring-boot-and-microservices-customer-systems?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (Java, Spring Boot and Microservices), Customer Systems](https://jobs.apple.com/en-us/details/200677847-1052/senior-software-engineer-java-spring-boot-and-microservices-customer-systems?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer, Find My](https://jobs.apple.com/en-us/details/200685001-1052/senior-software-engineer-find-my?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineering Manager](https://jobs.apple.com/en-us/details/200694273-0321/senior-software-engineering-manager?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineering Manager – Manufacturing Intelligence, Agentic Systems & Physical AI](https://jobs.apple.com/en-us/details/200673779-0321/senior-software-engineering-manager-manufacturing-intelligence-agentic-systems-physical-ai?team=OPMFG) · Bengaluru, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200647012-1052/site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200659302-1052/site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200684782-1052/site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200684775-1052/site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200690092-1052/site-reliability-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer - AI & Data Platforms](https://jobs.apple.com/en-us/details/200656049-1052/site-reliability-engineer-ai-data-platforms?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Site Reliability Engineer - Apple Services Engineering](https://jobs.apple.com/en-us/details/200682920-0321/site-reliability-engineer-apple-services-engineering?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Site Reliability Engineer - Data Platforms, Apple Services Engineering](https://jobs.apple.com/en-us/details/200696916-0321/site-reliability-engineer-data-platforms-apple-services-engineering?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Agent Development](https://jobs.apple.com/en-us/details/200690641-1052/software-engineer-agent-development?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer - AI & Data Platforms](https://jobs.apple.com/en-us/details/200696143-1052/software-engineer-ai-data-platforms?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer - Content Management Systems](https://jobs.apple.com/en-us/details/200684126-0321/software-engineer-content-management-systems?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Digital Asset Management](https://jobs.apple.com/en-us/details/200686075-0321/software-engineer-digital-asset-management?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Java, Spring Boot and Microservices](https://jobs.apple.com/en-us/details/200677836-0321/software-engineer-java-spring-boot-and-microservices?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Java, Spring Boot and Microservices](https://jobs.apple.com/en-us/details/200677836-1052/software-engineer-java-spring-boot-and-microservices?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer — Search & Indexing Platform, Apple Ads](https://jobs.apple.com/en-us/details/200672541-1052/software-engineer-search-indexing-platform-apple-ads?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer : AI](https://jobs.apple.com/en-us/details/200689026-0321/software-engineer-ai?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer : AI](https://jobs.apple.com/en-us/details/200689026-1052/software-engineer-ai?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer : Data & AI](https://jobs.apple.com/en-us/details/200674511-1052/software-engineer-data-ai?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineer : Data & AI](https://jobs.apple.com/en-us/details/200674511-0321/software-engineer-data-ai?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer, Cloud Networking (Test Automation)](https://jobs.apple.com/en-us/details/200685067-0321/software-engineer-cloud-networking-test-automation?team=SFTWR) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineering Manager - SCI](https://jobs.apple.com/en-us/details/200693392-1052/software-engineering-manager-sci?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Site Reliability Engineer - AI & Data Platforms](https://jobs.apple.com/en-us/details/200691522-1052/software-site-reliability-engineer-ai-data-platforms?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Software Site Reliability Engineer - AI & Data Platforms](https://jobs.apple.com/en-us/details/200691519-1052/software-site-reliability-engineer-ai-data-platforms?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Sr. DevOps Engineer](https://jobs.apple.com/en-us/details/200683744-1052/sr-devops-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-- [Voice Platform Engineer](https://jobs.apple.com/en-us/details/200680900-1052/voice-platform-engineer?team=SFTWR) · Hyderabad, India · first seen 2026-11-30
-
-### Arcana.io (4)
-
-- [DevOps Engineer](https://job-boards.greenhouse.io/arcanaanalytics/jobs/4022384009) · Bangalore · first seen 2026-11-28
-- [Senior AI Engineer — Inference & Agent Systems](https://job-boards.greenhouse.io/arcanaanalytics/jobs/4169688009) · Bangalore, Hybrid · first seen 2026-11-28
-- [Staff Software Engineer](https://job-boards.greenhouse.io/arcanaanalytics/jobs/4005211009) · Bangalore, Hybrid · first seen 2026-11-28
-- [Staff Software Engineer (Data Platform)](https://job-boards.greenhouse.io/arcanaanalytics/jobs/4157531009) · Bangalore, Hybrid · first seen 2026-11-28
-
-### Arcesium (1)
-
-- [Software Engineer III - Linux & AWS](https://job-boards.greenhouse.io/arcesiumllc/jobs/5240786007) · Hyderabad · first seen 2026-11-30
-
-### Arista Networks (33)
-
-- [BIOS Senior/Lead Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000162139267-bios-senior-lead-software-engineer) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [C++ Senior Software Engineer - Linux Kernel](https://jobs.smartrecruiters.com/aristanetworks/744000151579709-c-senior-software-engineer-linux-kernel) · Budapest, , Hungary, Remote · first seen 2026-11-30
-- [Diagnostics Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000143091750-diagnostics-software-engineer) · Bengaluru, KA, India · first seen 2026-11-30
-- [Expert/Principal Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000162145878-expert-principal-software-engineer) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [FedRAMP Site Reliability Engineer (FedSRE) - CloudVision](https://jobs.smartrecruiters.com/aristanetworks/744000150196345-fedramp-site-reliability-engineer-fedsre-cloudvision) · Remote, , United States, Remote · first seen 2026-11-30
-- [Golang Engineer - SRE Engineering Productivity](https://jobs.smartrecruiters.com/aristanetworks/744000151595739-golang-engineer-sre-engineering-productivity) · Dublin, County Dublin, Ireland, Remote · first seen 2026-11-30
-- [PCIe Senior/Lead Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000153613050-pcie-senior-lead-software-engineer) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Senior Site Reliability Engineer (SRE) – CloudVision as a Service (CVaaS)](https://jobs.smartrecruiters.com/aristanetworks/744000137194499-senior-site-reliability-engineer-sre-cloudvision-as-a-service-cvaas) · Santa Clara, CA, United States, Remote · first seen 2026-11-30
-- [Senior Software Engineer - C++ - Platform - Romania](https://jobs.smartrecruiters.com/aristanetworks/744000151579959-senior-software-engineer-c-platform-romania) · Bucharest, Bucharest, Romania, Remote · first seen 2026-11-30
-- [Senior Software Engineer - Engineering Productivity](https://jobs.smartrecruiters.com/aristanetworks/744000139029389-senior-software-engineer-engineering-productivity) · Poland - Remote, , Poland · first seen 2026-11-30
-- [Senior Software Engineer - Layer1 - C++](https://jobs.smartrecruiters.com/aristanetworks/744000151901889-senior-software-engineer-layer1-c) · Dublin, County Dublin, Ireland, Remote · first seen 2026-11-30
-- [Senior Software Engineer, Layer1](https://jobs.smartrecruiters.com/aristanetworks/744000142624034-senior-software-engineer-layer1) · Poland - Remote, , Poland, Remote · first seen 2026-11-30
-- [Senior Software Engineer, Linux Kernel](https://jobs.smartrecruiters.com/aristanetworks/744000153613909-senior-software-engineer-linux-kernel) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Senior/Lead Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000153614119-senior-lead-software-engineer) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Senior/Lead Software Engineer (Packet Forwarding Engines)](https://jobs.smartrecruiters.com/aristanetworks/744000162150889-senior-lead-software-engineer-packet-forwarding-engines) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Senior/Lead Software Engineer, Layer1](https://jobs.smartrecruiters.com/aristanetworks/744000162183949-senior-lead-software-engineer-layer1) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Senior/Lead Software Engineer, Network Systems](https://jobs.smartrecruiters.com/aristanetworks/744000145335619-senior-lead-software-engineer-network-systems) · Vancouver, BC, Canada, Remote · first seen 2026-11-30
-- [Site Reliability Engineer - SRE (Platform Software Team)](https://jobs.smartrecruiters.com/aristanetworks/744000146960659-site-reliability-engineer-sre-platform-software-team) · Bengaluru, KA, India · first seen 2026-11-30
-- [Site Reliability Engineer (SRE/ DevOps) - Engineering Productivity](https://jobs.smartrecruiters.com/aristanetworks/744000139028051-site-reliability-engineer-sre-devops-engineering-productivity) · Poland - Remote, , Poland, Remote · first seen 2026-11-30
-- [Software Developer(SRE) - CloudVision as a Service (CVaaS)](https://jobs.smartrecruiters.com/aristanetworks/744000158051849-software-developer-sre-cloudvision-as-a-service-cvaas) · Bengaluru, KA, India · first seen 2026-11-30
-- [Software Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000136864309-software-engineer) · Poland - Remote, , Poland, Remote · first seen 2026-11-30
-- [Software Engineer - Linux Kernel](https://jobs.smartrecruiters.com/aristanetworks/744000125812964-software-engineer-linux-kernel) · Poland - Remote, , Poland · first seen 2026-11-30
-- [Software Engineer - Platform Team - C++ on Linux](https://jobs.smartrecruiters.com/aristanetworks/744000142853189-software-engineer-platform-team-c-on-linux) · Budapest, , Hungary, Remote · first seen 2026-11-30
-- [Software Engineer - SONiC](https://jobs.smartrecruiters.com/aristanetworks/744000125810320-software-engineer-sonic) · Kraków, Lesser Poland Voivodeship, Poland, Remote · first seen 2026-11-30
-- [Software Engineer (Platform/EOS/Networking)](https://jobs.smartrecruiters.com/aristanetworks/744000157964409-software-engineer-platform-eos-networking) · Bengaluru, KA, India · first seen 2026-11-30
-- [Software Engineer (Platform/EOS/Networking)](https://jobs.smartrecruiters.com/aristanetworks/744000103241897-software-engineer-platform-eos-networking) · Chennai, TN, India · first seen 2026-11-30
-- [Software Engineer (Routing Protocols)](https://jobs.smartrecruiters.com/aristanetworks/744000101547755-software-engineer-routing-protocols) · Bengaluru, KA, India · first seen 2026-11-30
-- [Software Engineer (Routing Protocols/ Systems)](https://jobs.smartrecruiters.com/aristanetworks/744000163144459-software-engineer-routing-protocols-systems) · Pune, MH, India · first seen 2026-11-30
-- [Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)](https://jobs.smartrecruiters.com/aristanetworks/744000050199285-software-engineer-cloud-eos-team-poland-romania-hungary-greece) · Remote, , Ireland, Remote · first seen 2026-11-30
-- [Software Engineer- SONiC](https://jobs.smartrecruiters.com/aristanetworks/744000103096425-software-engineer-sonic) · Bengaluru, KA, India · first seen 2026-11-30
-- [Software Engineer-Kernel/Driver](https://jobs.smartrecruiters.com/aristanetworks/744000150058443-software-engineer-kernel-driver) · Bengaluru, KA, India · first seen 2026-11-30
-- [Software Engineer, Kernel and BIOS - Dublin, Ireland](https://jobs.smartrecruiters.com/aristanetworks/744000151857180-software-engineer-kernel-and-bios-dublin-ireland) · Budapest, , Hungary, Remote · first seen 2026-11-30
-- [Software Engineer, Layer1](https://jobs.smartrecruiters.com/aristanetworks/744000142622720-software-engineer-layer1) · Poland - Remote, , Poland, Remote · first seen 2026-11-30
-
-### Atlassian (28)
-
-- [Backend Software Engineer](https://careers-americas.icims.com/jobs/25539/backend-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Backend Software Engineer](https://careers-americas.icims.com/jobs/27794/backend-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
-- [Full Stack Software Engineer](https://careers-americas.icims.com/jobs/25561/full-stack-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Full Stack Software Engineer](https://careers-americas.icims.com/jobs/25566/full-stack-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
-- [Partner Solutions Architect](https://careers-apac-atlassian.icims.com/jobs/27392/partner-solutions-architect/job) · Singapore - Singapore - Central Singapore Singapore; Remote - Remote · first seen 2026-11-28
-- [Principal Backend Software Engineer](https://careers-americas.icims.com/jobs/25586/principal-backend-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Principal Data Platform Engineer](https://careers-apac-atlassian.icims.com/jobs/27391/principal-data-platform-engineer/job) · Remote - India - Remote; Remote - Remote; Bengaluru - India - Bengaluru, 560071 India · first seen 2026-11-28
-- [Principal Software Engineer - Encryption](https://globalcareers-atlassian.icims.com/jobs/26552/principal-software-engineer---encryption/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
-- [Principal Software Engineer - Trusted Data Platform](https://globalcareers-atlassian.icims.com/jobs/26748/principal-software-engineer---trusted-data-platform/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
-- [Principal Solutions Architect \| DX](https://careers-americas.icims.com/jobs/26318/principal-solutions-architect-%7c-dx/job) · Salt Lake City - United States - Salt Lake City, Utah 84044 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Backend Software Engineer](https://careers-americas.icims.com/jobs/25558/senior-backend-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Backend Software Engineer](https://careers-americas.icims.com/jobs/27790/senior-backend-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
-- [Senior Backend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/25569/senior-backend-software-engineer/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
-- [Senior Backend Software Engineer, DX](https://careers-americas.icims.com/jobs/27730/senior-backend-software-engineer%2c-dx/job) · Remote - Americas - Remote; Remote - Remote · first seen 2026-11-28
-- [Senior Data Platform Engineer](https://careers-apac-atlassian.icims.com/jobs/27230/senior-data-platform-engineer/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
-- [Senior Frontend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/25698/senior-frontend-software-engineer/job) · Remote - India - Remote; Remote - Remote · first seen 2026-11-28
-- [Senior Frontend Software Engineer](https://globalcareers-atlassian.icims.com/jobs/27184/senior-frontend-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
-- [Senior Full Stack Software Engineer](https://careers-americas.icims.com/jobs/25546/senior-full-stack-software-engineer/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Full Stack Software Engineer](https://careers-americas.icims.com/jobs/27805/senior-full-stack-software-engineer/job) · Canada - Canada; Remote - Remote · first seen 2026-11-28
-- [Senior Fullstack Software Engineer, DX](https://globalcareers-atlassian.icims.com/jobs/26664/senior-fullstack-software-engineer%2c-dx/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Partner Solutions Architect - Cloud Platform](https://careers-americas.icims.com/jobs/27278/senior-partner-solutions-architect---cloud-platform/job) · San Francisco - United States - San Francisco, California 94104 United States; Remote - Remote · first seen 2026-11-28
-- [Senior Partner Solutions Architect - ITSM/ESM](https://globalcareers-atlassian.icims.com/jobs/27091/senior-partner-solutions-architect---itsm-esm/job) · London - United Kingdom - London, EC1V United Kingdom; Remote - UK - Remote · first seen 2026-11-28
-- [Senior Principal Software Engineer JIRA Search](https://careers-apac-atlassian.icims.com/jobs/27121/senior-principal-software-engineer-jira-search/job) · Bengaluru - India - Bengaluru, 560071 India; Remote - Remote · first seen 2026-11-28
-- [Senior Software Engineer](https://careers-apac-atlassian.icims.com/jobs/26757/senior-software-engineer/job) · first seen 2026-11-28
-- [Senior Software Engineer - Trusted Data Platform](https://careers-apac-atlassian.icims.com/jobs/26751/senior-software-engineer---trusted-data-platform/job) · Remote - India - Remote; Remote - Remote; Bengaluru - India - Bengaluru, 560071 India · first seen 2026-11-28
-- [Senior Solutions Architect](https://careers-americas.icims.com/jobs/26716/senior-solutions-architect/job) · Remote - Americas - Remote; Remote - Remote · first seen 2026-11-28
-- [Senior Solutions Architect](https://careers-australia-atlassian.icims.com/jobs/26323/senior-solutions-architect/job) · Sydney - Australia - Sydney, 2000 Australia; Remote - Remote · first seen 2026-11-28
-- [Senior Solutions Architect \| DX](https://globalcareers-atlassian.icims.com/jobs/26327/senior-solutions-architect-%7c-dx/job) · London - United Kingdom - London, EC1V United Kingdom; Remote - UK - Remote · first seen 2026-11-28
-
-### Bloomberg (4)
-
-- [Senior Software Engineer - Electronic Trading, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Electronic-Trading-Pune/20031) · Pune, India · first seen 2026-11-30
-- [Senior Software Engineer - Insights Platform, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Insights-Platform-Pune/19982) · Pune, India · first seen 2026-11-30
-- [Senior Software Engineer —BPaaS (Pune)](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-BPaaS-Pune/45852) · Pune, India · first seen 2026-11-30
-- [Software Engineering Team Leader (Engineering Manager) -Anomaly Platform, Pune](https://bloomberg.avature.net/careers/JobDetail/Software-Engineering-Team-Leader-Engineering-Manager-Anomaly-Platform-Pune/21041) · Pune, India · first seen 2026-11-30
-
-### Booking Holdings (3)
-
-- [Full Stack Engineer II](https://jobs.booking.com/jobs/30583) · Bangalore, India · first seen 2026-11-30
-- [Platform Engineer II](https://jobs.booking.com/jobs/30642) · Bangalore, India · first seen 2026-11-30
-- [Senior Platform Engineer I](https://jobs.booking.com/jobs/30077) · Bangalore, India · first seen 2026-11-30
-
-### Calendly (2)
-
-- [Senior Full Stack Engineer, Website Development](https://job-boards.greenhouse.io/calendly/jobs/8846049002) · Remote - US · first seen 2026-11-30
-- [Staff Platform Engineer](https://job-boards.greenhouse.io/calendly/jobs/8628979002) · Remote - US · first seen 2026-11-30
-
-### Celonis (6)
-
-- [Applied AI Value Consultant](https://job-boards.greenhouse.io/celonis/jobs/8016645003?gh_jid=8016645003) · Remote, Canada · first seen 2026-11-30
-- [Full stack AI Engineer](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003) · Bangalore, India · first seen 2026-11-30
-- [Lead Solutions Architect](https://job-boards.greenhouse.io/celonis/jobs/8037525003?gh_jid=8037525003) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer](https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003) · Bangalore, India · first seen 2026-11-30
-- [Solutions Architect](https://job-boards.greenhouse.io/celonis/jobs/7991058003?gh_jid=7991058003) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://job-boards.greenhouse.io/celonis/jobs/7791343003?gh_jid=7791343003) · Bangalore, India · first seen 2026-11-30
-
-### Cisco (106)
-
-- [AI Engineer](https://careers.cisco.com/global/en/job/2028964/AI-Engineer) · Bangalore, India · first seen 2026-11-30
-- [DevSecOps Engineer – AI & Cloud Security](https://careers.cisco.com/global/en/job/2029201/DevSecOps-Engineer-AI-Cloud-Security) · Bangalore, India · first seen 2026-11-30
-- [Director, Software Engineering \| ( Enterprise Systems, ERP's & Supply Chain )](https://careers.cisco.com/global/en/job/2020964/Director-Software-Engineering-Enterprise-Systems-ERP-s-Supply-Chain) · Bangalore, India · first seen 2026-11-30
-- [IT Software Engineer](https://careers.cisco.com/global/en/job/2026343/IT-Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Leader, Software Engineering](https://careers.cisco.com/global/en/job/2030029/Leader-Software-Engineering) · Bangalore, India · first seen 2026-11-30
-- [Leader, Software Engineering](https://careers.cisco.com/global/en/job/2031224/Leader-Software-Engineering) · Bangalore, India · first seen 2026-11-30
-- [Leader, Software Engineering](https://careers.cisco.com/global/en/job/2031220/Leader-Software-Engineering) · Bangalore, India · first seen 2026-11-30
-- [Leader, Software Engineering \| 7+ years, SW engg background, 2+ years in people leader role](https://careers.cisco.com/global/en/job/2030931/Leader-Software-Engineering-7-years-SW-engg-background-2-years-in-people-leader-role) · Bangalore, India · first seen 2026-11-30
-- [Platform Software Engineer - GoLang, Kubernetes (4 - 8 yrs)](https://careers.cisco.com/global/en/job/2030292/Platform-Software-Engineer-GoLang-Kubernetes-4-8-yrs) · Bangalore, India · first seen 2026-11-30
-- [Security Software Engineering Technical Leader--Cisco Intersight](https://careers.cisco.com/global/en/job/2028196/Security-Software-Engineering-Technical-Leader-Cisco-Intersight) · Bangalore, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://careers.cisco.com/global/en/job/2015509/Senior-Site-Reliability-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - C/C++ Networking & Security](https://careers.cisco.com/global/en/job/2011857/Senior-Software-Engineer-C-C-Networking-Security) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - C/C++, IIoT Wireless & Satellite Networking \|8-12 years](https://careers.cisco.com/global/en/job/2016548/Senior-Software-Engineer-C-C-IIoT-Wireless-Satellite-Networking-8-12-years) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer – Java Full Stack, ReactJS & Networking from 8+ Years (Open)](https://careers.cisco.com/global/en/job/2029295/Senior-Software-Engineer-Java-Full-Stack-ReactJS-Networking-from-8-Years-Open) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer Infrastructure Platform - strong Go/Python/Java, Kubernetes Controllers, Operators, CRDs, Kafka, PostgreSQL, and distributed systems 8 to 10 years](https://careers.cisco.com/global/en/job/2030293/Senior-Software-Engineer-Infrastructure-Platform-strong-Go-Python-Java-Kubernetes-Controllers-Operators-CRDs-Kafka-PostgreSQL-and-distributed-systems-8-to-10-years) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer(Fullstack/RoR/Python)](https://careers.cisco.com/global/en/job/2023724/Senior-Software-Engineer-Fullstack-RoR-Python) · Bangalore, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://careers.cisco.com/global/en/job/2030089/Site-Reliability-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Site Reliability Engineer - Any Database Stack (ElastiCache/Redis) \| AWS \| Terraform \| Ansible \| Jenkins (4-7 Years)](https://careers.cisco.com/global/en/job/2028838/Site-Reliability-Engineer-Any-Database-Stack-ElastiCache-Redis-AWS-Terraform-Ansible-Jenkins-4-7-Years) · Bangalore, India · first seen 2026-11-30
-- [Site Reliability Engineer - Devops, AWS, Python/GO - 8 to 10 years](https://careers.cisco.com/global/en/job/2028704/Site-Reliability-Engineer-Devops-AWS-Python-GO-8-to-10-years) · Bangalore, India · first seen 2026-11-30
-- [Site Reliability Engineer - Python, Splunk- Telecom Product - 4+ Years](https://careers.cisco.com/global/en/job/2030581/Site-Reliability-Engineer-Python-Splunk-Telecom-Product-4-Years) · Bangalore, India · first seen 2026-11-30
-- [Site Reliability Engineer - Python, Splunk- Telecom Product - 7+ Years](https://careers.cisco.com/global/en/job/2030683/Site-Reliability-Engineer-Python-Splunk-Telecom-Product-7-Years) · Bangalore, India · first seen 2026-11-30
-- [Software engineer](https://careers.cisco.com/global/en/job/2027739/Software-engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026331/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2027270/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026818/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026817/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026395/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2023746/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2030320/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2029412/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2029079/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2027972/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2027065/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2030616/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2030171/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2031308/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2025032/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2025525/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2031718/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2031151/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2025113/Software-Engineer) · Hyderabad, Telangāna, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026136/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026383/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2026638/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2027309/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2031250/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2030036/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2029326/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer](https://careers.cisco.com/global/en/job/2031813/Software-Engineer) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - 5 to 8yrs - Java, CI/CD, Cloud Deployments](https://careers.cisco.com/global/en/job/2024519/Software-Engineer-5-to-8yrs-Java-CI-CD-Cloud-Deployments) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - 9+ yrs - Full Stack development (React.js/Angular, Java/Python)](https://careers.cisco.com/global/en/job/2016783/Software-Engineer-9-yrs-Full-Stack-development-React-js-Angular-Java-Python) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - C Programming \| Linux \| Hardware Protocol - BLR , 8+ yrs](https://careers.cisco.com/global/en/job/2023643/Software-Engineer-C-Programming-Linux-Hardware-Protocol-BLR-8-yrs) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - C/C++ Networking & Security](https://careers.cisco.com/global/en/job/2024167/Software-Engineer-C-C-Networking-Security) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - C/C++ programmer, Linux, Python Scripting - 5 to 8 years - Bangalore](https://careers.cisco.com/global/en/job/2026814/Software-Engineer-C-C-programmer-Linux-Python-Scripting-5-to-8-years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - Go/Python Distributed Systems - 7 to 12 yrs - BLR](https://careers.cisco.com/global/en/job/2031432/Software-Engineer-Go-Python-Distributed-Systems-7-to-12-yrs-BLR) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - Golang/Python, Kubernetes, Kubernetes Operators, CRDs, Kafka, cloud infrastructure - 4 to 8 years](https://careers.cisco.com/global/en/job/2019423/Software-Engineer-Golang-Python-Kubernetes-Kubernetes-Operators-CRDs-Kafka-cloud-infrastructure-4-to-8-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - Intersight Software and Product Security](https://careers.cisco.com/global/en/job/2027719/Software-Engineer-Intersight-Software-and-Product-Security) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - Siemens Teamcenter PLM, 9-13 Yrs, Bangalore](https://careers.cisco.com/global/en/job/2030912/Software-Engineer-Siemens-Teamcenter-PLM-9-13-Yrs-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer - SRE/Devops, CI/CD, Jenkins, Github - 7 to 10 years - Bangalore](https://careers.cisco.com/global/en/job/2031313/Software-Engineer-SRE-Devops-CI-CD-Jenkins-Github-7-to-10-years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – AI & Agentic Systems - 4to8yrs - Python, C/C++, AI/ML(LLM, RAG), IEEE 802.1AE MACsec & IEEE 802.1X MKA, Networking](https://careers.cisco.com/global/en/job/2029280/Software-Engineer-AI-Agentic-Systems-4to8yrs-Python-C-C-AI-ML-LLM-RAG-IEEE-802-1AE-MACsec-IEEE-802-1X-MKA-Networking) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – AI & Agentic Systems - 4to8yrs - Python, C/C++, LTE/5G, Networking](https://careers.cisco.com/global/en/job/2029278/Software-Engineer-AI-Agentic-Systems-4to8yrs-Python-C-C-LTE-5G-Networking) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – Full Stack](https://careers.cisco.com/global/en/job/2029300/Software-Engineer-Full-Stack) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – Golang/Python \| Kubernetes Cluster Management, Operators, CRDs & Cloud Infrastructure \| 8–10 Years](https://careers.cisco.com/global/en/job/2019431/Software-Engineer-Golang-Python-Kubernetes-Cluster-Management-Operators-CRDs-Cloud-Infrastructure-8-10-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – Industrial IoT - 8to12yrs - C/C++, Python, Networking, Security, AI/ML](https://careers.cisco.com/global/en/job/2029281/Software-Engineer-Industrial-IoT-8to12yrs-C-C-Python-Networking-Security-AI-ML) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer – Java Full Stack, ReactJS & Networking from 4+ Years](https://careers.cisco.com/global/en/job/2029299/Software-Engineer-Java-Full-Stack-ReactJS-Networking-from-4-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)](https://careers.cisco.com/global/en/job/2022839/Software-Engineer-C-C-Python-scripting-L2-L3-Networking-5-9-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)](https://careers.cisco.com/global/en/job/2029294/Software-Engineer-C-C-Python-scripting-L2-L3-Networking-5-9-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Backend\| Python\| Docker\| Kubernetes\| 3-6 Years)](https://careers.cisco.com/global/en/job/2031321/Software-Engineer-Backend-Python-Docker-Kubernetes-3-6-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Backend\| Python\| Docker\| Kubernetes\| 6-8 Years)](https://careers.cisco.com/global/en/job/2031328/Software-Engineer-Backend-Python-Docker-Kubernetes-6-8-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Java, React, Wireless)](https://careers.cisco.com/global/en/job/2029080/Software-Engineer-Java-React-Wireless) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Kafka, distributed databases, AWS, Golang/Java, Clickhouse \| 8-12 Years \| Bangalore)](https://careers.cisco.com/global/en/job/2024399/Software-Engineer-Kafka-distributed-databases-AWS-Golang-Java-Clickhouse-8-12-Years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging \| 4-9 years \| Bangalore)](https://careers.cisco.com/global/en/job/2025101/Software-Engineer-Networking-protocols-Broadband-Network-Gateway-BNG-Linux-Pipeline-Debugging-4-9-years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Python, Go, Ansible \| 8-12 yrs)](https://careers.cisco.com/global/en/job/2026953/Software-Engineer-Python-Go-Ansible-8-12-yrs) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer (Python, Go, Ansible \| 8-12 yrs))](https://careers.cisco.com/global/en/job/2026955/Software-Engineer-Python-Go-Ansible-8-12-yrs) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| C or C++, Packet/Slow Path , L2& L3 Protocols \| Bangalore \| 5 to 7 years](https://careers.cisco.com/global/en/job/2025445/Software-Engineer-C-or-C-Packet-Slow-Path-L2-L3-Protocols-Bangalore-5-to-7-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| C or C++, Packet/Slow Path , L2& L3 Protocols \| Bangalore \| 7 + to 10 years](https://careers.cisco.com/global/en/job/2025395/Software-Engineer-C-or-C-Packet-Slow-Path-L2-L3-Protocols-Bangalore-7-to-10-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| C/C++, L2/L3 protocols, Optical networking \|4-8 Years](https://careers.cisco.com/global/en/job/2026394/Software-Engineer-C-C-L2-L3-protocols-Optical-networking-4-8-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| Cloud Native BNG Solution Testing, Scale & Performance, Python \| 8-12 year](https://careers.cisco.com/global/en/job/2025251/Software-Engineer-Cloud-Native-BNG-Solution-Testing-Scale-Performance-Python-8-12-year) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| Distributed System + Fullstack (Python,Go, Java) + AI - 4+ years](https://careers.cisco.com/global/en/job/2029414/Software-Engineer-Distributed-System-Fullstack-Python-Go-Java-AI-4-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| Distributed System + Fullstack (Python,Go, Java) + AI - 7+ years](https://careers.cisco.com/global/en/job/2029672/Software-Engineer-Distributed-System-Fullstack-Python-Go-Java-AI-7-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| GO Programming, Cloud-Native, PPPOE/IPOE, Microservices, DHCPV4/DHCPV6 \| 8-14 Years](https://careers.cisco.com/global/en/job/2025245/Software-Engineer-GO-Programming-Cloud-Native-PPPOE-IPOE-Microservices-DHCPV4-DHCPV6-8-14-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| Golang, AWS, K8's, Microservices \| 7 to 11 Years \| Bangalore](https://careers.cisco.com/global/en/job/2031415/Software-Engineer-Golang-AWS-K8-s-Microservices-7-to-11-Years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer \| Python Automation Testing, L2/L3 Protocols \| 4-8 years](https://careers.cisco.com/global/en/job/2031249/Software-Engineer-Python-Automation-Testing-L2-L3-Protocols-4-8-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer\_5+ yearsPython, React & Distributed Systems\_Bangalore](https://careers.cisco.com/global/en/job/2031048/Software-Engineer-5-yearsPython-React-Distributed-Systems-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer- 2- 4years- AI Native, Python, Golang, Java](https://careers.cisco.com/global/en/job/2031715/Software-Engineer-2-4years-AI-Native-Python-Golang-Java) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer- 2- 4years- AI Native, Python, Golang, Java](https://careers.cisco.com/global/en/job/2031717/Software-Engineer-2-4years-AI-Native-Python-Golang-Java) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer- C/C++, Networking, Datapath, L2/L3, Forwarding - 4 to 8 yrs \| BLR](https://careers.cisco.com/global/en/job/2030188/Software-Engineer-C-C-Networking-Datapath-L2-L3-Forwarding-4-to-8-yrs-BLR) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer- C/C++, Python, Networking](https://careers.cisco.com/global/en/job/2029267/Software-Engineer-C-C-Python-Networking) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer-Python Automation \|Optical Technologies\| 4 to 9yrs \| Bangalore](https://careers.cisco.com/global/en/job/2026672/Software-Engineer-Python-Automation-Optical-Technologies-4-to-9yrs-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer, Delivery Platform](https://careers.cisco.com/global/en/job/2017487/Software-Engineer-Delivery-Platform) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer, Silicon One Software- Customer Experience - SDK - L2/L3](https://careers.cisco.com/global/en/job/2015832/Software-Engineer-Silicon-One-Software-Customer-Experience-SDK-L2-L3) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer: C/C++/Python & Layer 2 (L2), Layer 3 (L3), VXLAN \| 5 to 9yrs\| Bangalore](https://careers.cisco.com/global/en/job/2028666/Software-Engineer-C-C-Python-Layer-2-L2-Layer-3-L3-VXLAN-5-to-9yrs-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer/Platform Engineer - Kubernetes + Golang/Python + AI (5+ Years)](https://careers.cisco.com/global/en/job/2024098/Software-Engineer-Platform-Engineer-Kubernetes-Golang-Python-AI-5-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader - 12+yrs - C/C++, Wireless, Linux/RTOS/Networking OS internals](https://careers.cisco.com/global/en/job/2017385/Software-Engineering-Technical-Leader-12-yrs-C-C-Wireless-Linux-RTOS-Networking-OS-internals) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader - Backend \|. Networking (12+ Years)](https://careers.cisco.com/global/en/job/2022018/Software-Engineering-Technical-Leader-Backend-Networking-12-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader - Customer Experience / SDK - L2/L3, MPLS](https://careers.cisco.com/global/en/job/2015829/Software-Engineering-Technical-Leader-Customer-Experience-SDK-L2-L3-MPLS) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader - Devops/SRE, AWS, Python/Go - 9 - 14 years](https://careers.cisco.com/global/en/job/2023378/Software-Engineering-Technical-Leader-Devops-SRE-AWS-Python-Go-9-14-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader - Distributed Systems, Microservices, Cloud Native Architecture \|10+ yrs](https://careers.cisco.com/global/en/job/2027200/Software-Engineering-Technical-Leader-Distributed-Systems-Microservices-Cloud-Native-Architecture-10-yrs) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader (Backend\| Python\| Docker\| Kubernetes\| 8+ Years)](https://careers.cisco.com/global/en/job/2031322/Software-Engineering-Technical-Leader-Backend-Python-Docker-Kubernetes-8-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader (CASB, Cloud Security, SAAS \| 8-13 years \| Bangalore)](https://careers.cisco.com/global/en/job/2023480/Software-Engineering-Technical-Leader-CASB-Cloud-Security-SAAS-8-13-years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader \| Enterprise AI Platforms, Infrastructure & Automation](https://careers.cisco.com/global/en/job/2029673/Software-Engineering-Technical-Leader-Enterprise-AI-Platforms-Infrastructure-Automation) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader \| Golang & networking (8-12 years)](https://careers.cisco.com/global/en/job/2017428/Software-Engineering-Technical-Leader-Golang-networking-8-12-years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader \| Golang, AWS, K8's, Microservices \| 8 to 15 Years \| Bangalore](https://careers.cisco.com/global/en/job/2031414/Software-Engineering-Technical-Leader-Golang-AWS-K8-s-Microservices-8-to-15-Years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader- IS-IS, BGP, SR and MPLS- CCIE- 12+ Years](https://careers.cisco.com/global/en/job/2030446/Software-Engineering-Technical-Leader-IS-IS-BGP-SR-and-MPLS-CCIE-12-Years) · Bangalore, India · first seen 2026-11-30
-- [Software Engineering Technical Leader\| Go/Java/Python/C++ , AI, Securtiy Domain \| 8 to 14 Years \| Bangalore](https://careers.cisco.com/global/en/job/2027393/Software-Engineering-Technical-Leader-Go-Java-Python-C-AI-Securtiy-Domain-8-to-14-Years-Bangalore) · Bangalore, India · first seen 2026-11-30
-- [Staff Site Reliability Engineer - Bangalore \| 10+ Yrs](https://careers.cisco.com/global/en/job/2029631/Staff-Site-Reliability-Engineer-Bangalore-10-Yrs) · Bangalore, India · first seen 2026-11-30
-
-### Cloudera (3)
-
-- [Sales Executive, Applied AI](https://cloudera.wd5.myworkdayjobs.com/External_Career/job/UK-Remote/Sales-Executive--Applied-AI_261426-1) · UK-Remote · first seen 2026-11-28
-- [Sales Executive, Applied AI, Cloudera](https://cloudera.wd5.myworkdayjobs.com/External_Career/job/US-Texas-Remote/Sales-Executive--Applied-AI--Cloudera_261432-1) · US-Texas-Remote · first seen 2026-11-28
-- [Solutions Architect](https://cloudera.wd5.myworkdayjobs.com/External_Career/job/India--Mumbai--Remote/Senior-Solutions-Architect_260676) · India \> Mumbai \> Remote · first seen 2026-11-28
-
-### Cloudflare (41)
-
-- [Principal Software Engineer - Fintech](https://boards.greenhouse.io/cloudflare/jobs/8105716?gh_jid=8105716) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY · first seen 2026-11-28
-- [Principal Software Engineer, Enterprise Integrations](https://boards.greenhouse.io/cloudflare/jobs/8155495?gh_jid=8155495) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · San Francisco, CA · first seen 2026-11-28
-- [Principal Software Engineer, Identity & Access Management](https://boards.greenhouse.io/cloudflare/jobs/8383577?gh_jid=8383577) · Hybrid · Austin, TX · first seen 2026-11-28
-- [Principal Software Engineer: Distributed Systems (Config, Test, & Deployment)](https://boards.greenhouse.io/cloudflare/jobs/8038898?gh_jid=8038898) · Hybrid · Austin, TX · New York, NY · San Francisco, CA · Washington, DC · first seen 2026-11-28
-- [Principal Solutions Architect - SAARC](https://boards.greenhouse.io/cloudflare/jobs/8219990?gh_jid=8219990) · Hybrid · Remote India · first seen 2026-11-28
-- [Principal Solutions Architect, APJC (Developer Platform) - Mandarin Speaking](https://boards.greenhouse.io/cloudflare/jobs/8179387?gh_jid=8179387) · Hybrid · Beijing, China · Singapore · first seen 2026-11-28
-- [Senior Forward Deployed Infrastructure Engineer](https://boards.greenhouse.io/cloudflare/jobs/8256332?gh_jid=8256332) · Hybrid · San Francisco, CA · first seen 2026-11-28
-- [Senior Oracle Security and AI Engineer](https://boards.greenhouse.io/cloudflare/jobs/8221248?gh_jid=8221248) · Hybrid · Austin, TX · first seen 2026-11-28
-- [Senior Software Engineer](https://boards.greenhouse.io/cloudflare/jobs/8383586?gh_jid=8383586) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY · first seen 2026-11-28
-- [Senior Software Engineer - Addressing Team](https://boards.greenhouse.io/cloudflare/jobs/8164694?gh_jid=8164694) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · first seen 2026-11-28
-- [Senior Software Engineer - Egress (Go/Rust)](https://boards.greenhouse.io/cloudflare/jobs/7463793?gh_jid=7463793) · Hybrid · Austin, TX · New York, NY · first seen 2026-11-28
-- [Senior Software Engineer - Kubernetes Platform](https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016) · Distributed; Hybrid · Atlanta, GA · Austin, TX · Canada · Denver, CO · New York, NY · Remote US · San Francisco, CA · Seattle, WA · Toronto, ON · Washington, DC · first seen 2026-11-28
-- [Senior Software Engineer - Load Balancing](https://boards.greenhouse.io/cloudflare/jobs/8212352?gh_jid=8212352) · Hybrid · Austin, TX · New York, NY · San Francisco, CA · first seen 2026-11-28
-- [Senior Software Engineer - Network Connectivity (Go/Rust)](https://boards.greenhouse.io/cloudflare/jobs/7793013?gh_jid=7793013) · Hybrid · Austin, TX · New York, NY · first seen 2026-11-28
-- [Senior Software Engineer - Network Platforms](https://boards.greenhouse.io/cloudflare/jobs/7541032?gh_jid=7541032) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · first seen 2026-11-28
-- [Senior Software Engineer - Quicksilver - Distributed Key Value](https://boards.greenhouse.io/cloudflare/jobs/8140310?gh_jid=8140310) · Hybrid · Amsterdam, Netherlands · Atlanta, GA · Austin, TX · Denver, CO · London, United Kingdom · New York, NY · Seattle, WA · Washington, DC · first seen 2026-11-28
-- [Senior Software Engineer - Security Platform](https://boards.greenhouse.io/cloudflare/jobs/8243201?gh_jid=8243201) · Distributed · Atlanta, GA · Austin, TX · Canada · Denver, CO · New York, NY · Remote US · San Francisco, CA · Seattle, WA · Toronto, ON · Washington, DC · first seen 2026-11-28
-- [Senior Software Engineer (Threat Intelligence), Cloudforce One](https://boards.greenhouse.io/cloudflare/jobs/8397865?gh_jid=8397865) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · Washington, DC · first seen 2026-11-28
-- [Senior Software Engineer, AI & Infrastructure Planning](https://boards.greenhouse.io/cloudflare/jobs/8328562?gh_jid=8328562) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · first seen 2026-11-28
-- [Senior Software Engineer, Cloudflare for SaaS](https://boards.greenhouse.io/cloudflare/jobs/8250155?gh_jid=8250155) · Hybrid · Austin, TX · first seen 2026-11-28
-- [Senior Software Engineer, Data Primitives](https://boards.greenhouse.io/cloudflare/jobs/8398753?gh_jid=8398753) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY · first seen 2026-11-28
-- [Senior Software Engineer, Deploy at Scale](https://boards.greenhouse.io/cloudflare/jobs/8178593?gh_jid=8178593) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · Washington, DC · first seen 2026-11-28
-- [Senior Software Engineer, Distributed Databases](https://boards.greenhouse.io/cloudflare/jobs/8269100?gh_jid=8269100) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · Seattle, WA · first seen 2026-11-28
-- [Senior Software Engineer, R2 Metadata](https://boards.greenhouse.io/cloudflare/jobs/7276690?gh_jid=7276690) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · first seen 2026-11-28
-- [Senior Software Engineer, Zero Trust Client](https://boards.greenhouse.io/cloudflare/jobs/8204256?gh_jid=8204256) · Hybrid · Austin, TX · Seattle, WA · first seen 2026-11-28
-- [Senior Solutions Architect, APJC (Developer Platform) - India Market](https://boards.greenhouse.io/cloudflare/jobs/8169689?gh_jid=8169689) · Hybrid · Remote India · first seen 2026-11-28
-- [Software Engineer](https://boards.greenhouse.io/cloudflare/jobs/8212060?gh_jid=8212060) · Hybrid · Remote India · first seen 2026-11-28
-- [Software Engineer - Egress (Go/Rust)](https://boards.greenhouse.io/cloudflare/jobs/8195746?gh_jid=8195746) · Hybrid · Austin, TX · New York, NY · first seen 2026-11-28
-- [Software Engineer - Load Balancing](https://boards.greenhouse.io/cloudflare/jobs/8360609?gh_jid=8360609) · Hybrid · Austin, TX · New York, NY · San Francisco, CA · first seen 2026-11-28
-- [Software Engineer - Platforms & Productivity](https://boards.greenhouse.io/cloudflare/jobs/8168623?gh_jid=8168623) · Hybrid · Remote India · first seen 2026-11-28
-- [Software Engineer (Threat Intelligence), Cloudforce One](https://boards.greenhouse.io/cloudflare/jobs/7309174?gh_jid=7309174) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · first seen 2026-11-28
-- [Software Engineer, CDN Configuration Group](https://boards.greenhouse.io/cloudflare/jobs/8188899?gh_jid=8188899) · Hybrid · London, United Kingdom · first seen 2026-11-28
-- [Software Engineer, Cloudflare Network Interconnect](https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · first seen 2026-11-28
-- [Software Engineer, Data Primitives](https://boards.greenhouse.io/cloudflare/jobs/8398779?gh_jid=8398779) · Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY · first seen 2026-11-28
-- [Software Engineer, Deploy at Scale](https://boards.greenhouse.io/cloudflare/jobs/7302931?gh_jid=7302931) · Hybrid · Austin, TX · London, United Kingdom · New York, NY · San Francisco, CA · Washington, DC · first seen 2026-11-28
-- [Software Engineer, FL](https://boards.greenhouse.io/cloudflare/jobs/8158920?gh_jid=8158920) · Hybrid · London, United Kingdom · first seen 2026-11-28
-- [Software Engineer, Mobile SDK](https://boards.greenhouse.io/cloudflare/jobs/8248635?gh_jid=8248635) · Hybrid · Austin, TX · first seen 2026-11-28
-- [Software Engineer, Network Performance & Reliability (Argo)](https://boards.greenhouse.io/cloudflare/jobs/7446310?gh_jid=7446310) · Hybrid · Austin, TX · first seen 2026-11-28
-- [Software Engineer, Rulesets](https://boards.greenhouse.io/cloudflare/jobs/8159348?gh_jid=8159348) · Hybrid · London, United Kingdom · first seen 2026-11-28
-- [Staff Software Engineer - Integrated Network Strategy](https://boards.greenhouse.io/cloudflare/jobs/8157281?gh_jid=8157281) · Hybrid · Austin, TX · New York, NY · San Francisco, CA · first seen 2026-11-28
-- [Vulnerability Defense Software Engineer, Cloudforce One](https://boards.greenhouse.io/cloudflare/jobs/8245503?gh_jid=8245503) · Hybrid · Austin, TX · Washington, DC · first seen 2026-11-28
-
-### Cohesity (3)
-
-- [Senior Manager , Software Engineering- AI/RAG Platform (Gaia)](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Senior-Manager---Software-Engineering_R05095-1) · Bangalore - India (Office) · first seen 2026-11-30
-- [Staff Software Engineer](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Cohesity---Bangalore---Elnath/Software-Engineer--Storage-Filesystem_R02376) · Cohesity - Bangalore - Elnath · first seen 2026-11-30
-- [Staff Software Engineer — Active Directory Internals & Directory Services](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Staff-Software-Engineer---Active-Directory-Internals---Directory-Services_R04803) · Bangalore - India (Office) · first seen 2026-11-30
-
-### Coinbase India (64)
-
-- [Senior Machine Learning Platform Engineer - Identity](https://www.coinbase.com/careers/positions/8211490?gh_jid=8211490) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer](https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer](https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072) · Remote - Brazil · first seen 2026-11-28
-- [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213) · Remote - India · first seen 2026-11-28
-- [Senior Software Engineer (EAA)](https://www.coinbase.com/careers/positions/7483221?gh_jid=7483221) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer (Institutional, Client Lifecycle)](https://www.coinbase.com/careers/positions/8193862?gh_jid=8193862) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer (Institutional, Settlements & Transfers)](https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer (Institutional, USDC)](https://www.coinbase.com/careers/positions/8357772?gh_jid=8357772) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Backend - Overseer (Platform)](https://www.coinbase.com/careers/positions/8238630?gh_jid=8238630) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Backend (Consumer - Growth Foundations)](https://www.coinbase.com/careers/positions/8092651?gh_jid=8092651) · Remote - Canada · first seen 2026-11-28
-- [Senior Software Engineer, Backend (Consumer - Risk)](https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686) · Remote - Canada · first seen 2026-11-28
-- [Senior Software Engineer, Backend (Consumer - Risk)](https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Backend (Retail Spot)](https://www.coinbase.com/careers/positions/8243517?gh_jid=8243517) · Remote - Canada · first seen 2026-11-28
-- [Senior Software Engineer, Certificates Management](https://www.coinbase.com/careers/positions/8326127?gh_jid=8326127) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Compute Platform](https://www.coinbase.com/careers/positions/7701645?gh_jid=7701645) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Core Infra Systems](https://www.coinbase.com/careers/positions/8172100?gh_jid=8172100) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Core Reliability](https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Core Reliability](https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Data Engineering Platform](https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Financial Integrity](https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Mobile (Platform - Identity)](https://www.coinbase.com/careers/positions/8165015?gh_jid=8165015) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Mobile QA](https://www.coinbase.com/careers/positions/8241748?gh_jid=8241748) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8241724?gh_jid=8241724) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Native Mobile - International](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) · Remote - Singapore · first seen 2026-11-28
-- [Senior Software Engineer, Simple Trade Experience](https://www.coinbase.com/careers/positions/8103569?gh_jid=8103569) · Remote - USA · first seen 2026-11-28
-- [Senior Software Engineer, Tax Engineering](https://www.coinbase.com/careers/positions/8337715?gh_jid=8337715) · Remote - Canada · first seen 2026-11-28
-- [Senior Software Engineer, TRUST Network](https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463) · Remote - USA · first seen 2026-11-28
-- [Senior Staff Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8241716?gh_jid=8241716) · Remote - USA · first seen 2026-11-28
-- [Senior Staff Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8417588?gh_jid=8417588) · Remote - USA · first seen 2026-11-28
-- [Senior Staff Software Engineer, Platform - IAM](https://www.coinbase.com/careers/positions/8155366?gh_jid=8155366) · Remote - USA · first seen 2026-11-28
-- [Software Engineer- Money Movement](https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946) · Remote - USA · first seen 2026-11-28
-- [Software Engineer-1, Money Movement](https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991) · Remote - USA · first seen 2026-11-28
-- [Software Engineer, CDP - Payment Acceptance](https://www.coinbase.com/careers/positions/8164730?gh_jid=8164730) · Remote - USA · first seen 2026-11-28
-- [Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441) · Remote - India · first seen 2026-11-28
-- [Software Engineer, Wallets, Liquidity and Bridging Team](https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer](https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer](https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650) · Remote - Israel · first seen 2026-11-28
-- [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515) · Remote - Canada · first seen 2026-11-28
-- [Staff Software Engineer (Institutional, FCM)](https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer (Platform - Access & Authorization)](https://www.coinbase.com/careers/positions/8114877?gh_jid=8114877) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer (Platform - Financial Engineering)](https://www.coinbase.com/careers/positions/8204243?gh_jid=8204243) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer (Platform - Identity IDV)](https://www.coinbase.com/careers/positions/7773776?gh_jid=7773776) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, AI Developer Productivity](https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Backend - FinHub (Transfers)](https://www.coinbase.com/careers/positions/8287662?gh_jid=8287662) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Compute Platform (Routing)](https://www.coinbase.com/careers/positions/8160557?gh_jid=8160557) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Core AI Infrastructure](https://www.coinbase.com/careers/positions/7991691?gh_jid=7991691) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Customer Administration](https://www.coinbase.com/careers/positions/8054153?gh_jid=8054153) · Remote - India · first seen 2026-11-28
-- [Staff Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Developer Infrastructure (Test Infrastructure)](https://www.coinbase.com/careers/positions/7964410?gh_jid=7964410) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Enterprise Apps](https://www.coinbase.com/careers/positions/8166218?gh_jid=8166218) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Frontend (Consumer - Advanced Trading)](https://www.coinbase.com/careers/positions/7629141?gh_jid=7629141) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446) · Remote - Canada · first seen 2026-11-28
-- [Staff Software Engineer, Infrastructure (Datastores)](https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Mobile QA](https://www.coinbase.com/careers/positions/8241752?gh_jid=8241752) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8241720?gh_jid=8241720) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8417596?gh_jid=8417596) · Remote - USA · first seen 2026-11-28
-- [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571) · Remote - India · first seen 2026-11-28
-- [Staff Software Engineer, TRUST Network](https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472) · Remote - USA · first seen 2026-11-28
-- [Threat Intelligence Platform Engineer](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619) · Remote - USA · first seen 2026-11-28
-
-### Crowdstrike (18)
-
-- [Backend Engineer II (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Pune/Engineer-II---SIEM-Integrations_R28246) · India - Pune · first seen 2026-11-30
-- [DevOps Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30874) · USA - Remote, CA · first seen 2026-11-30
-- [DevOps Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30873) · USA - Remote, CA · first seen 2026-11-30
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Site-Reliability--Kubernetes--Remote--EST-_R30302) · USA - Remote · first seen 2026-11-30
-- [Engineer II, Site Reliability (Remote, GBR)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/United-Kingdom---Remote/Engineer-II--Site-Reliability--Hybrid--London-_R30646) · United Kingdom - Remote · first seen 2026-11-30
-- [Engineer III - AI Powered SRE (UK Shift Timing)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Engineer-III---AI-Powered-SRE--UK-Shift-Timing-_R30369) · India - Bangalore · first seen 2026-11-30
-- [Engineer III - Site Reliability, Kubernetes](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Engineer-III---Site-Reliability--Kubernetes_R30345) · India - Bangalore · first seen 2026-11-30
-- [Experienced Platform Engineer](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811) · USA - Remote, CA · first seen 2026-11-30
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Software-Engineer--Infrastructure--Remote-_R30380) · USA - Remote · first seen 2026-11-30
-- [Infrastructure Engineer III, TechOps CICD Image Management (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174) · USA - Remote · first seen 2026-11-30
-- [Software Engineer 3 - Sensor, macOS (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Software-Engineer-3---Sensor--macOS--Remote-_R30689) · USA - Remote, CA · USA - New York, NY · USA - Austin, TX · USA - Sunnyvale, CA · USA - Redmond, WA · first seen 2026-11-30
-- [Software Engineer III - AI SDLC Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--AI-SDLC-Engineer--Remote-_R30271) · USA - Remote · first seen 2026-11-30
-- [Sr. Backend Engineer](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Pune/Sr-Backend-Engineer_R29136) · India - Pune · first seen 2026-11-30
-- [Sr. Data Infrastructure Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/GovCloud-Data-Infrastructure-Engineer--Remote-_R29607) · USA - Remote · first seen 2026-11-30
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970) · USA - Remote · first seen 2026-11-30
-- [Sr. Software Engineer - Mac Sensor (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-Mac-Sensor-Engineer--Hybrid-_R30143) · USA - Remote, CA · first seen 2026-11-30
-- [Sr. Software Engineer - Rust (Remote, IND)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Remote-KA/Sr-Software-Engineer---C-----Remote-_R23714) · India - Remote, KA · first seen 2026-11-30
-- [Sr. Software Engineer - Sensor, macOS (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Software-Engineer---Sensor--macOS--Hybrid-_R30628) · USA - Remote · USA - New York, NY · USA - Austin, TX · USA - Sunnyvale, CA · USA - Redmond, WA · first seen 2026-11-30
-
-### Databricks (116)
-
-- [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002) · United States · first seen 2026-11-28
-- [AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)](https://databricks.com/company/careers/open-positions/job?gh_jid=8760167002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Applied AI Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8735545002) · Atlanta, Georgia; Remote - Colorado; Remote - Texas · first seen 2026-11-28
-- [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002) · Mumbai, India · first seen 2026-11-28
-- [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002) · London, United Kingdom · first seen 2026-11-28
-- [Delivery Solutions Architect - Digital Native Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8736473002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002) · Georgia; Illinois; Massachusetts; New York; North Carolina; Washington, D.C. · first seen 2026-11-28
-- [Delivery Solutions Architect - Healthcare & Life Sciences](https://databricks.com/company/careers/open-positions/job?gh_jid=8735551002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - High-Tech & Manufacturing](https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Oil & Gas](https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002) · Remote - Texas · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8559315002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector (Defense Industrial Base)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899463002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector (DOJ)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899461002) · Alabama · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector (DOW, DHS, Intelligence Community)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899462002) · Northeast - United States; Southwest - United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector (Federal)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899464002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Public Sector (SLED)](https://databricks.com/company/careers/open-positions/job?gh_jid=8899465002) · United States · first seen 2026-11-28
-- [Delivery Solutions Architect - Startups & Emerging Enterprise](https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002) · Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - New York; Remote - Oregon; Remote - Texas; Remote - Washington · first seen 2026-11-28
-- [Director, Delivery Solutions Architects - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) · Remote - United Kingdom · first seen 2026-11-28
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002) · Remote - Sweden · first seen 2026-11-28
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002) · Remote - France · first seen 2026-11-28
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) · Remote - Germany · first seen 2026-11-28
-- [Manager, Delivery Solutions Architects](https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002) · Sao Paulo, Brazil · first seen 2026-11-28
-- [Manager, Delivery Solutions Architects - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8821959002) · Illinois; Massachusetts; New York; Texas; Washington, D.C. · first seen 2026-11-28
-- [Manager, Delivery Solutions Architects - Healthcare & Life Sciences (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8896139002) · United States · first seen 2026-11-28
-- [Manager, Delivery Solutions Architects - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8926037002) · Central - United States; Northeast - United States; Southeast - United States · first seen 2026-11-28
-- [Senior Software Engineer - Backend Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Software Engineer - Data + AI Observability](https://databricks.com/company/careers/open-positions/job?gh_jid=7897431002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002) · Austin, Texas; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; United States · first seen 2026-11-28
-- [Senior Solutions Architect - DNB Named B2B accounts](https://databricks.com/company/careers/open-positions/job?gh_jid=8893776002) · Central - United States; Northeast - United States; Southeast - United States · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002) · London, United Kingdom · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002) · Paris, France · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002) · Amsterdam, Netherlands · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720253002) · Berlin, Germany; Munich, Germany · first seen 2026-11-28
-- [Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)](https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002) · Milan, Italy · first seen 2026-11-28
-- [Senior Solutions Architect (Lakebase)](https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002) · Mumbai, India · first seen 2026-11-28
-- [Senior Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Staff Software Engineer- Networking](https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002) · Bengaluru, India · first seen 2026-11-28
-- [Senior Staff Software Engineer- Search Quality](https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002) · Bengaluru, India · first seen 2026-11-28
-- [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) · Bengaluru, India · first seen 2026-11-28
-- [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8605160002) · Arizona; California; Utah · first seen 2026-11-28
-- [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002) · Bengaluru, India · first seen 2026-11-28
-- [Solutions Architect - Adtech](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002) · United States · first seen 2026-11-28
-- [Solutions Architect - Agencies](https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002) · Northeast - United States · first seen 2026-11-28
-- [Solutions Architect - Banking and Capital Markets (FINS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002) · New Jersey; New York City, New York; Remote - New York · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002) · Remote - Colorado · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002) · Remote - New York · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002) · Remote - Pennsylvania · first seen 2026-11-28
-- [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002) · Denver, Colorado · first seen 2026-11-28
-- [Solutions Architect - Consumer Packaged Goods (CPG)](https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002) · Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington D.C.; South Carolina; Southeast - United States · first seen 2026-11-28
-- [Solutions Architect - Core FSI](https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002) · Mumbai, India · first seen 2026-11-28
-- [Solutions Architect - Digital Native Business (DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002) · Remote - California; San Francisco, California · first seen 2026-11-28
-- [Solutions Architect - Digital Native Business (Geo)](https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002) · Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania · first seen 2026-11-28
-- [Solutions Architect - Digital Native Business (Healthtech)](https://databricks.com/company/careers/open-positions/job?gh_jid=8782711002) · Remote - California; San Francisco, California · first seen 2026-11-28
-- [Solutions Architect - Digital Native Business, Named Accounts](https://databricks.com/company/careers/open-positions/job?gh_jid=8569640002) · Nevada; Remote - California; Remote - Colorado; Remote - Oregon; Remote - Washington · first seen 2026-11-28
-- [Solutions Architect - Financial Services (Banking and Payments)](https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002) · Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Denver, Colorado; New York City, New York · first seen 2026-11-28
-- [Solutions Architect - Financial Services (Hunter)](https://databricks.com/company/careers/open-positions/job?gh_jid=8884587002) · Georgia; Illinois; Massachusetts; New Jersey; New York; North Carolina; Texas; Washington, D.C. · first seen 2026-11-28
-- [Solutions Architect - Financial Services (Insurance)](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) · Illinois; Massachusetts; New Jersey; New York · first seen 2026-11-28
-- [Solutions Architect - Financial Services (Wealth and Asset Management)](https://databricks.com/company/careers/open-positions/job?gh_jid=8920872002) · Massachusetts; New Jersey; New York · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002) · West Coast - United States · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002) · Arizona · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002) · Washington · first seen 2026-11-28
-- [Solutions Architect - Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002) · California · first seen 2026-11-28
-- [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002) · Remote - Illinois · first seen 2026-11-28
-- [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002) · Remote - California · first seen 2026-11-28
-- [Solutions Architect - Manufacturing](https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002) · Remote - Illinois; Remote - Michigan; Remote - New York · first seen 2026-11-28
-- [Solutions Architect - Public Sector (Federal Civilian)](https://databricks.com/company/careers/open-positions/job?gh_jid=8893778002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Solutions Architect - Retail](https://databricks.com/company/careers/open-positions/job?gh_jid=8893728002) · Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee · first seen 2026-11-28
-- [Solutions Architect - Retail, Consumer Goods, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=8615016002) · Central - United States; Northeast - United States; Remote - New York; Southeast - United States · first seen 2026-11-28
-- [Solutions Architect - Retail, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=6049142002) · Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States · first seen 2026-11-28
-- [Solutions Architect - Strategic High Tech](https://databricks.com/company/careers/open-positions/job?gh_jid=8563159002) · Remote - California; San Francisco, California · first seen 2026-11-28
-- [Solutions Architect - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8880391002) · Atlanta, Georgia · first seen 2026-11-28
-- [Solutions Architect - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8929038002) · Denver, Colorado · first seen 2026-11-28
-- [Solutions Architect (Genie)](https://databricks.com/company/careers/open-positions/job?gh_jid=8657549002) · Bengaluru, India; Delhi, India; India; Mumbai, India · first seen 2026-11-28
-- [Solutions Architect (Media, Entertainment and Agencies) x2 New roles](https://databricks.com/company/careers/open-positions/job?gh_jid=8733726002) · London, United Kingdom · first seen 2026-11-28
-- [Solutions Architect (Portuguese Speaking) Madrid Spain](https://databricks.com/company/careers/open-positions/job?gh_jid=8653583002) · Madrid · first seen 2026-11-28
-- [Solutions Architect (Pre-sales) - Kansai Region](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002) · Remote - Japan · first seen 2026-11-30
-- [Specialist Solutions Architect - AI/ML](https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002) · Bengaluru, India · first seen 2026-11-28
-- [Specialist Solutions Architect - AI/ML](https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002) · Mumbai, India · first seen 2026-11-28
-- [Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)](https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002) · United States · first seen 2026-11-28
-- [Sr Software Engineer - Agentic Applications (Full Stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002) · Bengaluru, India · first seen 2026-11-28
-- [Sr Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7630152002) · Bengaluru, India · first seen 2026-11-28
-- [Sr. Partner Solutions Architect - Customer Lake & Lakewatch](https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002) · United States · first seen 2026-11-28
-- [Sr. Software Engineer - Observability](https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002) · Bengaluru, India · first seen 2026-11-28
-- [Sr. Software Engineer- Databricks AI](https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002) · Bengaluru, India · first seen 2026-11-28
-- [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8476064002) · Bengaluru, India · first seen 2026-11-28
-- [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002) · Milan, Italy · first seen 2026-11-28
-- [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002) · San Francisco, California; Seattle, Washington · first seen 2026-11-28
-- [Sr. Solutions Architect - AI Natives Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002) · San Francisco, California · first seen 2026-11-28
-- [Sr. Solutions Architect - Digital Native Business (Strategic Accounts)](https://databricks.com/company/careers/open-positions/job?gh_jid=8567963002) · Remote - California; San Francisco, California · first seen 2026-11-28
-- [Sr. Solutions Architect - Financial Services (Banking and Payments)](https://databricks.com/company/careers/open-positions/job?gh_jid=8480642002) · Connecticut; Massachusetts; New York; North Carolina; St. Louis, Missouri; Washington, D.C. · first seen 2026-11-28
-- [Sr. Solutions Architect - Financial Services (Hunter)](https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002) · Georgia; Illinois; Massachusetts; New York; North Carolina; Texas; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Sr. Solutions Architect - Financial Services (Strategic Banking)](https://databricks.com/company/careers/open-positions/job?gh_jid=8948988002) · Massachusetts; New Jersey; New York; North Carolina; Pennsylvania · first seen 2026-11-28
-- [Sr. Solutions Architect - Public Sector (LEAPS)](https://databricks.com/company/careers/open-positions/job?gh_jid=8910858002) · Maryland; Virginia; Washington, D.C. · first seen 2026-11-28
-- [Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)](https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002) · United States · first seen 2026-11-28
-- [Sr. Solutions Architect - Retail, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=8221491002) · Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; Portland, Oregon; Remote - California; Remote - North Carolina; Seattle, Washington · first seen 2026-11-28
-- [Sr. Solutions Architect - Teleco](https://databricks.com/company/careers/open-positions/job?gh_jid=8747038002) · Seattle, Washington · first seen 2026-11-28
-- [Sr. Solutions Architect - Travel and Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002) · Austin, Texas; Chicago, Illinois; Dallas, Texas; Remote - Texas · first seen 2026-11-28
-- [Sr. Solutions Architect, Customer Lake](https://databricks.com/company/careers/open-positions/job?gh_jid=8762360002) · United States · first seen 2026-11-28
-- [Sr. Staff Security Software Engineer - Agentic Security Engineering](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) · Remote - California · first seen 2026-11-28
-- [Sr.Staff Software Engineer- Network Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer - Data Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=7601572002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer - Databases](https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer - Ingestion](https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer - Ingestion](https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer - Search Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer (Data Platform)](https://databricks.com/company/careers/open-positions/job?gh_jid=7652016002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer (Search Ranking)](https://databricks.com/company/careers/open-positions/job?gh_jid=7958688002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer- Databricks AI](https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer- Networking](https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002) · Bengaluru, India · first seen 2026-11-28
-- [Staff Software Engineer- Search Quality](https://databricks.com/company/careers/open-positions/job?gh_jid=8439348002) · Bengaluru, India · first seen 2026-11-28
-
-### Datadog (6)
-
-- [Senior Manager, Product Solutions Architecture](https://careers.datadoghq.com/detail/7960450/?gh_jid=7960450) · Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA · first seen 2026-11-28
-- [Senior Partner Solutions Architect (Pan-EMEA GSI)](https://careers.datadoghq.com/detail/8094179/?gh_jid=8094179) · Germany, Remote; The Netherlands, Remote · first seen 2026-11-28
-- [Senior Software Engineer](https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935) · Boston, Massachusetts, USA; New York, New York, USA · first seen 2026-11-28
-- [Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)](https://careers.datadoghq.com/detail/8248968/?gh_jid=8248968) · Paris, France · first seen 2026-11-28
-- [Senior Software Engineer - Distributed Systems](https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927) · Boston, Massachusetts, USA; New York, New York, USA · first seen 2026-11-28
-- [Senior Software Engineer - Distributed Systems](https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111) · Paris, France · first seen 2026-11-28
-
-### DigitalOcean (6)
-
-- [Principal Software Engineer - Security](https://www.digitalocean.com/careers/position/apply/?gh_jid=7975057) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer II - Billing Engineering](https://www.digitalocean.com/careers/position/apply/?gh_jid=7986946) · Bengaluru · first seen 2026-11-30
-- [Staff Software Engineer - Managed Kubernetes products](https://www.digitalocean.com/careers/position/apply/?gh_jid=8193084) · Hyderabad · first seen 2026-11-30
-- [Staff Software Engineer-Security Products](https://www.digitalocean.com/careers/position/apply/?gh_jid=7987406) · Bengaluru · first seen 2026-11-30
-- [Staff Software Engineer, Applied ML](https://www.digitalocean.com/careers/position/apply/?gh_jid=7986414) · Hyderabad · first seen 2026-11-30
-- [Staff Software Engineer, Applied ML](https://www.digitalocean.com/careers/position/apply/?gh_jid=7986418) · Bengaluru · first seen 2026-11-30
-
-### DocuSign (17)
-
-- [Director, Software Engineering](https://careers.docusign.com/jobs/31123) · Bengaluru, India · first seen 2026-11-30
-- [GenAI Engineer](https://careers.docusign.com/jobs/30130) · Bengaluru, India · first seen 2026-11-30
-- [Lead Software Engineer](https://careers.docusign.com/jobs/29625) · Bengaluru, India · first seen 2026-11-30
-- [Lead Software Engineer](https://careers.docusign.com/jobs/29471) · Bengaluru, India · first seen 2026-11-30
-- [Senior Cloud Platform Engineer](https://careers.docusign.com/jobs/31254) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.docusign.com/jobs/31588) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Finance Technology](https://careers.docusign.com/jobs/30583) · Bengaluru, India · first seen 2026-11-30
-- [Senior, Software Engineering](https://careers.docusign.com/jobs/30382) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://careers.docusign.com/jobs/30323) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://careers.docusign.com/jobs/30373) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://careers.docusign.com/jobs/30400) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://careers.docusign.com/jobs/30385) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://careers.docusign.com/jobs/30384) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Oracle Fusion Finance](https://careers.docusign.com/jobs/30364) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer, Commerce Backend](https://careers.docusign.com/jobs/28864) · Bengaluru, India · first seen 2026-11-30
-- [Sr. Manager, DevSecOps](https://careers.docusign.com/jobs/28780) · Bengaluru, India · first seen 2026-11-30
-- [Sr. Software Engineer, Commerce Backend](https://careers.docusign.com/jobs/28874) · Bengaluru, India · first seen 2026-11-30
-
-### DoorDash (2)
-
-- [Solutions Architect, Business Technology Security](https://job-boards.greenhouse.io/doordashusa/jobs/8386180) · Atlanta, GA; Charlotte, NC; Tampa, FL; Raleigh, NC; Richmond, VA; Charleston, SC; Portland, ME; Wilmington, DE; United States- remote · first seen 2026-11-30
-- [Solutions Architect, Total Rewards](https://job-boards.greenhouse.io/doordashusa/jobs/8166906) · United States - Remote · first seen 2026-11-30
-
-### Dropbox (18)
-
-- [Backend Product Software Engineer](https://jobs.dropbox.com/listing/7752226?gh_jid=7752226) · Remote - Mexico · first seen 2026-11-30
-- [Backend Product Software Engineer](https://jobs.dropbox.com/listing/7172701?gh_jid=7172701) · Remote - Mexico · first seen 2026-11-30
-- [Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/6449729?gh_jid=6449729) · Remote - Poland · first seen 2026-11-30
-- [Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/7172839?gh_jid=7172839) · Remote - Mexico · first seen 2026-11-30
-- [Infrastructure Software Engineer](https://jobs.dropbox.com/listing/7172713?gh_jid=7172713) · Remote - Mexico · first seen 2026-11-30
-- [Infrastructure Software Engineer](https://jobs.dropbox.com/listing/7758123?gh_jid=7758123) · Remote - Mexico · first seen 2026-11-30
-- [Infrastructure Software Engineer, Orchestration](https://jobs.dropbox.com/listing/8394046?gh_jid=8394046) · Remote - Poland · first seen 2026-11-30
-- [Principal Software Engineer, Product Engineering](https://jobs.dropbox.com/listing/8261916?gh_jid=8261916) · Remote - Canada: Select locations · first seen 2026-11-30
-- [Principal Software Engineer, Product Engineering](https://jobs.dropbox.com/listing/8261911?gh_jid=8261911) · Remote - US: All locations · first seen 2026-11-30
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520) · Remote - Poland · first seen 2026-11-30
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519) · Remote - Mexico · first seen 2026-11-30
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356941?gh_jid=8356941) · Remote - US: Select locations · first seen 2026-11-30
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939) · Remote - Ireland · first seen 2026-11-30
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942) · Remote - Canada: Select locations · first seen 2026-11-30
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093) · Remote - US: Select locations · first seen 2026-11-30
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094) · Remote - Canada: Select locations · first seen 2026-11-30
-- [Senior Full Stack Product Software Engineer, Application Platform](https://jobs.dropbox.com/listing/8371054?gh_jid=8371054) · Remote - Poland · first seen 2026-11-30
-- [Senior Infrastructure Software Engineer](https://jobs.dropbox.com/listing/6333181?gh_jid=6333181) · Remote - Poland · first seen 2026-11-30
-
-### Druva (7)
-
-- [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8720275002/?gh_jid=8720275002) · Hyderabad, Andhra Pradesh, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8564138002/?gh_jid=8564138002) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8598308002/?gh_jid=8598308002) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8814695002/?gh_jid=8814695002) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Senior Staff Software Engineer - Engineering Escalations](https://www.druva.com/why-druva/explore/careers/jobs/8192672002/?gh_jid=8192672002) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Senior Staff Software Engineer (DataLake)](https://www.druva.com/why-druva/explore/careers/jobs/7892681002/?gh_jid=7892681002) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Senior Staff Software Engineer, Distributed Systems](https://www.druva.com/why-druva/explore/careers/jobs/8207141002/?gh_jid=8207141002) · Pune, Maharashtra, India · first seen 2026-11-30
-
-### eBay (29)
-
-- [Data Development Platform Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Data-Development-Platform-Engineer_R0076436) · Bengaluru, India · first seen 2026-11-30
-- [MacOS Client Platform Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MacOS-Client-Platform-Engineer_R0077465) · Bengaluru, India · first seen 2026-11-30
-- [MTS 1, Site Reliability Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-1--Site-Reliability-Engineer_R0069928) · Bengaluru, India · first seen 2026-11-30
-- [MTS 2, AI Platform](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-2--AI-Platform_R0076807) · Bengaluru, India · first seen 2026-11-30
-- [MTS 2, Backend Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-2--Backend-Software-Engineer_R0076449-1) · Bengaluru, India · first seen 2026-11-30
-- [MTS 2, Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-2--Software-Engineer_R0073026) · Bengaluru, India · first seen 2026-11-30
-- [MTS 2, Software Engineer, Data Platforms](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-2--Software-Engineer--Data-Platforms_R0074109-1) · Bengaluru, India · first seen 2026-11-30
-- [MTS-1 Software Engineer - Fullstack](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-1-Software-Engineer---Fullstack_R0075535) · Bengaluru, India · first seen 2026-11-30
-- [Platform Engineer – CI/CD Infrastructure](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Platform-Engineer---CI-CD-Infrastructure_R0072843) · Bengaluru, India · first seen 2026-11-30
-- [Platform Engineer, Java Fmwk](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Platform-Engineer--Java-Fmwk_R0076364) · Bengaluru, India · first seen 2026-11-30
-- [Platform Engineer, Python](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Platform-Engineer--Python_R0076563-1) · Bengaluru, India · first seen 2026-11-30
-- [Principal MTS, Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Principal-MTS--Software-Engineer_R0076709) · Bengaluru, India · first seen 2026-11-30
-- [Principal Storage Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Principal-Storage-Software-Engineer_R0076789) · Bengaluru, India · first seen 2026-11-30
-- [Senior SRE - Contact Center Platforms](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-SRE---Contact-Center-Platforms_R0075885) · Bengaluru, India · first seen 2026-11-30
-- [Senior Storage Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-Storage-Software-Engineer_R0076791) · Bengaluru, India · first seen 2026-11-30
-- [Senior Storage Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-Storage-Software-Engineer_R0076792) · Bengaluru, India · first seen 2026-11-30
-- [Senior Storage Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-Storage-Software-Engineer_R0076790-1) · Bengaluru, India · first seen 2026-11-30
-- [Site Reliability Engineer 3](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Site-Reliability-Engineer-3_R0075331) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Site-Reliability-Engineer-3_R0075330) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Cloud SRE](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer---Cloud-SRE_R0076998) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - Cloud SRE](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer---Cloud-SRE_R0071419) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer 3](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer-3_R0072644) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer 3 – Network Security](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer-3---Network-Security_R0075891) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer 3 – Platform Security](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer-3---Platform-Security_R0075892) · Bengaluru, India · first seen 2026-11-30
-- [Sr MTS Software Engineer, Data Platforms](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Sr-MTS-Software-Engineer--Data-Platforms_R0075926) · Bengaluru, India · first seen 2026-11-30
-- [Sr Platform Engineer, Java Fmwk](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Sr-Platform-Engineer--Java-Fmwk_R0069617) · Bengaluru, India · first seen 2026-11-30
-- [Sr. MTS, AI Platform](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Sr-MTS--AI-Platform_R0076802) · Bengaluru, India · first seen 2026-11-30
-- [Sr. MTS, Software Engineer - FullStack](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Sr-MTS--Software-Engineer-FullStack-_R0070761) · Bengaluru, India · first seen 2026-11-30
-- [Staff Hadoop Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Staff-Hadoop-Software-Engineer_R0076675) · Bengaluru, India · first seen 2026-11-30
-
-### Five9 (23)
-
-- [Cloud Platform Engineering Manager](https://www.five9.com/about/careers/job-detail?gh_jid=6238401004) · Colombia (Remote) · first seen 2026-11-28
-- [Senior Backend Engineer - Cortex\| IND](https://www.five9.com/about/careers/job-detail?gh_jid=6184800004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=5764001004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6093668004) · India, Chennai (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6116497004) · Porto, Portugal (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer - Compute Platforms \| India](https://www.five9.com/about/careers/job-detail?gh_jid=6118721004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer - Core DevOps](https://www.five9.com/about/careers/job-detail?gh_jid=6142819004) · Colombia (Remote) · first seen 2026-11-28
-- [Senior DevOps Engineer - Storage Platforms](https://www.five9.com/about/careers/job-detail?gh_jid=6113894004) · United States (Remote) · first seen 2026-11-28
-- [Senior DevOps Engineer - Storage Platforms \| India](https://www.five9.com/about/careers/job-detail?gh_jid=6118726004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Senior DevOps Engineer – Infra Services](https://www.five9.com/about/careers/job-detail?gh_jid=6113941004) · United States (Remote) · first seen 2026-11-28
-- [Senior Global Solutions Architect](https://www.five9.com/about/careers/job-detail?gh_jid=6240750004) · United States (Remote) · first seen 2026-11-28
-- [Senior OpenStack DevOps Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6113840004) · United States (Remote) · first seen 2026-11-28
-- [Senior Site Reliability Engineer - Compute Platforms](https://www.five9.com/about/careers/job-detail?gh_jid=6236849004) · San Ramon, CA (Hybrid) · first seen 2026-11-28
-- [Senior Site Reliability Engineer - Storage Platforms](https://www.five9.com/about/careers/job-detail?gh_jid=6236753004) · Irving, TX (Hybrid) · first seen 2026-11-28
-- [Senior Site Reliability Engineer - Storage Platforms](https://www.five9.com/about/careers/job-detail?gh_jid=6236797004) · San Ramon, CA (Hybrid) · first seen 2026-11-28
-- [Senior Site Reliability Engineer – Compute Platforms](https://www.five9.com/about/careers/job-detail?gh_jid=6236826004) · Irving, TX (Hybrid) · first seen 2026-11-28
-- [Senior Software Engineer](https://www.five9.com/about/careers/job-detail?gh_jid=6177397004) · Colombia (Remote) · first seen 2026-11-28
-- [Senior Software Engineer in AI - FrontEnd React/Redux, Java](https://www.five9.com/about/careers/job-detail?gh_jid=6180369004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Sr Network DevOps Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180766004) · India (Remote) · first seen 2026-11-28
-- [Sr. DevOps Network Engineer \| India](https://www.five9.com/about/careers/job-detail?gh_jid=6227958004) · India (Remote) · first seen 2026-11-28
-- [Sr. DevOps Network Engineer- Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180393004) · India, Bengaluru (Hybrid) · first seen 2026-11-28
-- [Sr. DevOps Network Engineer- Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6180402004) · India, Chennai (Hybrid) · first seen 2026-11-28
-- [Staff Software Engineer \| AI Automation](https://www.five9.com/about/careers/job-detail?gh_jid=5803570004) · India, Bengaluru · first seen 2026-11-28
-
-### Freshworks (4)
-
-- [Lead Software Engineer - Full Stack](https://jobs.smartrecruiters.com/Freshworks/744000137424679-lead-software-engineer-full-stack) · Hyderabad, , India · first seen 2026-11-28
-- [Lead Software Engineer - Full Stack](https://jobs.smartrecruiters.com/Freshworks/744000150608630-lead-software-engineer-full-stack) · Chennai, , India · first seen 2026-11-28
-- [Lead Software Engineer - Site Reliability](https://jobs.smartrecruiters.com/Freshworks/744000151772990-lead-software-engineer-site-reliability) · Hyderabad, TS, India · first seen 2026-11-28
-- [Senior Staff Engineer - Site Reliability](https://jobs.smartrecruiters.com/Freshworks/744000163810609-senior-staff-engineer-site-reliability) · Hyderabad, TS, India · first seen 2026-11-28
-
-### GitLab (51)
-
-- [Applied AI Engineer, Enterprise AI](https://job-boards.greenhouse.io/gitlab/jobs/8940982002) · Bangalore, India · first seen 2026-11-30
-- [Backend Engineer (Python),AI Engineering: Agent Foundations](https://job-boards.greenhouse.io/gitlab/jobs/8704363002) · Remote, Canada; Remote, Poland; Remote, United Kingdom · first seen 2026-11-30
-- [Backend Engineer, GitLab Orbit](https://job-boards.greenhouse.io/gitlab/jobs/8771512002) · Remote, Canada; Remote, United States · first seen 2026-11-30
-- [Backend Engineer, Trusted Agentic Development](https://job-boards.greenhouse.io/gitlab/jobs/8760233002) · Remote, Poland · first seen 2026-11-30
-- [Cloud Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8889193002) · Remote, Canada; Remote, United States · first seen 2026-11-30
-- [Intermediate Backend Engineer , Security Factory](https://job-boards.greenhouse.io/gitlab/jobs/8890971002) · Bangalore, India · first seen 2026-11-30
-- [Intermediate Backend Engineer, India](https://job-boards.greenhouse.io/gitlab/jobs/8775507002) · Bangalore, India · first seen 2026-11-30
-- [Intermediate Backend Engineer, Pipeline Authoring](https://job-boards.greenhouse.io/gitlab/jobs/8773028002) · Remote, Poland · first seen 2026-11-30
-- [Intermediate Software Engineer, Security Factory: Vulnerability Management](https://job-boards.greenhouse.io/gitlab/jobs/8688078002) · Remote, Israel; Remote, United Kingdom · first seen 2026-11-30
-- [Senior Applied AI Engineer, Enterprise AI](https://job-boards.greenhouse.io/gitlab/jobs/8556658002) · Remote, United States · first seen 2026-11-30
-- [Senior Backend Engineer, Core DevOps](https://job-boards.greenhouse.io/gitlab/jobs/8689243002) · Remote, United Kingdom · first seen 2026-11-30
-- [Senior Backend Engineer, Core DevOps: Artifact Central](https://job-boards.greenhouse.io/gitlab/jobs/8687958002) · Remote, United States · first seen 2026-11-30
-- [Senior Backend Engineer, India](https://job-boards.greenhouse.io/gitlab/jobs/8716143002) · Bangalore, India · first seen 2026-11-30
-- [Senior Backend Engineer, Platform Enablement](https://job-boards.greenhouse.io/gitlab/jobs/8750842002) · Remote, United States · first seen 2026-11-30
-- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8871406002) · Remote, United States · first seen 2026-11-30
-- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8957066002) · Remote, Canada · first seen 2026-11-30
-- [Senior Director, Global SME Solutions Architecture](https://job-boards.greenhouse.io/gitlab/jobs/8862046002) · Remote, United States · first seen 2026-11-30
-- [Senior Software Engineer, Security Factory: Code Security](https://job-boards.greenhouse.io/gitlab/jobs/8738179002) · Remote, Canada; Remote, United States · first seen 2026-11-30
-- [Senior Software Engineer, SSCS : Authentication](https://job-boards.greenhouse.io/gitlab/jobs/8878486002) · Bangalore, India · first seen 2026-11-30
-- [Senior Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8829837002) · Remote, India · first seen 2026-11-30
-- [Senior Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8731996002) · Bangalore, India · first seen 2026-11-30
-- [Senior Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8783485002) · Remote, South Korea · first seen 2026-11-30
-- [Senior Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8880947002) · Remote, Singapore · first seen 2026-11-30
-- [Senior Solutions Architect - East Enterprise team](https://job-boards.greenhouse.io/gitlab/jobs/8906915002) · Remote, United States · first seen 2026-11-30
-- [Senior Solutions Architect - Japan](https://job-boards.greenhouse.io/gitlab/jobs/8890389002) · Remote, Japan · first seen 2026-11-30
-- [Senior Solutions Architect - UAE](https://job-boards.greenhouse.io/gitlab/jobs/8894457002) · Remote, UAE · first seen 2026-11-30
-- [Senior Solutions Architect (Singapore)](https://job-boards.greenhouse.io/gitlab/jobs/8627768002) · Remote, Singapore · first seen 2026-11-30
-- [Senior Solutions Architect Operations Manager](https://job-boards.greenhouse.io/gitlab/jobs/8957097002) · Remote, Canada · first seen 2026-11-30
-- [Senior Solutions Architect Operations Manager](https://job-boards.greenhouse.io/gitlab/jobs/8770661002) · Remote, United States · first seen 2026-11-30
-- [Senior Solutions Architect- Sydney](https://job-boards.greenhouse.io/gitlab/jobs/8826637002) · Remote, Australia · first seen 2026-11-30
-- [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) · Remote, Canada; Remote, United Kingdom; Remote, United States · first seen 2026-11-30
-- [Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002) · Remote, Canada; Remote, US · first seen 2026-11-30
-- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002) · Remote · EMEA · first seen 2026-11-30
-- [Software Engineer, Delivery : Release](https://job-boards.greenhouse.io/gitlab/jobs/8916232002) · Bangalore, India · first seen 2026-11-30
-- [Solutions Architect - Federal](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) · Remote, United States · first seen 2026-11-30
-- [Solutions Architect - SLED (East)](https://job-boards.greenhouse.io/gitlab/jobs/8941364002) · Remote, United States · first seen 2026-11-30
-- [Solutions Architect - SLED (West)](https://job-boards.greenhouse.io/gitlab/jobs/8907130002) · Remote, United States · first seen 2026-11-30
-- [Sr. Manager, Solutions Architect - SMB](https://job-boards.greenhouse.io/gitlab/jobs/8886626002) · Remote, United States · first seen 2026-11-30
-- [Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity](https://job-boards.greenhouse.io/gitlab/jobs/8646544002) · Remote, Canada; Remote, United States · first seen 2026-11-30
-- [Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)](https://job-boards.greenhouse.io/gitlab/jobs/8689236002) · Remote, United States · first seen 2026-11-30
-- [Staff Backend Engineer, Database Automation (Go)](https://job-boards.greenhouse.io/gitlab/jobs/8770702002) · Remote, Canada; Remote, United States · first seen 2026-11-30
-- [Staff Backend Engineer, India](https://job-boards.greenhouse.io/gitlab/jobs/8775136002) · Bangalore, India · first seen 2026-11-30
-- [Staff Backend Engineer, Performance Enablement](https://job-boards.greenhouse.io/gitlab/jobs/8926105002) · Remote, Poland · first seen 2026-11-30
-- [Staff Site Reliability Engineer - Monitoring and Anomaly Detection (Monetization)](https://job-boards.greenhouse.io/gitlab/jobs/8615268002) · Bangalore, India · first seen 2026-11-30
-- [Staff Site Reliability Engineer, Environment Automation](https://job-boards.greenhouse.io/gitlab/jobs/8800489002) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - NLP](https://job-boards.greenhouse.io/gitlab/jobs/8781299002) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer, Security Factory: Static Analysis](https://job-boards.greenhouse.io/gitlab/jobs/8693563002) · Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States · first seen 2026-11-30
-- [Staff Software Engineer, Security Foundations](https://job-boards.greenhouse.io/gitlab/jobs/8632446002) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer, Security Platform: Authentication](https://job-boards.greenhouse.io/gitlab/jobs/8930224002) · Bangalore, India · first seen 2026-11-30
-- [Staff Solutions Architect, AI Subject Matter Expert](https://job-boards.greenhouse.io/gitlab/jobs/8860196002) · Remote, France; Remote, Germany; Remote, Netherlands; Remote, Spain; Remote, United Kingdom · first seen 2026-11-30
-- [Staff Solutions Architect, AI Subject Matter Expert](https://job-boards.greenhouse.io/gitlab/jobs/8886426002) · Remote, United States · first seen 2026-11-30
-
-### GoDaddy (7)
-
-- [AI Implementation Specialist - AI Engineer](https://careers.godaddy/jobs?gh_jid=8210967003) · India · first seen 2026-11-30
-- [DevFest 2027 Senior FullStack Software Engineer](https://careers.godaddy/jobs?gh_jid=8217158003) · India · first seen 2026-11-30
-- [DevFest 2027 Senior Software Engineer](https://careers.godaddy/jobs?gh_jid=8217160003) · India · first seen 2026-11-30
-- [Principal Site Reliability Engineer](https://careers.godaddy/jobs?gh_jid=8020250003) · Bulgaria · first seen 2026-11-30
-- [Senior Ceph Storage Engineer- SRE](https://careers.godaddy/jobs?gh_jid=6690965003) · United States · first seen 2026-11-30
-- [Senior Site Reliability Engineer - Ceph Storage](https://careers.godaddy/jobs?gh_jid=8020246003) · United Kingdom · first seen 2026-11-30
-- [Site Reliability Engineer](https://careers.godaddy/jobs?gh_jid=7820533003) · Romania · first seen 2026-11-30
-
-### Goldman Sachs (34)
-
-- [Asset & Wealth Management - AM Digital Technology-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/188216) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/186504) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Associate-Software Engineering](https://higher.gs.com/roles/186503) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Vice President-Software Engineering](https://higher.gs.com/roles/186502) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Asset & Wealth Management-AM Sales & Marketing Tech-Hyderabad-Associate-Software Engineering](https://higher.gs.com/roles/123890) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Asset & Wealth Management-AM Web Platform Enablement-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/188217) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Compliance Engineering - Software Engineer - Associate - Bengaluru](https://higher.gs.com/roles/108692) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Compliance-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/122958) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/181950) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Engineering-L2-Hyderabad-Vice President-Software Engineering](https://higher.gs.com/roles/181825) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [GBM - Prime Services Custody Engineering - Bengaluru - Vice President - Software Engineering](https://higher.gs.com/roles/183217) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [GBM - TxB Platform Eng - Bengaluru - Vice President - Software Engineering](https://higher.gs.com/roles/176088) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [GBM-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/184878) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Global Investment Research-Associate-Software Engineering](https://higher.gs.com/roles/188067) · Bengaluru, Karnataka, India; Singapore; Birmingham, West Midlands, England, United Kingdom; Dallas, TX, United States; Greater London, England, United Kingdom; New York, NY, United States · first seen 2026-11-30
-- [Software Engineer - Global Investment Research - Vice President](https://higher.gs.com/roles/187975) · Birmingham, West Midlands, England, United Kingdom; Greater London, England, United Kingdom; New York, NY, United States; Dallas, TX, United States; Bengaluru, Karnataka, India; Singapore · first seen 2026-11-30
-- [Software Engineer, Global Investment Research, Agentic Systems](https://higher.gs.com/roles/187976) · Dallas, TX, United States; New York, NY, United States; London, Greater London, England, United Kingdom; Birmingham, West Midlands, England, United Kingdom; Singapore, Singapore, Singapore; Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate](https://higher.gs.com/roles/169324) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/182047) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2 Forward Deployment Engineering-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/185534) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/186814) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/174820) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/185870) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/168826) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/182980) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/183541) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [The Core Engineering-L2-Hyderabad-Analyst-Software Engineering](https://higher.gs.com/roles/188638) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [The Core Engineering-L2-Hyderabad-Associate-Software Engineering](https://higher.gs.com/roles/188637) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [The Core Engineering-L2-Hyderabad-Vice President-Software Engineering](https://higher.gs.com/roles/188636) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [The Core-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/179689) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Transaction Banking and Other-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/124521) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/189478) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/189479) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/125014) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/122565) · Bengaluru, Karnataka, India · first seen 2026-11-30
-
-### Google (64)
-
-- [Applied Solutions Architect, Data and AI](https://www.google.com/about/careers/applications/jobs/results/75240199486874310-applied-solutions-architect-data-and-ai) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Cloud Engineer, Data and AI](https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai) · Gurgaon, Haryana, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Cyber Security and Applied AI Engineering Analyst, Chrome Platform Security](https://www.google.com/about/careers/applications/jobs/results/116717780996104902-cyber-security-and-applied-ai-engineering-analyst-chrome-platform-security) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Forward Deployed Engineer V, GenAI, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/85646978259526342-forward-deployed-engineer-v-genai-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Forward Deployed Engineer, GenAI, YouTube](https://www.google.com/about/careers/applications/jobs/results/112620530372092614-forward-deployed-engineer-genai-youtube) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Forward Deployed Engineer, GenAI, YouTube](https://www.google.com/about/careers/applications/jobs/results/108820618186498758-senior-forward-deployed-engineer-genai-youtube) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, AI Foundry, Core Bulk Inference](https://www.google.com/about/careers/applications/jobs/results/134407434880852678-senior-software-engineer-ai-foundry-core-bulk-inference) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, AI/ML, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/136546867881091782-senior-software-engineer-aiml-google-cloud) · Bengaluru, Karnataka, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior Software Engineer, Cloud Networking, Hybrid Connectivity](https://www.google.com/about/careers/applications/jobs/results/73298580063822534-senior-software-engineer-cloud-networking-hybrid-connectivity) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Core](https://www.google.com/about/careers/applications/jobs/results/114874935083442886-senior-software-engineer-core) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Core](https://www.google.com/about/careers/applications/jobs/results/121538506244661958-senior-software-engineer-core) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Full Stack, Core](https://www.google.com/about/careers/applications/jobs/results/129511213234037446-senior-software-engineer-full-stack-core) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Full Stack, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/118302093231432390-senior-software-engineer-full-stack-google-cloud) · Bengaluru, Karnataka, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior Software Engineer, Full Stack, YouTube Creator Support](https://www.google.com/about/careers/applications/jobs/results/127481196673147590-senior-software-engineer-full-stack-youtube-creator-support) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/141387972648805062-senior-software-engineer-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Google Enterprise Network](https://www.google.com/about/careers/applications/jobs/results/134562225502200518-senior-software-engineer-google-enterprise-network) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, ML Compiler, Frameworks and Performance](https://www.google.com/about/careers/applications/jobs/results/141397531467621062-senior-software-engineer-ml-compiler-frameworks-and-performance) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer, Search AI Infra](https://www.google.com/about/careers/applications/jobs/results/102559582366114502-senior-software-engineer-search-ai-infra) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineering Manager, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/109220521786122950-senior-software-engineering-manager-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Staff Software Engineer, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112050766083957446-senior-staff-software-engineer-google-cloud) · Bengaluru, Karnataka, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior Staff Software Engineer, ML/Quality Search](https://www.google.com/about/careers/applications/jobs/results/109675655980819142-senior-staff-software-engineer-mlquality-search) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer II, AI Security](https://www.google.com/about/careers/applications/jobs/results/123778327126123206-software-engineer-ii-ai-security) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer II, Full Stack](https://www.google.com/about/careers/applications/jobs/results/101733892083327686-software-engineer-ii-full-stack) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer II, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/121182603511243462-software-engineer-ii-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer II, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/83624643516080838-software-engineer-ii-google-cloud) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer III, Core Systems](https://www.google.com/about/careers/applications/jobs/results/76723548046926534-software-engineer-iii-core-systems) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III, Datacenter Networking, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/139822508172812998-software-engineer-iii-datacenter-networking-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III, Full Stack, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/101212497425375942-software-engineer-iii-full-stack-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112342031807718086-software-engineer-iii-infrastructure-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III, Networking, GGN WANForms](https://www.google.com/about/careers/applications/jobs/results/109696625353335494-software-engineer-iii-networking-ggn-wanforms) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III, Security/Privacy, gTech Risk](https://www.google.com/about/careers/applications/jobs/results/130896050276704966-software-engineer-iii-securityprivacy-gtech-risk) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer Manager II, Infrastructure](https://www.google.com/about/careers/applications/jobs/results/125423877273592518-software-engineer-manager-ii-infrastructure) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer Manager, Google Cloud Business Platform](https://www.google.com/about/careers/applications/jobs/results/99642940942361286-software-engineer-manager-google-cloud-business-platform) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, Fleet Analytics, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/141496697866855110-software-engineer-fleet-analytics-phd-early-career-2026) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, Knowledge Catalog Data Products](https://www.google.com/about/careers/applications/jobs/results/75184274717713094-software-engineer-knowledge-catalog-data-products) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, Persistent Disk, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/95785531123606214-software-engineer-persistent-disk-phd-early-career-2026) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026) · Bengaluru, Karnataka, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/120415858164933318-software-engineer-phd-early-career-2026) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/108281679147082438-software-engineer-phd-early-career-2026) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer, PhD, Early Career, Networking, 2026 Start](https://www.google.com/about/careers/applications/jobs/results/126485952255140550-software-engineer-phd-early-career-networking-2026-start) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, PhD, Google Cloud Platform](https://www.google.com/about/careers/applications/jobs/results/88871666280473286-software-engineer-phd-google-cloud-platform) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer, Spanner Data Protection, Infra Spanner](https://www.google.com/about/careers/applications/jobs/results/77458101271175878-software-engineer-spanner-data-protection-infra-spanner) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineering Manager II, Corp Eng](https://www.google.com/about/careers/applications/jobs/results/90505423789925062-software-engineering-manager-ii-corp-eng) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineering Manager, AI/ML Infrastructure and Performance Engineering](https://www.google.com/about/careers/applications/jobs/results/91752976497943238-software-engineering-manager-aiml-infrastructure-and-performance-engineering) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineering Manager, GCE Node, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/113096814327931590-software-engineering-manager-gce-node-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Solutions Architect, Industry Solutions, Healthcare and Life Sciences](https://www.google.com/about/careers/applications/jobs/results/93875038234518214-solutions-architect-industry-solutions-healthcare-and-life-sciences) · Bengaluru, Karnataka, India; Gurugram, Haryana, India · first seen 2026-11-30
-- [Staff Software Engineer, Cloud AI Gemini Enterprise](https://www.google.com/about/careers/applications/jobs/results/123542917821145798-staff-software-engineer-cloud-ai-gemini-enterprise) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Core, Code Search](https://www.google.com/about/careers/applications/jobs/results/101867916537799366-staff-software-engineer-core-code-search) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Enterprise Product Architecture, Core](https://www.google.com/about/careers/applications/jobs/results/113355370553844422-staff-software-engineer-enterprise-product-architecture-core) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Staff Software Engineer, GCBP CORE (Customer/Ordering/Revenue Engineering)](https://www.google.com/about/careers/applications/jobs/results/78185965083861702-staff-software-engineer-gcbp-core-customerorderingrevenue-engineering) · Hyderabad, Telangana, India; Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Google Autonomous Network](https://www.google.com/about/careers/applications/jobs/results/123993600819110598-staff-software-engineer-google-autonomous-network) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112072232559092422-staff-software-engineer-google-cloud) · Bengaluru, Karnataka, India; Hyderabad, Telangana, India · first seen 2026-11-30
-- [Staff Software Engineer, Google Distributed Cloud, Compute](https://www.google.com/about/careers/applications/jobs/results/85570429057409734-staff-software-engineer-google-distributed-cloud-compute) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Google SecOps](https://www.google.com/about/careers/applications/jobs/results/119011617802199750-staff-software-engineer-google-secops) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Infrastructure](https://www.google.com/about/careers/applications/jobs/results/133297092687733446-staff-software-engineer-infrastructure) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/133997893911487174-staff-software-engineer-infrastructure-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/80265092448297670-staff-software-engineer-infrastructure-google-cloud) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Machine Learning, Geo](https://www.google.com/about/careers/applications/jobs/results/104937753002549958-staff-software-engineer-machine-learning-geo) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Multimodal Search](https://www.google.com/about/careers/applications/jobs/results/118416391169548998-staff-software-engineer-multimodal-search) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Networking](https://www.google.com/about/careers/applications/jobs/results/81112877921903302-staff-software-engineer-networking) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Search Intelligence](https://www.google.com/about/careers/applications/jobs/results/126645271483294406-staff-software-engineer-search-intelligence) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Search ML Infrastructure](https://www.google.com/about/careers/applications/jobs/results/123521561096266438-staff-software-engineer-search-ml-infrastructure) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Search Production Intelligence](https://www.google.com/about/careers/applications/jobs/results/81088695108543174-staff-software-engineer-search-production-intelligence) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Workspace Search Quality](https://www.google.com/about/careers/applications/jobs/results/100584568767029958-staff-software-engineer-workspace-search-quality) · Bengaluru, Karnataka, India · first seen 2026-11-30
-
-### Harness (10)
-
-- [Engineering Manager, Software Engineering - CD](https://www.harness.io/company/jobs/apply?gh_jid=5252771007&gh_jid=5252771007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Forward Deployed Engineer - DevOps/SRE](https://www.harness.io/company/jobs/apply?gh_jid=5266036007&gh_jid=5266036007) · U.S. (Remote) · first seen 2026-11-30
-- [Manager, Software Engineer - CI](https://www.harness.io/company/jobs/apply?gh_jid=5121055007&gh_jid=5121055007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Principal Software Engineer- CD](https://www.harness.io/company/jobs/apply?gh_jid=5223838007&gh_jid=5223838007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Devops Engineer - Customer Engineering Team](https://www.harness.io/company/jobs/apply?gh_jid=5047997007&gh_jid=5047997007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Manager, Software Engineering](https://www.harness.io/company/jobs/apply?gh_jid=5258603007&gh_jid=5258603007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer - Coverage](https://www.harness.io/company/jobs/apply?gh_jid=5266286007&gh_jid=5266286007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Software Engineer( Senior FDE) - Customer Engineering](https://www.harness.io/company/jobs/apply?gh_jid=5284038007&gh_jid=5284038007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.harness.io/company/jobs/apply?gh_jid=5278974007&gh_jid=5278974007) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Staff/Senior Software Engineer - Cloud Platform Engineering](https://www.harness.io/company/jobs/apply?gh_jid=5249667007&gh_jid=5249667007) · U.S. (Remote) · first seen 2026-11-30
-
-### HighRadius (3)
-
-- [Associate Architect - Site Reliability](https://www.highradius.com/about/careers-list/?gh_jid=7137932003) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior DevOps Engineer](https://www.highradius.com/about/careers-list/?gh_jid=7707598003) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Site Reliability Engineer](https://www.highradius.com/about/careers-list/?gh_jid=7107816003) · Hyderabad, Telangana, India · first seen 2026-11-30
-
-### IBM (189)
-
-- [AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147167) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [AI Engineer – Enterprise AI for Defense Sector](https://careers.ibm.com/careers/JobDetail?jobId=146238) · Oslo, NO · Hybrid · first seen 2026-11-30
-- [AI Foundations - Research Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135522) · Cambridge, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143815) · DURHAM, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144948) · PARAMUS, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140248) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=145383) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140263) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143738) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140270) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140205) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142550) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140236) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140203) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142551) · LUCKNOW, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143777) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142549) · LUCKNOW, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143732) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143748) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140252) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143927) · Tempe, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143569) · Lansing, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143763) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140238) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140259) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140242) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140245) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140255) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=142569) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=134451) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=143774) · TUCSON, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144351) · Brookhaven, US · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=142568) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=143965) · Tempe, US · Hybrid · first seen 2026-11-30
-- [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144294) · Tempe, US · Hybrid · first seen 2026-11-30
-- [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144269) · Tempe, US · Hybrid · first seen 2026-11-30
-- [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142728) · LUCKNOW, IN · Hybrid · first seen 2026-11-30
-- [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143998) · CORAL GABLES, US · Hybrid · first seen 2026-11-30
-- [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144027) · Tempe, US · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist - Fullstack JS](https://careers.ibm.com/careers/JobDetail?jobId=145934) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144211) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138445) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145806) · GURGAON, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138336) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139560) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143293) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138327) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139477) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139410) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138289) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143279) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145756) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138413) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139572) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145747) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138433) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143290) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144175) · Kolkata, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139556) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143275) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145765) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139515) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139381) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138286) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139519) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139486) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139435) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138313) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139554) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139539) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139379) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144183) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138300) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139542) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143297) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139376) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145807) · GURGAON, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139513) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138272) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139569) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139565) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143286) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145796) · CHENNAI, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143283) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145800) · GURGAON, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143273) · CHENNAI, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139549) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139567) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145745) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145749) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139475) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144165) · CHENNAI, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144174) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138432) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139429) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139545) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139414) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138274) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145759) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139497) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138417) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139366) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138441) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139455) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143294) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145754) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145801) · GURGAON, IN · Hybrid · first seen 2026-11-30
-- [Associate Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=140638) · Singapore, SG · Hybrid · first seen 2026-11-30
-- [AuthMind - Senior DevOps Engineer](https://careers.ibm.com/careers/JobDetail?jobId=146933) · Austin, US · Hybrid · first seen 2026-11-30
-- [AuthMind - Senior DevOps Engineer](https://careers.ibm.com/careers/JobDetail?jobId=146932) · Austin, US · Hybrid · first seen 2026-11-30
-- [AuthMind - Senior Software Engineer, Data Connectors & Ingestion Platform](https://careers.ibm.com/careers/JobDetail?jobId=146935) · Austin, US · Hybrid · first seen 2026-11-30
-- [AuthMind - Software Engineer, Data Connectors & Ingestion Platform](https://careers.ibm.com/careers/JobDetail?jobId=146938) · Austin, US · Hybrid · first seen 2026-11-30
-- [AuthMind - Software Engineer, Data Connectors & Ingestion Platform](https://careers.ibm.com/careers/JobDetail?jobId=146936) · Austin, US · Hybrid · first seen 2026-11-30
-- [AWS - DevOps Engineer - SC MOD Required](https://careers.ibm.com/careers/JobDetail?jobId=133854) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [AWS Cloud Architect - eSC or eDV Clearance Required](https://careers.ibm.com/careers/JobDetail?jobId=110293) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [AWS Platform Engineer - eSC or eDV Required](https://careers.ibm.com/careers/JobDetail?jobId=146210) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Azure Cloud Architect (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139649) · WIEN, AT · Hybrid · first seen 2026-11-30
-- [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135952) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135789) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136182) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136206) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Cloud Platform Engineer (Azure & OpenShift) - SC Clearance](https://careers.ibm.com/careers/JobDetail?jobId=137079) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Confluent - Distributed Systems Software Engineer - WarpStream](https://careers.ibm.com/careers/JobDetail?jobId=132721) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent - Senior Software Engineer - Cloud Compute Platform](https://careers.ibm.com/careers/JobDetail?jobId=131516) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent - Senior Software Engineer - Flink Autopilot](https://careers.ibm.com/careers/JobDetail?jobId=131514) · Ehningen, DE · Remote · first seen 2026-11-30
-- [Confluent - Senior Software Engineer - Incident Response Tooling](https://careers.ibm.com/careers/JobDetail?jobId=141127) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent - Senior Software Engineer I - Observability](https://careers.ibm.com/careers/JobDetail?jobId=140643) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent - Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=139987) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent - Software Engineer (Full-Stack, UX-Focused) — Observability](https://careers.ibm.com/careers/JobDetail?jobId=140625) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Confluent - Staff Software Engineer - Stream Processing & Analytics](https://careers.ibm.com/careers/JobDetail?jobId=132728) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent Senior Software Engineer II, Secure Compute](https://careers.ibm.com/careers/JobDetail?jobId=134475) · Multiple Cities · Remote · first seen 2026-11-30
-- [Confluent Staff Software Engineer - Kafka](https://careers.ibm.com/careers/JobDetail?jobId=135999) · Multiple Cities · Remote · first seen 2026-11-30
-- [Data Solutions Architect for AI](https://careers.ibm.com/careers/JobDetail?jobId=130964) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Delivery Consultant - zDevOps](https://careers.ibm.com/careers/JobDetail?jobId=123592) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [DevOps Engineer - AuthMind](https://careers.ibm.com/careers/JobDetail?jobId=146426) · PUNE, IN · Hybrid · first seen 2026-11-30
-- [DevOps Engineer - Public Sector \| Active eSC or eDV Clearance Required](https://careers.ibm.com/careers/JobDetail?jobId=134717) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Infrastructure Engineer - Linux \| National Security - eSC/eDV Required](https://careers.ibm.com/careers/JobDetail?jobId=137232) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143901) · TUCSON, US · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=146254) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144152) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144236) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=146255) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140727) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144147) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144237) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140818) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143969) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143957) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144240) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143962) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143950) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140815) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143978) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144263) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140820) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144266) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141222) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141226) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141230) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=147075) · CORAL GABLES, US · Hybrid · first seen 2026-11-30
-- [Lead AWS Full Stack Engineer - eDV Clearance required](https://careers.ibm.com/careers/JobDetail?jobId=138921) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Senior AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147168) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Senior AI Engineer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137022) · WIEN, AT · Hybrid · first seen 2026-11-30
-- [Senior AWS DevOps Engineer - eSC or eDV Clearance Required](https://careers.ibm.com/careers/JobDetail?jobId=110289) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Senior Consultant, AI Engineering](https://careers.ibm.com/careers/JobDetail?jobId=142608) · Denver, US · Hybrid · first seen 2026-11-30
-- [Senior Cyber Security Platform Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135872) · Taguig City, PH · Hybrid · first seen 2026-11-30
-- [Senior SIEM Platform Engineer](https://careers.ibm.com/careers/JobDetail?jobId=142405) · Taguig City, PH · Hybrid · first seen 2026-11-30
-- [Senior Solutions Architect](https://careers.ibm.com/careers/JobDetail?jobId=140008) · BANGKOK, TH · Remote · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=145462) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Senior Staff Software Engineer - Confluent Kafka Storage (Remote)](https://careers.ibm.com/careers/JobDetail?jobId=131606) · Multiple Cities · Remote · first seen 2026-11-30
-- [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142717) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142719) · Hyderabad, IN · Hybrid · first seen 2026-11-30
-- [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=137412) · New York, US · Hybrid · first seen 2026-11-30
-- [Software Engineer - Confluent Cloud Platform (United Kingdom)](https://careers.ibm.com/careers/JobDetail?jobId=122186) · Hursley, GB · Remote · first seen 2026-11-30
-- [Software Engineer - Linux, KVM & OpenShift Virtualization (w/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139090) · Ehningen, DE · Hybrid · first seen 2026-11-30
-- [Software Engineer - Terraform Foundations](https://careers.ibm.com/careers/JobDetail?jobId=138604) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Software Engineer II - Performance Engineering](https://careers.ibm.com/careers/JobDetail?jobId=138139) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Software Engineer II - Platform Engineering](https://careers.ibm.com/careers/JobDetail?jobId=136699) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Solutions Architect](https://careers.ibm.com/careers/JobDetail?jobId=137038) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Sr. Software Engineer (TS/SCI)](https://careers.ibm.com/careers/JobDetail?jobId=119566) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144615) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=141747) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144611) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144608) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144606) · Bangalore, IN · Hybrid · first seen 2026-11-30
-- [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142816) · Multiple Cities · Hybrid · first seen 2026-11-30
-- [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=143701) · No City, US · Hybrid · first seen 2026-11-30
-- [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=143534) · Kolkata, IN · Hybrid · first seen 2026-11-30
-- [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142814) · Kolkata, IN · Hybrid · first seen 2026-11-30
-
-### InMobi (1)
-
-- [Product Manager - Platform Engineering](https://job-boards.greenhouse.io/inmobi/jobs/8420110) · Bangalore · first seen 2026-11-30
-
-### Intuit (8)
-
-- [Director, Software Engineering](https://jobs.intuit.com/job/bengaluru/director-software-engineering/27595/99388135520) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-software-engineer/27595/102882221616) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer (PDX - Services Paved Road)](https://jobs.intuit.com/job/bengaluru/senior-software-engineer-pdx-services-paved-road/27595/103146120368) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-staff-software-engineer/27595/103560855392) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-staff-software-engineer/27595/103413361248) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://jobs.intuit.com/job/bengaluru/staff-software-engineer/27595/101723529104) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Full Stack Finance](https://jobs.intuit.com/job/bengaluru/staff-software-engineer-full-stack-finance/27595/99834291664) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer (SRE) - Business Intelligence](https://jobs.intuit.com/job/bengaluru/staff-software-engineer-sre-business-intelligence/27595/101619852720) · Bangalore, India · first seen 2026-11-30
-
-### JFrog (2)
-
-- [Professional Services DevOps Architect](https://join.jfrog.com/job/?job=8286457&gh_jid=8286457) · Remote, US · first seen 2026-11-28
-- [Senior Professional Services DevOps Engineer](https://join.jfrog.com/job/?job=8285651&gh_jid=8285651) · Remote, US · first seen 2026-11-28
-
-### JPMorgan Chase (57)
-
-- [Applied AI AM Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811097) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Applied AI and Data Science Specialist – Global Research Modernization](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803316) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Applied AI ML Associate Senior](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806206) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Applied AI ML Director - Head of AI & Data Science](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779168) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Applied AI ML Lead - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810333) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Applied AI ML Lead -Digital](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210724189) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Applied AI/ML Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210615720) · Bengaluru, Karnataka, India · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Director of Software Engineering](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801618) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Director of Software Engineering - Data Engineering, PySpark/Spark, Databricks](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812421) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Infrastructure Engineer II -Kubernetes, Kafka and Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812490) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Infrastructure Engineer- VMware](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794721) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Site Reliability Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790224) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Software Engineer - AI Solutioning](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806216) · Bengaluru, Karnataka, India · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Lead Software Engineer - Java Fullstack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812226) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Lead Software Engineer - Java Fullstack (Angular/React JS)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799154) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Software Engineer - Java Springboot with Cloud Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800440) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Lead Software Engineer - Java, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210667152) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Lead Software Engineer - Java, AWS, Kafka](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803212) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Lead Software Engineer - Java, React, Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810470) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Lead Software Engineer - PL/SQL, Postgres Developer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810728) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Software Engineer - SRE, DevOps, Platform Engineering](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801588) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Software Engineer Java AWS Kafka](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812252) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Lead Software Engineer- Backend AND Databricks/Data Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809593) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead Software Engineer- Python , AWS , AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809968) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Lead SRE- VMware VCF Automation (Development Lead / SME)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809548) · Bengaluru, Karnataka, India · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Manager of Software Engineering - .Net, C\#, Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812489) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Manager of Software Engineering'](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807831) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Predictive Science - AI Engineering & Prompt Architecture Lead - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210752662) · India · first seen 2026-11-30
-- [Senior Associate - Forward Deployed AI Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791716) · Bengaluru, Karnataka, India · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior Associate -Applied AI ML -Digital](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210730296) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Lead Infrastructure Engineer-NEST](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809543) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Lead Software Engineer - Big Data, Databricks, Spark, Python, AI/Agentic](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807854) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Lead Software Engineer - Java, AWS, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804812) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Senior Lead Software Engineer - Java, Kafka, Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210718313) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Senior Lead Software Engineer Data Platform Python or Java, big data](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766537) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Senior Manager of Software Engineering Java react AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811622) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Senior Manager Software Engineer Python, Perl/Shell Scripting, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809564) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer II - Java/DevOps](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807410) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812260) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - (Java, Spring Boot , AWS)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803542) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer III - DBA, AWS, Aurora PostgreSQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801406) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer III - Java + Python + React + Gen AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791269) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - Java Developer + AWS + Spark + Databricks](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808791) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - Java Developer + Python + Agentic AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801248) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer III - Java Full Stack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802486) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - Java Full Stack, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793421) · Bengaluru, Karnataka, India · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer III - Java Fullstack (Java, Spring boot, React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799626) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - Java, React, Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810487) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer III - Java, SpringBoot, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811522) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III - Python Developer + Prompt Engineering + Agentic AI + AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787665) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Software Engineer III -Java, React, Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810489) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Software Engineer III- ServiceNow QA Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800029) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Sr Lead Software Engineer - Application Engineering, Java Full Stack and AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809563) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Sr Lead Software Engineer - Data Engineering & Data Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809561) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [Sr. Principal Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795063) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [SRE III - VMware VCF](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810729) · Bengaluru, Karnataka, India · Hyderabad, Telangana, India · first seen 2026-11-30
-- [SRE III - VMware VCF](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809554) · Bengaluru, Karnataka, India · Hyderabad, Telangana, India · first seen 2026-11-30
-
-### Keka HR (4)
-
-- [Lead Software Engineer](https://hr.keka.com/careers/jobdetails/84857) · Bengaluru, India; Hyderabad, India · first seen 2026-11-30
-- [Principal Software Engineer](https://hr.keka.com/careers/jobdetails/112261) · Bengaluru, India; Hyderabad, India · first seen 2026-11-30
-- [Senior Devops](https://hr.keka.com/careers/jobdetails/143313) · Bengaluru, India; Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer](https://hr.keka.com/careers/jobdetails/137674) · Bengaluru, India; Hyderabad, India · first seen 2026-11-30
-
-### Kotak Mahindra Bank (8)
-
-- [DevOps 2\_Digital Banking Kotak 811\_0434\_8147\_1052546](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277023) · Karnataka, India · first seen 2026-11-30
-- [DevOps 2\_Digital Banking Kotak 811-Regional Sales\_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/267853) · Karnataka, India · first seen 2026-11-30
-- [DevOps 2\_Digital Banking Kotak 811-Regional Sales\_Karnataka](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/262341) · Karnataka, India · first seen 2026-11-30
-- [DevOps 2\_Digital Banking Kotak 811-Regional Sales\_Karnataka](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/265604) · Karnataka, India · first seen 2026-11-30
-- [Infrastructure Engineering II\_SUPPORT SERVICES\_0748\_1288\_1013839](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277020) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer\_Digital Banking-Net & Mobile Banking HO Team\_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/274306) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer\_Digital Banking-Net & Mobile Banking HO Team\_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/267925) · Mumbai, Maharashtra, India · first seen 2026-11-30
-- [Software Engineer\_Digital Banking-Net & Mobile Banking HO Team\_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/262210) · Mumbai, Maharashtra, India · first seen 2026-11-30
-
-### Marvell (1)
-
-- [Senior Infrastructure Engineer(Enterprise Windows, Active Directory and VDI )](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Bangalore/Senior-Infrastructure-Engineer-Enterprise-Windows--Active-Directory-and-VDI--_2603043-1) · Bangalore · first seen 2026-11-30
-
-### Meesho (3)
-
-- [Senior Software Engineer - Backend (Kirana Club)](https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587) · Bangalore, Karnataka · first seen 2026-11-28
-- [Software Engineer I - Backend (Kirana Club)](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) · Bangalore, Karnataka · first seen 2026-11-28
-- [Software Engineer II — Backend (Kirana Club)](https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223) · Bangalore, Karnataka · first seen 2026-11-28
-
-### Mercans (2)
-
-- [Devops Team Lead](https://mercans.com/careers/devops-team-lead/) · first seen 2026-11-30
-- [Senior Devops Engineer](https://mercans.com/careers/senior-devops-engineer/04-06-2026/) · first seen 2026-11-30
-
-### MongoDB (31)
-
-- [Cloud Operations Engineer](https://www.mongodb.com/careers/job/?gh_jid=8184637) · Bengaluru · first seen 2026-11-28
-- [Director, Solutions Architecture](https://www.mongodb.com/careers/job/?gh_jid=8066684) · Bengaluru · first seen 2026-11-28
-- [Manager, Solutions Architecture](https://www.mongodb.com/careers/job/?gh_jid=8304447) · Gurugram · first seen 2026-11-28
-- [Senior Platform Engineer](https://www.mongodb.com/careers/job/?gh_jid=8071475) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8323897) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer (Enterprise Advanced)](https://www.mongodb.com/careers/job/?gh_jid=8358101) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer, AI Builder Experience (ABX)](https://www.mongodb.com/careers/job/?gh_jid=8106099) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8107301) · Gurugram · first seen 2026-11-28
-- [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727910) · Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC · first seen 2026-11-28
-- [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727913) · Toronto · first seen 2026-11-28
-- [Senior Software Engineer, Query](https://www.mongodb.com/careers/job/?gh_jid=8300245) · Cork, Ireland; Dublin, Ireland · first seen 2026-11-28
-- [Senior Software Engineer, Query Execution](https://www.mongodb.com/careers/job/?gh_jid=8055471) · Ireland · first seen 2026-11-28
-- [Senior Software Engineer, Query Optimization](https://www.mongodb.com/careers/job/?gh_jid=7870876) · Austin; New York City; United States · first seen 2026-11-28
-- [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8055422) · Mumbai · first seen 2026-11-28
-- [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8419307) · Germany · first seen 2026-11-28
-- [Senior Solutions Architect - Application Modernisation](https://www.mongodb.com/careers/job/?gh_jid=8404811) · Brazil; Mexico; Mexico City · first seen 2026-11-28
-- [Senior Solutions Architect - Application Modernization](https://www.mongodb.com/careers/job/?gh_jid=8406130) · California; Los Angeles; San Diego; San Francisco · first seen 2026-11-28
-- [Senior Solutions Architect (Pre-Sales)](https://www.mongodb.com/careers/job/?gh_jid=8054272) · Toronto · first seen 2026-11-28
-- [Site Reliability Engineer (Senior or Staff), Atlas](https://www.mongodb.com/careers/job/?gh_jid=7727964) · Austin; Boston; Chicago; Miami; New York City; Philadelphia; Pittsburgh; Raleigh; United States; Washington DC · first seen 2026-11-28
-- [Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8065483) · United States · first seen 2026-11-28
-- [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8208074) · Gurugram · first seen 2026-11-28
-- [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8239047) · Gurugram · first seen 2026-11-28
-- [Software Engineer 3 - Enterprise Architecture](https://www.mongodb.com/careers/job/?gh_jid=8221290) · Gurugram · first seen 2026-11-28
-- [Software Engineer 3, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8127772) · Gurugram · first seen 2026-11-28
-- [Software Engineer 3, Kubernetes Platform](https://www.mongodb.com/careers/job/?gh_jid=8337438) · Cork, Ireland; Dublin; Ireland · first seen 2026-11-28
-- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8066544) · Berlin; Cologne; Frankfurt; Hamburg; Munich; Stuttgart · first seen 2026-11-28
-- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8066560) · Germany · first seen 2026-11-28
-- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8170615) · Germany · first seen 2026-11-28
-- [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8418729) · Bengaluru; Gurugram; Mumbai · first seen 2026-11-28
-- [Solutions Architect, German speaker](https://www.mongodb.com/careers/job/?gh_jid=7557618) · Poland · first seen 2026-11-28
-- [Staff Forward Deployed AI Engineer](https://www.mongodb.com/careers/job/?gh_jid=8304154) · Bengaluru · first seen 2026-11-28
-
-### NetApp (29)
-
-- [Backend Software Engineer (Golang, Kubernetes)](https://netapp.eightfold.ai/careers/job/45332438) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Principal Software Engineer (AI)](https://netapp.eightfold.ai/careers/job/45003928) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Backend Engineer (Golang and Kubernetes)](https://netapp.eightfold.ai/careers/job/45341161) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior DevOps Engineer](https://netapp.eightfold.ai/careers/job/45448452) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer](https://netapp.eightfold.ai/careers/job/44574826) · Hyderabad DP, India Office (HYDERABAD) · first seen 2026-11-30
-- [Senior Software Engineer](https://netapp.eightfold.ai/careers/job/44501924) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (AI / Golang / Python / Distributed / Cloud)](https://netapp.eightfold.ai/careers/job/44591342) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (C/C++, File System)](https://netapp.eightfold.ai/careers/job/44420963) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (C++)](https://netapp.eightfold.ai/careers/job/43531235) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Cloud-Native Services, Go, C, C++, Kubernetes, AWS/Azure)](https://netapp.eightfold.ai/careers/job/43057794) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Full Stack Developer AI/ML)](https://netapp.eightfold.ai/careers/job/45441404) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Full Stack Developer, Cloud, AI)](https://netapp.eightfold.ai/careers/job/45490156) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Go & Python, Al)](https://netapp.eightfold.ai/careers/job/44994834) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Go/ Golang)](https://netapp.eightfold.ai/careers/job/44684054) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Golang / Distributed / Kubernetes / Cloud)](https://netapp.eightfold.ai/careers/job/45359909) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Senior Software Engineer (Python / Automation / Storage )](https://netapp.eightfold.ai/careers/job/44906343) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer](https://netapp.eightfold.ai/careers/job/45574433) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer](https://netapp.eightfold.ai/careers/job/44574825) · Hyderabad DP, India Office (HYDERABAD) · first seen 2026-11-30
-- [Software Engineer (C, C++)](https://netapp.eightfold.ai/careers/job/43720617) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (C/C++ , System Programming)](https://netapp.eightfold.ai/careers/job/45258393) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (C++ / Systems Programming / Unix)](https://netapp.eightfold.ai/careers/job/44686067) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (Cloud / Distributed / Java / Python)](https://netapp.eightfold.ai/careers/job/43658115) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (Full Stack Developer AI/ML)](https://netapp.eightfold.ai/careers/job/45434519) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (Full Stack Developer, Cloud, AI)](https://netapp.eightfold.ai/careers/job/45435897) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (Go / Kubernetes / Cloud)](https://netapp.eightfold.ai/careers/job/43580942) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineer (Golang / Java)](https://netapp.eightfold.ai/careers/job/45301765) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Software Engineering Manager (Cloud & Data Platform)](https://netapp.eightfold.ai/careers/job/45369859) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Staff Software Engineer (C/C++)](https://netapp.eightfold.ai/careers/job/44687470) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-- [Staff Software Engineer (Full Stack Developer & Storage)](https://netapp.eightfold.ai/careers/job/45441086) · Bangalore, India Office (BANGALORE) · first seen 2026-11-30
-
-### Netflix (31)
-
-- [AI Software Engineer (L5) - Machine Learning](https://explore.jobs.netflix.net/careers/job/790319332434) · Remote, United States · first seen 2026-11-30
-- [Engineering Manager, Online Serving and Inference, AI Platform](https://explore.jobs.netflix.net/careers/job/790319332361) · Remote, United States · Los Gatos,California,United States of America · first seen 2026-11-30
-- [Machine Learning Scientist 5 (L5) - Human Understanding & Applied AI, Content & Studio](https://explore.jobs.netflix.net/careers/job/790319742534) · Remote, United States · first seen 2026-11-30
-- [Security Engineer 5 - Cloud Architecture, Tooling and Security](https://explore.jobs.netflix.net/careers/job/790316013491) · Remote, United States · first seen 2026-11-30
-- [Security Software Engineer (L6), Security Protocols & Foundations](https://explore.jobs.netflix.net/careers/job/790317577115) · Remote, United States · first seen 2026-11-30
-- [Security Software Engineer 5](https://explore.jobs.netflix.net/careers/job/790319315370) · Poland - Remote · first seen 2026-11-30
-- [Security Software Engineer 5 - Security Observability](https://explore.jobs.netflix.net/careers/job/790319623568) · Poland - Remote · first seen 2026-11-30
-- [Senior Creative Technologist, Games GenAI](https://explore.jobs.netflix.net/careers/job/790319210998) · Remote, United States · Los Angeles,California,United States of America · Los Gatos,California,United States of America · first seen 2026-11-30
-- [Senior Engineering Manager - Agent Platform, AI Platform](https://explore.jobs.netflix.net/careers/job/790317607391) · Remote, United States · first seen 2026-11-30
-- [Senior Engineering Manager, Privacy Infrastructure Engineering](https://explore.jobs.netflix.net/careers/job/790315764775) · Remote, United States · first seen 2026-11-30
-- [Senior Software Engineer (L5) - Personalization Data](https://explore.jobs.netflix.net/careers/job/790317691412) · Remote, United States · first seen 2026-11-30
-- [Senior Software Engineer (L5), Productivity Software Engineering](https://explore.jobs.netflix.net/careers/job/790319372667) · Remote, United States · first seen 2026-11-30
-- [Software Engineer – Data and Feature Infrastructure, AI Platform](https://explore.jobs.netflix.net/careers/job/790300763299) · Remote, United States · first seen 2026-11-30
-- [Software Engineer (L6) - Compute Node Runtime](https://explore.jobs.netflix.net/careers/job/790317912743) · Remote, United States · first seen 2026-11-30
-- [Software Engineer (L6), Platform Security](https://explore.jobs.netflix.net/careers/job/790317684274) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 4 - Revenue Infrastructure](https://explore.jobs.netflix.net/careers/job/790318597004) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 4/5 – Model Development and Management, AI Platform](https://explore.jobs.netflix.net/careers/job/790316165312) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 4/5 – Model Serving Systems, AI Platform](https://explore.jobs.netflix.net/careers/job/790300350307) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5 - Search & Voice Systems](https://explore.jobs.netflix.net/careers/job/790319560051) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5 - TV (Ads)](https://explore.jobs.netflix.net/careers/job/790319354933) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5 - TV Client Foundations](https://explore.jobs.netflix.net/careers/job/790317890482) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5 – Agent Platform, AI Platform](https://explore.jobs.netflix.net/careers/job/790316292023) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5 – Training Platform, AI Platform](https://explore.jobs.netflix.net/careers/job/790300762468) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 5, AI Observability](https://explore.jobs.netflix.net/careers/job/790319610169) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 6 - Ads Account Foundations](https://explore.jobs.netflix.net/careers/job/790315922662) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 6 - Ads Conversions API](https://explore.jobs.netflix.net/careers/job/790315141431) · Remote, United States · first seen 2026-11-30
-- [Software Engineer 6 - Feature Infrastructure](https://explore.jobs.netflix.net/careers/job/790316845719) · Remote, United States · first seen 2026-11-30
-- [Software Engineer in Test 5 - Discovery & Viewing Experiences](https://explore.jobs.netflix.net/careers/job/790319386313) · Remote, United States · first seen 2026-11-30
-- [Software Engineering L5, Open Connect Platform](https://explore.jobs.netflix.net/careers/job/790318653296) · Remote, United States · first seen 2026-11-30
-- [Staff/ Principal Software Engineer (L6/L7): AI Platform Model Serving](https://explore.jobs.netflix.net/careers/job/790316811164) · Remote, United States · first seen 2026-11-30
-- [Visualization Engineer 5 - AI Infrastructure & Productivity Tooling](https://explore.jobs.netflix.net/careers/job/790317589519) · Remote, United States · first seen 2026-11-30
-
-### Okta (65)
-
-- [Manager, Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer](https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer](https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer](https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer](https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer](https://www.okta.com/company/careers/opportunity/8071508?gh_jid=8071508) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102) · Bengaluru · first seen 2026-11-30
-- [Principal Software Engineer - macOS](https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078) · Bengaluru, India · first seen 2026-11-30
-- [Principal Software Engineer - PAM](https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234) · Bengaluru, India · first seen 2026-11-30
-- [Principal UI Software Engineer](https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910) · Bengaluru, India · first seen 2026-11-30
-- [Senior Manager, Site Reliability Engineering](https://www.okta.com/company/careers/opportunity/8353207?gh_jid=8353207) · Dublin, Ireland · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950) · Bengaluru, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271) · Bengaluru, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826) · Dublin, Ireland · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984) · Bengaluru, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer - Kubernetes & AWS](https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907) · Bengaluru · first seen 2026-11-30
-- [Senior Site Reliability Engineer (Auth0)](https://www.okta.com/company/careers/opportunity/7418982?gh_jid=7418982) · Barcelona, Spain · first seen 2026-11-30
-- [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8263823?gh_jid=8263823) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Core Identity (Auth0)](https://www.okta.com/company/careers/opportunity/8382952?gh_jid=8382952) · Dublin · first seen 2026-11-30
-- [Senior Software Engineer - Core Infrastructure](https://www.okta.com/company/careers/opportunity/8212358?gh_jid=8212358) · San Francisco, California · first seen 2026-11-30
-- [Senior Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Full Stack Developer](https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Fullstack](https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Java Developer](https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer – Tooling & Platform (Terraform)](https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (TS/SCI)](https://www.okta.com/company/careers/opportunity/8210915?gh_jid=8210915) · Virginia · first seen 2026-11-30
-- [Senior Software Engineer in Test](https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer in Test, Federal Classified](https://www.okta.com/company/careers/opportunity/8069707?gh_jid=8069707) · Maryland; Washington, DC · first seen 2026-11-30
-- [Senior Software Engineer Salesforce](https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer, Customer Dev Tools (Auth0)](https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer II, Platform Infrastructure - Control](https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990) · Toronto, Ontario, Canada · first seen 2026-11-30
-- [Software Engineering Manager - Core & Resilience Engineering](https://www.okta.com/company/careers/opportunity/8001002?gh_jid=8001002) · Bengaluru, India · first seen 2026-11-30
-- [Staff Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975) · Bengaluru, India · first seen 2026-11-30
-- [Staff Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8323977?gh_jid=8323977) · Bengaluru, India · first seen 2026-11-30
-- [Staff Site Reliability Engineer, Federal (TS/SCI)](https://www.okta.com/company/careers/opportunity/8097489?gh_jid=8097489) · Maryland; Washington, DC · first seen 2026-11-30
-- [Staff Site Reliability Engineer, Security- GCP](https://www.okta.com/company/careers/opportunity/6671260?gh_jid=6671260) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312) · Bengaluru · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8220634?gh_jid=8220634) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8161278?gh_jid=8161278) · Bengaluru · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8345801?gh_jid=8345801) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8263825?gh_jid=8263825) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8081016?gh_jid=8081016) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/7893046?gh_jid=7893046) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8071502?gh_jid=8071502) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Backend](https://www.okta.com/company/careers/opportunity/8242317?gh_jid=8242317) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8242301?gh_jid=8242301) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer - Windows](https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer (TS/SCI)](https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784) · Maryland · first seen 2026-11-30
-- [Staff Software Engineer, Identity Administration (Full Stack)](https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer, Lifecycle Management](https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer, OIN](https://www.okta.com/company/careers/opportunity/8239421?gh_jid=8239421) · Toronto, Ontario, Canada · first seen 2026-11-30
-- [Staff Software Engineer, Platform & Infrastructure](https://www.okta.com/company/careers/opportunity/8258803?gh_jid=8258803) · Bengaluru, India · first seen 2026-11-30
-- [Staff Software Engineer, Security Engineering](https://www.okta.com/company/careers/opportunity/8325962?gh_jid=8325962) · Bengaluru, India · first seen 2026-11-30
-- [Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)](https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369) · Bengaluru, India · first seen 2026-11-30
-
-### Omnissa (20)
-
-- [Senior Engineer - DevOps & Platform Engineering (AI-Driven Developer Productivity) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Engineer----DevOps---Platform-Engineering--AI-Driven-Developer-Productivity----Bengaluru_R-102534-1) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Remote---California/Senior-Software-Engineer_R-101720) · Remote - California · Atlanta, Georgia Office · first seen 2026-11-30
-- [Senior Software Engineer - Java (Bengaluru)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-102184-2) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/R-100949-Senior-Software-Engineer--C---Distributed-systems---Bengaluru_R-102202-1) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-of-Technical-Staff--C---Distributed-systems-_R-100949) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-101816-1) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer(C\# & .NET Framework) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Software-Engineer-C----NET-Framework----Bengaluru_R-102510-1) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer - C++ Linux](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/India-Chennai-Office-One-Paramount/Software-Engineer---C---Linux_R-102321) · India-Chennai-Office-One Paramount · first seen 2026-11-30
-- [Software Engineer ( C\# .net)-Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer---C--net_R-101999-2) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer (Backend Engineer)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer--Backend-Engineer-_R-101758) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-Technical-Staff-3_R-101860-1) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer (Platform/Backend) - ClickHouse](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer--Platform-Backend----ClickHouse_R-101972) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineer (Platform/Backend) - UEM Reporting Pipeline](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Atlanta-Georgia-Office/Software-Engineer--Platform-Backend----UEM-Reporting-Pipeline_R-102431) · Atlanta, Georgia Office · Remote - Mexico · Remote - Canada · first seen 2026-11-30
-- [Software/Sr.Software Engineer - C\#.net](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Chennai-India/Software-SrSoftware-Engineer---C-net_R-101978) · Chennai, India · first seen 2026-11-30
-- [Software/Sr.Software Engineer - C++ Windows Internal](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Chennai-India/Software-SrSoftware-Engineer---C---Windows-Internal_R-101976) · Chennai, India · first seen 2026-11-30
-- [Software/Sr.Software Engineer - C++/Swift MacOS](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Chennai-India/Software-SrSoftware-Engineer---C---Swift-MacOS_R-101977) · Chennai, India · first seen 2026-11-30
-- [Sr. Software Engineer, C\#.NET](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Remote---Canada/Sr-Software-Engineer--C-NET_R-101624) · Remote - Canada · first seen 2026-11-30
-- [Sr. Software Engineer/Staff - Java, Distributed System (Evergreen)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Sr-Software-Engineer-Staff---Java--Distributed-System--Evergreen-_R-101681-1) · Bengaluru, India · first seen 2026-11-30
-- [Staff DevOps Engineer](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Mountain-View-California-Office/Staff-DevOps-Engineer_R-101975) · Mountain View, California Office · Remote - California · first seen 2026-11-30
-- [Staff Engineer DevOps - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Engineer-DevOps---Bengaluru_R-102315-1) · Bengaluru, India · Chennai, India · first seen 2026-11-30
-
-### Optum (57)
-
-- [Assoc Software Engineer II](https://careers.unitedhealthgroup.com/job/hyderabad/assoc-software-engineer-ii/34088/98761412144) · Hyderabad, Telangana · first seen 2026-11-30
-- [Associate Software Engineering Manager](https://careers.unitedhealthgroup.com/job/hyderabad/associate-software-engineering-manager/34088/103973034528) · Hyderabad, Telangana · first seen 2026-11-30
-- [DevOps Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/devops-engineer/34088/103108017136) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Director Software Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/director-software-engineering/34088/102882853184) · Hyderabad, Telangana · first seen 2026-11-30
-- [Full Stack Engineer - Go, React, Javascript, Java-Springboot](https://careers.unitedhealthgroup.com/job/hyderabad/full-stack-engineer-go-react-javascript-java-springboot/34088/103062906384) · Hyderabad, Telangana · first seen 2026-11-30
-- [Full Stack Engineer - Java](https://careers.unitedhealthgroup.com/job/hyderabad/full-stack-engineer-java/34088/101293195232) · Hyderabad, Telangana · first seen 2026-11-30
-- [Lead Data Analyst (Scala, Pyspark, Azure Databricks, GenAI)](https://careers.unitedhealthgroup.com/job/hyderabad/lead-data-analyst-scala-pyspark-azure-databricks-genai/34088/101329852672) · Hyderabad, Telangana · first seen 2026-11-30
-- [Lead DevOps Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/lead-devops-engineer/34088/103402591680) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Lead Full Stack Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer/34088/103051748592) · Hyderabad, Telangana · first seen 2026-11-30
-- [Lead Full Stack Engineer - Data Structures and Algorithms](https://careers.unitedhealthgroup.com/job/bengaluru/lead-full-stack-engineer-data-structures-and-algorithms/34088/100921637056) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Lead Full Stack Engineer - Java](https://careers.unitedhealthgroup.com/job/noida/lead-full-stack-engineer-java/34088/101289988752) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Lead Full Stack Engineer - Java, React](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer-java-react/34088/101895870608) · Hyderabad, Telangana · first seen 2026-11-30
-- [Lead Full Stack Engineer - Springboot,React,AWS](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer-springboot-react-aws/34088/103062906256) · Hyderabad, Telangana · first seen 2026-11-30
-- [Lead Software Engineer - AWS Contact Center Migrations](https://careers.unitedhealthgroup.com/job/hyderabad/lead-software-engineer-aws-contact-center-migrations/34088/103145008752) · Hyderabad, Telangana · first seen 2026-11-30
-- [Principal Software Engineer](https://careers.unitedhealthgroup.com/job/chennai/principal-software-engineer/34088/103187558784) · Chennai, Tamil Nadu · first seen 2026-11-30
-- [Principal Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/principal-software-engineer/34088/102787386384) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Cloud Architect](https://careers.unitedhealthgroup.com/job/noida/senior-cloud-architect/34088/96491209552) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/noida/senior-full-stack-engineer/34088/102312593520) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/noida/senior-full-stack-engineer/34088/101293195664) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/senior-full-stack-engineer/34088/103973035056) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Full Stack Engineer - .Net, C\#, Microservices, React, Angular](https://careers.unitedhealthgroup.com/job/bengaluru/senior-full-stack-engineer-net-c-microservices-react-angular/34088/99964592144) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Quality Analyst - Selenium, Automation Testing, CICD and DevOps/ Rx Claims](https://careers.unitedhealthgroup.com/job/hyderabad/senior-quality-analyst-selenium-automation-testing-cicd-and-devops-rx-claims/34088/98247238624) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/senior-site-reliability-engineer/34088/102269913552) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Site Reliability Engineer - Splunk](https://careers.unitedhealthgroup.com/job/noida/senior-site-reliability-engineer-splunk/34088/102309592096) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer/34088/102655299264) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineer/34088/103981183200) · Chennai, Tamil Nadu · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer/34088/103359671664) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer/34088/96545419728) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer - ETL - Data Integration Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-etl-data-integration-engineering/34088/103981182880) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer - Fullstack Java, React.Js,etc.](https://careers.unitedhealthgroup.com/job/pune/senior-software-engineer-fullstack-java-react-js-etc/34088/103062906320) · Pune, Maharashtra · first seen 2026-11-30
-- [Senior Software Engineer - Python, C, C++, Rust or GO](https://careers.unitedhealthgroup.com/job/noida/senior-software-engineer-python-c-c-rust-or-go/34088/103456905104) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Senior Software Engineer - ServiceNow Development, Service Portal, Integrations, Scripting](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-servicenow-development-service-portal-integrations-scripting/34088/103103185632) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Software Engineer I](https://careers.unitedhealthgroup.com/job/pune/senior-software-engineer-i/34088/100966509888) · Pune, Maharashtra · first seen 2026-11-30
-- [Senior Software Engineer II](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102572327392) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Software Engineer II](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102267105104) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Senior Software Engineer II](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-ii/34088/101636004336) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer II Java React](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-ii-java-react/34088/102655298144) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer Lead - Java, Python, JavaScript, Cloud](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineer-lead-java-python-javascript-cloud/34088/103983502976) · Chennai, Tamil Nadu · first seen 2026-11-30
-- [Senior Software Engineer Lead- Salesforce - LWC](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-lead-salesforce-lwc/34088/103537533824) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineer-Full Stack, API, AWS or Azure or GCP](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineer-full-stack-api-aws-or-azure-or-gcp/34088/103537533920) · Chennai, Tamil Nadu · first seen 2026-11-30
-- [Senior Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/102787386144) · Hyderabad, Telangana · first seen 2026-11-30
-- [Senior Software Engineering Lead](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineering-lead/34088/101422041168) · Chennai, Tamil Nadu · first seen 2026-11-30
-- [Senior Software Engineering Lead - OIC, HCM , APIs](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead-oic-hcm-apis/34088/101333215808) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineer/34088/100000201488) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineer (Azure, Devops Engineer)](https://careers.unitedhealthgroup.com/job/noida/software-engineer-azure-devops-engineer/34088/103184509296) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead/34088/101856055776) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead/34088/101597531376) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead - DevOps, Java](https://careers.unitedhealthgroup.com/job/noida/software-engineering-lead-devops-java/34088/102301252144) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Software Engineering Lead - Dot Net](https://careers.unitedhealthgroup.com/job/india/software-engineering-lead-dot-net/34088/102052353232) · India · first seen 2026-11-30
-- [Software Engineering Lead - Java](https://careers.unitedhealthgroup.com/job/noida/software-engineering-lead-java/34088/97617457664) · Noida, Uttar Pradesh · first seen 2026-11-30
-- [Software Engineering Lead - Java FSE](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-java-fse/34088/101597531360) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead - Java FSE](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-java-fse/34088/102572327376) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead - Java Fullstack, React, SpringBoot Azure](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-java-fullstack-react-springboot-azure/34088/102784786880) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead - Java, React, AWS](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-java-react-aws/34088/98348974736) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Software Engineering Lead - React, Python, Cloud, Gen AI](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-react-python-cloud-gen-ai/34088/102139055952) · Bengaluru, Karnataka · first seen 2026-11-30
-- [Software Engineering Lead - Springboot, Python, Kubernetes, Docker, Mongo DB](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-springboot-python-kubernetes-docker-mongo-db/34088/102009151632) · Hyderabad, Telangana · first seen 2026-11-30
-- [Software Engineering Lead (GO & Python, AWS)](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-go-and-python-aws/34088/101107210160) · Bengaluru, Karnataka · first seen 2026-11-30
-
-### Oracle (205)
-
-- [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351792) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · NOIDA, UTTAR PRADESH, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351794) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · NOIDA, UTTAR PRADESH, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351796) · BENGALURU, KARNATAKA, India · NOIDA, UTTAR PRADESH, India · KOLKATA, WEST BENGAL, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351797) · HYDERABAD, TELANGANA, India · NOIDA, UTTAR PRADESH, India · KOLKATA, WEST BENGAL, India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351471) · India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion Applications](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351800) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · CHENNAI, TAMIL NADU, India · PUNE, MAHARASHTRA, India · MUMBAI, MAHARASHTRA, India · NOIDA, UTTAR PRADESH, India · GANDHI NAGAR, GUJARAT, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion Applications](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351804) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · CHENNAI, TAMIL NADU, India · PUNE, MAHARASHTRA, India · MUMBAI, MAHARASHTRA, India · NOIDA, UTTAR PRADESH, India · GANDHI NAGAR, GUJARAT, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion Applications](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351803) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · CHENNAI, TAMIL NADU, India · PUNE, MAHARASHTRA, India · MUMBAI, MAHARASHTRA, India · NOIDA, UTTAR PRADESH, India · GANDHI NAGAR, GUJARAT, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion Applications](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351801) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · CHENNAI, TAMIL NADU, India · PUNE, MAHARASHTRA, India · MUMBAI, MAHARASHTRA, India · NOIDA, UTTAR PRADESH, India · GANDHI NAGAR, GUJARAT, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion Applications](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351802) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · CHENNAI, TAMIL NADU, India · PUNE, MAHARASHTRA, India · MUMBAI, MAHARASHTRA, India · NOIDA, UTTAR PRADESH, India · GANDHI NAGAR, GUJARAT, India · KOLKATA, WEST BENGAL, India · first seen 2026-11-30
-- [Applied AI Architect for Oracle Fusion ERP and SCM](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351486) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348819) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348818) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349596) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349622) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344640) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349631) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351692) · HYDERABAD, TELANGANA, India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351693) · HYDERABAD, TELANGANA, India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [EPM Cloud Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351727) · BENGALURU, KARNATAKA, India · NOIDA, UTTAR PRADESH, India · PUNE, MAHARASHTRA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344696) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349617) · India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342933) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347917) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Lead Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351060) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349838) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348378) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348379) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348377) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348298) · KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348342) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Lead Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346342) · India · first seen 2026-11-30
-- [Manager, Application Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351026) · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350731) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350159) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349059) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Manager, Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348691) · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348044) · India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350289) · India · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Oracle Integration Cloud Architect- EST Time](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/338869) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · India · first seen 2026-11-30
-- [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351029) · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348619) · India · first seen 2026-11-30
-- [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349130) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347132) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350149) · India · first seen 2026-11-30
-- [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348862) · India · first seen 2026-11-30
-- [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347625) · India · Mexico · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342970) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347859) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347866) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350102) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350189) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349585) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349583) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349586) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/341165) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347269) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348980) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344194) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344638) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345706) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348821) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/335690) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348485) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347417) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347205) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347215) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347234) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347232) · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347242) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347266) · India · first seen 2026-11-30
-- [Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350277) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348974) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348330) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348398) · India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348404) · India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350119) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349692) · India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347834) · India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348284) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348285) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348360) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351187) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350880) · India · first seen 2026-11-30
-- [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350884) · India · first seen 2026-11-30
-- [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349475) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Principal Solutions Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350498) · India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345437) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348937) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347749) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347751) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347750) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347752) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348812) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348498) · India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349606) · India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349597) · India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349608) · India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350619) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349277) · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349652) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350036) · HYDERABAD, TELANGANA, India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350926) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350941) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349832) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350051) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346250) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347241) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350151) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350195) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350040) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350043) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349795) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349797) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349796) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349798) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349813) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349840) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347857) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349626) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349411) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346889) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345705) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349079) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349083) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347265) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348918) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348923) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348927) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348931) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/338541) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342332) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342934) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345704) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348813) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348822) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348824) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348825) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348827) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348828) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348829) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348833) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348834) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347853) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347852) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347860) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347405) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347201) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347231) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347229) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347240) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347247) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347262) · India · first seen 2026-11-30
-- [Senior Core Infrastructure Engineer -Distributed System Development](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345710) · India · first seen 2026-11-30
-- [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351678) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351364) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351368) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350293) · India · BENGALURU, KARNATAKA, India · NOIDA, UTTAR PRADESH, India · first seen 2026-11-30
-- [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350835) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350100) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349604) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346313) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348336) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350627) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347929) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342724) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349695) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348229) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348230) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/340738) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348280) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348277) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350748) · BENGALURU, KARNATAKA, India · India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350749) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344441) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348282) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348283) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/340250) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346320) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346653) · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348397) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348413) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348979) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342725) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346880) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346911) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348640) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348639) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348186) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348189) · India · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348200) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348197) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348218) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348235) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348234) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348236) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348254) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348253) · India · first seen 2026-11-30
-- [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348295) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343194) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350567) · BENGALURU, KARNATAKA, India · India · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344626) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Software Developer – Cloud Platform Engineering (OCI / Kubernetes / Java)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/341529) · India · first seen 2026-11-30
-- [Senior Software Engineer, Core Infrastructure- OCI](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350730) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-- [Senior Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348891) · BENGALURU, KARNATAKA, India · first seen 2026-11-30
-
-### Palo Alto Networks (29)
-
-- [AI Engineer, Agentic Systems (Quality Engineering)](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/AI-Engineer--Agentic-Systems--Quality-Engineering-_JR-022096) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Director, IT Platform Engineering](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Director--IT-Platform-Engineering_JR-018718) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Global Solutions Architect - AI and Automation](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---TX/Global-Solutions-Architect---AI-and-Automation_JR-023885-1) · Remote - USA - TX · first seen 2026-11-30
-- [Global Solutions Architect – AI Security](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---CA/Global-Solutions-Architect---AI-Security_JR-024137) · Remote - USA - CA · first seen 2026-11-30
-- [Manager, Site Reliability Engineering](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Manager--Site-Reliability-Engineering_JR-024585) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Partner Solutions Architect - Cortex](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Hartford-United-States-of-America/Systems-Engineer--PreSales----SLED---New-England_JR-022872) · Hartford, United States of America · Remote - USA - CA · Remote - USA - CO · Remote - USA - FL · Remote - USA - IL · Remote - USA - TX · Remote - USA - MA · first seen 2026-11-30
-- [Principal Engineer, DevOps - Prisma AIRS Gateway (NetSec)](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Principal-Engineer--DevOps---Prisma-AIRS-Gateway--NetSec-_JR-024729) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Principal Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Pune/Principal-Software-Engineer_JR-024158) · Office - India - Pune · first seen 2026-11-30
-- [Principal Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Principal-Software-Engineer_JR-019164) · Office - India - Hyderabad · first seen 2026-11-30
-- [Principal Software Engineer, Device Security & Containers (NGFW) - NetSec](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Principal-Software-Engineer--Device-Security---Containers--NGFW----NetSec_JR-023950-1) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Senior IT Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Senior-IT-Software-Engineer_JR-023480) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Senior Partner Solutions Architect](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---NY/Partner-Solutions-Architect_JR-021038) · Remote - USA - NY · first seen 2026-11-30
-- [Senior Staff Site Reliability Engineer - Cloud Deployment](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Sofia-Bulgaria/Senior-Staff-Site-Reliability-Engineer---Cloud-Deployment_JR-024199) · Sofia, Bulgaria · Remote - Bulgaria · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Senior-Staff-Software-Engineer_JR-023947) · Office - India - Hyderabad · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Senior-Staff-Software-Engineer_JR-023670) · Office - India - Hyderabad · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Senior-Staff-Software-Engineer_JR-020377) · Office - India - Hyderabad · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Senior-Software-Developer_JR-018033) · Office - India - Hyderabad · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore/Principal-Engineer-Software--Automation-and-Test-_JR-014274) · Office - India - Bangalore · first seen 2026-11-30
-- [Senior Staff Software Engineer (Performance Engineering)](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Senior-Software-Developer_JR-018014) · Office - India - Hyderabad · first seen 2026-11-30
-- [Solutions Architect - Service Creation](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---FL/Solutions-Architect---Service-Creation_JR-022417) · Remote - USA - FL · Denver, United States of America · Santa Clara, United States of America · Remote - USA - NY · Dallas, Texas · Atlanta, United States of America · first seen 2026-11-30
-- [Sr. Staff Engineer, DevOps - Prisma AIRS Gateway (NetSec)](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Sr-Staff-Engineer--DevOps---Prisma-AIRS-Gateway--NetSec-_JR-024741) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff / Senior AI Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff---Senior-AI-Engineer_JR-025011) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff AI Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-AI-Engineer_JR-021986) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff Engineer, DevOps - Prisma AIRS Gateway (NetSec)](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-Engineer--DevOps---Prisma-AIRS-Gateway--NetSec-_JR-024747) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff IT Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-024020) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff IT Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-022998) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff IT Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-013181) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff Site Reliability Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-Site-Reliability-Engineer_JR-022397) · Office - India - Bangalore Bagmane Tech Park · first seen 2026-11-30
-- [Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Pune/Staff-Software-Engineer_JR-023800) · Office - India - Pune · first seen 2026-11-30
-
-### PayPal (9)
-
-- [Senior Software Engineer - Fullstack](https://paypal.eightfold.ai/careers?pid=274923513953&domain=paypal.com) · Bangalore, Karnataka, India · Chennai, Tamil Nadu, India · first seen 2026-11-30
-- [Software Engineer, Web](https://paypal.eightfold.ai/careers?pid=274923420765&domain=paypal.com) · Bangalore, Karnataka, India · Chennai, Tamil Nadu, India · first seen 2026-11-30
-- [Sr Software Engineer](https://paypal.eightfold.ai/careers?pid=274923142762&domain=paypal.com) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [Sr Software Engineer](https://paypal.eightfold.ai/careers?pid=274923142715&domain=paypal.com) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [Sr Software Engineer - Java ( MuleSoft/Informatica)](https://paypal.eightfold.ai/careers?pid=274923544512&domain=paypal.com) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [Sr Software Engineer, Back End](https://paypal.eightfold.ai/careers?pid=274923420761&domain=paypal.com) · Bangalore, Karnataka, India · Chennai, Tamil Nadu, India · first seen 2026-11-30
-- [Sr Staff Software Engineer](https://paypal.eightfold.ai/careers?pid=274923375036&domain=paypal.com) · Chennai, Tamil Nadu, India · first seen 2026-11-30
-- [Staff Software Engineer](https://paypal.eightfold.ai/careers?pid=274923541872&domain=paypal.com) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [Staff Software Engineer, Back End](https://paypal.eightfold.ai/careers?pid=274923420762&domain=paypal.com) · Bangalore, Karnataka, India · Chennai, Tamil Nadu, India · first seen 2026-11-30
-
-### Paytm (1)
-
-- [Lead/Senior Lead - Data Devops](https://jobs.lever.co/paytm/4a5c3f39-94d6-4581-9b73-65a2895cb03d) · Noida, Uttar Pradesh · first seen 2026-11-30
-
-### PayU (14)
-
-- [Data Platform Engineer](https://careers.payu.in/PayU/job/Bengaluru-Data-Platform-Engineer/3752980/) · Bengaluru · first seen 2026-11-30
-- [Lead Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Lead-Software-Engineer/53334280/) · Bengaluru · first seen 2026-11-30
-- [Lead Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Lead-Software-Engineer/3134080/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/3768480/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/3766380/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/3040280/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/3414080/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/54160480/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53289680/) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer](https://careers.payu.in/PayU/job/Pune-Senior-Software-Engineer/53392680/) · Pune · first seen 2026-11-30
-- [Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Software-Engineer/3217480/) · Bengaluru · first seen 2026-11-30
-- [Software Engineer](https://careers.payu.in/PayU/job/Bengaluru-Software-Engineer/53362180/) · Bengaluru · first seen 2026-11-30
-- [Software Engineer](https://careers.payu.in/job/Noida-Software-Engineer/53614680/) · Noida · first seen 2026-11-30
-
-### PhonePe (21)
-
-- [Platform Engineer 1](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623-platform-engineer-1) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Platform Engineer 2](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006617-platform-engineer-2) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - AWS (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001812-site-reliability-engineer-aws-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - AWS (7 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001806-site-reliability-engineer-aws-7-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - Big Data (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001523-site-reliability-engineer-big-data-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (1 to 4 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001753-site-reliability-engineer-on-prem-4-to-12-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001770-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004498-site-reliability-engineer-on-prem-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer - OracleDB (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004581-site-reliability-engineer-oracledb-4-to-8-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Site Reliability Engineer (4 to 8 Years) Core Infrastructure Team](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006009-site-reliability-engineer-4-to-8-years-core-infrastructure-team) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer - Backend (5-7) YOE, Core](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006832-software-engineer-backend-5-7-yoe-core) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer - React Native](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001903-software-engineer-react-native) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer (3-5 years), Symphony](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005239-software-engineer-3-5-years-symphony) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer (3-5)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006871-software-engineer-3-5) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer (Data Platform, 3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006778-software-engineer-data-platform-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005941-software-engineer-backend-3-5-years) · Pune, Maharashtra, India · first seen 2026-11-28
-- [Software Engineer, Backend (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007003-software-engineer-backend-3-5-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer, Backend (5-7 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006997-software-engineer-backend-5-7-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-- [Software Engineer, Backend (7 to 10 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005563-software-engineer-backend-7-to-10-years) · Bengaluru, Karnataka, India · first seen 2026-11-28
-
-### Rippling (35)
-
-- [Principal Software Engineer](https://ats.rippling.com/rippling/jobs/94ece243-cd06-4b02-b10d-ed52e64172ec) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer](https://ats.rippling.com/rippling/jobs/8d6c5b2d-dab9-4ab9-ac09-e9a0350e1b49) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer](https://ats.rippling.com/rippling/jobs/6f5bd2a1-8d00-42ca-95a8-1e88c82352ca) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - AI Initiative](https://ats.rippling.com/rippling/jobs/8d348367-72ad-49d7-a06d-19d691f01069) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Backend Leaning FullStack](https://ats.rippling.com/rippling/jobs/ad1b0ae1-fa55-4308-83c7-75f3c51073ae) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Benefits](https://ats.rippling.com/rippling/jobs/d6f4e0c5-88d1-401a-a62f-fb0b4af7e468) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Data Catalog](https://ats.rippling.com/rippling/jobs/df04d86b-c4df-4c8b-bb8a-cbef8f9863e6) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - HRIS](https://ats.rippling.com/rippling/jobs/a04fddba-a7bd-428f-9efe-2b4c1448e982) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Tax Platform](https://ats.rippling.com/rippling/jobs/72d13c8d-b34d-4eb2-ba86-3319b01001b7) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Tax Platform](https://ats.rippling.com/rippling/jobs/23b76264-41d7-48c2-97b0-eab190a65067) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer - Travel Team](https://ats.rippling.com/rippling/jobs/963f5dc1-3f90-42cf-b72e-f93072ea9f20) · Bangalore, India · first seen 2026-11-30
-- [Senior Software Engineer, Monetization Platform](https://ats.rippling.com/rippling/jobs/aac2f905-fde7-409e-8ff0-20a103bcc2d4) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://ats.rippling.com/rippling/jobs/37eb3b3c-2c9c-4b70-9c04-5389c4228205) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://ats.rippling.com/rippling/jobs/51303a14-da7f-4be9-b6cd-75db0f884cc5) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer](https://ats.rippling.com/rippling/jobs/cc0eefda-be66-4d5d-8718-e849a54c71b8) · Bangalore, India · first seen 2026-11-30
-- [Senior Staff Software Engineer- Monetization Platform](https://ats.rippling.com/rippling/jobs/a6de528a-767f-48a9-aad2-2c82d5323ecc) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer II](https://ats.rippling.com/rippling/jobs/c42ff09d-bc37-48c9-995b-1685d8d61f46) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer II](https://ats.rippling.com/rippling/jobs/670dc02c-d2d2-4c2d-b7a6-88ef67e342a4) · Bangalore, India · first seen 2026-11-30
-- [Software Engineer II - Tax Platform](https://ats.rippling.com/rippling/jobs/7e609a7f-bce4-4613-9153-513fbe383631) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://ats.rippling.com/rippling/jobs/4d8cc8e5-f186-4cb9-a356-6b90022cbeb4) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://ats.rippling.com/rippling/jobs/e2c4f4ac-9d73-4d14-b878-934ac3a8c0dc) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://ats.rippling.com/rippling/jobs/2fb83da9-3f6f-4253-8c70-5edf8f663b86) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer](https://ats.rippling.com/rippling/jobs/960dc22f-5335-4cfd-bcc4-3dd553503400) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Accounting Integrations](https://ats.rippling.com/rippling/jobs/865e199b-dc78-4b63-bb28-cdbee1ae6d4b) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Accounting Integrations](https://ats.rippling.com/rippling/jobs/734028a4-ba9c-4062-9aea-6654f7c90c5e) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - App Components](https://ats.rippling.com/rippling/jobs/bed8b350-ec70-4ae5-a7f6-6ad1c5739048) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Global Payroll](https://ats.rippling.com/rippling/jobs/7933da5c-86a8-4ec9-8974-e69e5ed2d76d) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Ledger](https://ats.rippling.com/rippling/jobs/ddf6a612-6f24-4ece-a211-3cfe4c5ca670) · Seattle, WA, United States, Remote · Washington, DC, United States, Remote · San Francisco, CA, United States · Toronto, Canada · Seattle, WA, United States · New York, NY, United States · Chicago, IL, United States · Austin, TX, United States · Boston, MA, United States, Remote · Toronto, Canada, Remote · first seen 2026-11-30
-- [Staff Software Engineer - Payments](https://ats.rippling.com/rippling/jobs/27dcd84e-15e0-492d-87de-03a1a986f077) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - PEO](https://ats.rippling.com/rippling/jobs/a5d44d14-a0a0-4920-988b-ca513a51ccdc) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Rippling AI](https://ats.rippling.com/rippling/jobs/a85f4703-0d12-4148-adeb-075e78024248) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Rippling AI](https://ats.rippling.com/rippling/jobs/ff353c88-a860-4d95-9af5-1c99def25962) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer - Tax Platform](https://ats.rippling.com/rippling/jobs/0e488412-db51-4f4b-b3b2-5acd2b27a506) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer -Tax Setup](https://ats.rippling.com/rippling/jobs/a16529ca-3227-4c17-ac19-f72072ad32a3) · Bangalore, India · first seen 2026-11-30
-- [Staff Software Engineer, Payroll Calculation](https://ats.rippling.com/rippling/jobs/c5e31a2b-ae00-4389-9c80-a6e4f61dc603) · Chicago, IL, United States · New York, NY, United States · Toronto, Canada · Montreal, Canada, Remote · Toronto, Canada, Remote · VA, United States, Remote · Washington, DC, United States, Remote · FL, United States, Remote · Austin, TX, United States · Boston, MA, United States, Remote · Philadelphia, PA, United States, Remote · NC, United States, Remote · Ottawa, Canada, Remote · first seen 2026-11-30
-
-### Rubrik (18)
-
-- [Advisory Solutions Architect, MSP (New Product Intro)](https://www.rubrik.com/company/careers/departments/job.8352451?gh_jid=8352451) · Remote - United States · first seen 2026-11-30
-- [Cloud Architect, Product Management](https://www.rubrik.com/company/careers/departments/job.8314327?gh_jid=8314327) · Seattle, WA (Remote) · first seen 2026-11-30
-- [Global Head of GSI Solutions Architecture](https://www.rubrik.com/company/careers/departments/job.8385390?gh_jid=8385390) · Remote - United States · first seen 2026-11-30
-- [Global Solutions Architect](https://www.rubrik.com/company/careers/departments/job.8140609?gh_jid=8140609) · USA , Remote · first seen 2026-11-30
-- [Global Solutions Architect - Cloud](https://www.rubrik.com/company/careers/departments/job.8154541?gh_jid=8154541) · London, United Kingdom · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724) · Bangalore · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790) · Bangalore, India · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808) · Bangalore, India · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044) · Bengaluru, India · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071) · Bengaluru, India · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834) · Bangalore · first seen 2026-11-30
-- [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717) · Bangalore · first seen 2026-11-30
-- [Senior Software Engineer - CPD](https://www.rubrik.com/company/careers/departments/job.8349850?gh_jid=8349850) · Bengaluru · first seen 2026-11-30
-- [Senior Software Engineer - Enterprise AI](https://www.rubrik.com/company/careers/departments/job.8273699?gh_jid=8273699) · Bangalore · first seen 2026-11-30
-- [Software Engineer](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) · bangalore · first seen 2026-11-30
-- [Software Engineer - Cloud Native Protection](https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940) · Bangalore · first seen 2026-11-30
-- [Software Engineer - IAM](https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918) · Pune · first seen 2026-11-30
-- [Software Engineer - UI Test](https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184) · Bangalore, India · first seen 2026-11-30
-
-### Salesforce (19)
-
-- [Applied AI Architect (Principal/Lead)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Applied-AI-Architect--Principal-Lead-_JR364052) · New York - New York · Maryland - Remote · Pennsylvania - Remote · Florida - Remote · Indiana - Remote · North Carolina - Remote · Idaho - Remote · Washington - Bellevue · California - Remote · Kansas - Remote · Maine - Remote · Tennessee - Remote · South Carolina - Remote · Texas - Remote · Mississippi - Remote · Wisconsin - Remote · Ohio - Remote · Kentucky - Remote · Massachusetts - Burlington · Wyoming - Remote · Minnesota - Remote · Washington - Seattle · Georgia - Remote · Oklahoma - Remote · Oregon - Remote · Louisiana - Remote · Nevada - Remote · Massachusetts - Remote · Washington D.C. - Remote · District of Columbia - Washington · New Mexico - Remote · Virginia - Remote · Indiana - Indianapolis · Arkansas - Remote · Missouri - Remote · North Dakota - Remote · Colorado - Remote · South Dakota - Remote · Connecticut - Remote · Nebraska - Remote · Montana - Remote · Colorado - Denver · Georgia - Atlanta · Vermont - Remote · Illinois - Chicago · Massachusetts - Boston · New Hampshire - Remote · Iowa - Remote · Illinois - Remote · New Jersey - Remote · California - Irvine · West Virginia - Remote · California - San Francisco · Arizona - Remote · Alabama - Remote · Utah - Remote · Rhode Island - Remote · Texas - Dallas · Washington - Remote · Michigan - Remote · Virginia - Mclean · Texas - Austin · first seen 2026-11-30
-- [Applied AI Architect, Governance & Trust](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Applied-AI-Architect--Governance---Trust_JR369324) · New York - New York · Massachusetts - Remote · Illinois - Chicago · Massachusetts - Boston · Washington - Seattle · Georgia - Remote · Illinois - Remote · New York - Remote · Georgia - Atlanta · California - San Francisco · first seen 2026-11-30
-- [DevOps Architect (CAN)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto-Metro---Remote/DevOps-Architect--CAN-_JR367615) · Canada - Toronto Metro - Remote · first seen 2026-11-30
-- [Salesforce DevOps - Technical Architect](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-DevOps---Technical-Architect_JR353962) · India - Bangalore · India - Hyderabad · India - Pune · India - Mumbai · India - Gurgaon · first seen 2026-11-30
-- [Senior / Lead / Principal Software Engineer - Foundations Team (Infrastructure/Platform)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Senior---Lead---Principal-Software-Engineer---Foundations-Team--Infrastructure-Platform-_JR343618) · California - Remote · Washington - Seattle Metro - Remote · Georgia - Atlanta Metro - Remote · first seen 2026-11-30
-- [Senior / Lead / Principal Software Engineer, AI – Qualified](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Senior---Lead-Software-Engineer--Full-Stack--Product-_JR343623) · California - Remote · Washington - Seattle Metro - Remote · California - San Francisco Metro - Remote · Georgia - Atlanta Metro - Remote · first seen 2026-11-30
-- [Senior Infrastructure Engineer, Enterprise AI Solutions](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/Senior-Infrastructure-Engineer--Systems---Collaboration_JR353846) · Washington - Seattle · Indiana - Indianapolis · first seen 2026-11-30
-- [Senior Manager, Software Engineering -Workday Financials](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Manager--Software-Engineering--Workday-HCM-Financials---Integrations_JR363947) · India - Hyderabad · India - Bangalore · first seen 2026-11-30
-- [Senior/Lead Full Stack Engineer - MeshMesh](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Full-Stack-Engineer--Senior-Lead----MeshMesh_JR366800) · California - San Francisco · Indiana - Remote · Illinois - Chicago · Washington - Seattle Metro - Remote · Washington - Seattle · California - San Francisco Metro - Remote · Washington - Bellevue · Texas - Remote · Indiana - Indianapolis · Illinois - Chicago Metro - Remote · Texas - Austin · first seen 2026-11-30
-- [Services Sales Solutions Architect](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Services-Sales-Solutions-Architect_JR345067) · Virginia - Mclean · Maryland - Washington DC Metro - Remote · Virginia - Washington DC Metro - Remote · first seen 2026-11-30
-- [Software Engineering AMTS (College Grad)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) · California - San Francisco · California - Palo Alto · New York - New York · Washington - Seattle · Washington - Bellevue · Texas - Dallas · Indiana - Indianapolis · first seen 2026-11-30
-- [Software Engineering Architect — Digital Marketing Technology](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/Software-Engineering-Architect---Digital-Marketing-Technology_JR365295) · Washington - Seattle · California - Palo Alto · Illinois - Chicago · New York - New York · Indiana - Indianapolis · California - San Francisco · first seen 2026-11-30
-- [Software Engineering LMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-LMTS_JR366708) · Texas - Dallas · Georgia - Atlanta · Indiana - Indianapolis · first seen 2026-11-30
-- [Software Engineering LMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR366707) · California - San Francisco · Georgia - Atlanta · Indiana - Indianapolis · Texas - Dallas · first seen 2026-11-30
-- [Software Engineering MTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-MTS_JR363327) · Texas - Dallas · Indiana - Indianapolis · first seen 2026-11-30
-- [Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1) · India - Hyderabad · first seen 2026-11-30
-- [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-SMTS_JR363326) · Texas - Dallas · Indiana - Indianapolis · first seen 2026-11-30
-- [Sr. DevOps Engineer / DevOps Architect](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ohio---Remote/Sr-DevOps-Engineer---DevOps-Architect_JR362284) · Ohio - Remote · Florida - Remote · Pennsylvania - Remote · Texas - Remote · Georgia - Remote · first seen 2026-11-30
-- [Technical Architect- Salesforce Devops](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Technical-Architect--Salesforce-Devops_JR365354) · India - Bangalore · India - Hyderabad · first seen 2026-11-30
-
-### Saviynt (2)
-
-- [Senior Software Engineer](https://jobs.lever.co/saviynt/835c982f-1533-43f5-b77f-e7ea0e889519) · Bengaluru, India · first seen 2026-11-30
-- [Sr.Manager, Software Engineering](https://jobs.lever.co/saviynt/1633142d-22fe-4a77-87cb-2e50fe9b6ef5) · Bengaluru, India · first seen 2026-11-30
-
-### SentinelOne (15)
-
-- [Director, Software Engineering, Agent Platform](https://www.sentinelone.com/jobs/?gh_jid=8161794003) · United States - Remote · first seen 2026-11-30
-- [Principal AI Engineering Architect](https://www.sentinelone.com/jobs/?gh_jid=7551201003) · United States - Remote · first seen 2026-11-30
-- [Principal Software Engineer, AI SIEM](https://www.sentinelone.com/jobs/?gh_jid=7814850003) · United States - Remote · first seen 2026-11-30
-- [Senior Backend Software Engineer, ObservoAI](https://www.sentinelone.com/jobs/?gh_jid=7704693003) · United States - Remote · first seen 2026-11-30
-- [Senior Software Engineer - Analyst Experience (Java)](https://www.sentinelone.com/jobs/?gh_jid=7772360003) · United States · first seen 2026-11-30
-- [Senior Staff AI Platform Engineer, Infrastructure Services](https://www.sentinelone.com/jobs/?gh_jid=7823203003) · United States - Remote · first seen 2026-11-30
-- [Staff AI Platform Engineer](https://www.sentinelone.com/jobs/?gh_jid=7805775003) · United States - Remote · first seen 2026-11-30
-- [Staff AI Platform Engineer, Infrastructure Services ( Bangalore/Noida)](https://www.sentinelone.com/jobs/?gh_jid=8197421003) · Bengaluru, Karnataka, India; Noida · first seen 2026-11-30
-- [Staff Backend Engineer - Prompt Security (Node.js / TypeScript)](https://www.sentinelone.com/jobs/?gh_jid=8031985003) · United States - Remote · first seen 2026-11-30
-- [Staff Backend Software Engineer - Agent Platform (Go/Python)](https://www.sentinelone.com/jobs/?gh_jid=7819844003) · United States - Remote · first seen 2026-11-30
-- [Staff Backend Software Engineer - Agent Platform (Python/Go)](https://www.sentinelone.com/jobs/?gh_jid=7818963003) · United States - Remote · first seen 2026-11-30
-- [Staff Site Reliability Engineer, Government](https://www.sentinelone.com/jobs/?gh_jid=7966022003) · United States - Remote · first seen 2026-11-30
-- [Staff Software Engineer - (Bangalore/Noida Hybrid Model)](https://www.sentinelone.com/jobs/?gh_jid=7763249003) · Bengaluru, Karnataka, India; Noida · first seen 2026-11-30
-- [Staff Software Engineer - Marketplace](https://www.sentinelone.com/jobs/?gh_jid=7978279003) · India · first seen 2026-11-30
-- [Staff Software Engineer - Marketplace](https://www.sentinelone.com/jobs/?gh_jid=7812629003) · Bengaluru, Karnataka, India · first seen 2026-11-30
-
-### ServiceNow (30)
-
-- [Forward Deployed Solution Engineer – Applied AI FDE](https://jobs.smartrecruiters.com/ServiceNow/744000156764064-forward-deployed-solution-engineer-applied-ai-fde) · Amsterdam, , Netherlands, Remote · first seen 2026-11-30
-- [Forward Deployed Solution Engineer – Applied AI FDE](https://jobs.smartrecruiters.com/ServiceNow/744000156764279-forward-deployed-solution-engineer-applied-ai-fde) · London, , United Kingdom, Remote · first seen 2026-11-30
-- [Forward Deployed Solution Engineer – Applied AI FDE](https://jobs.smartrecruiters.com/ServiceNow/744000156137939-forward-deployed-solution-engineer-applied-ai-fde) · London, , United Kingdom, Remote · first seen 2026-11-30
-- [Forward Deployed Solution Engineer – Applied AI FDE](https://jobs.smartrecruiters.com/ServiceNow/744000154154044-forward-deployed-solution-engineer-applied-ai-fde) · Santa Clara, California, United States, Remote · first seen 2026-11-30
-- [Principal Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162834109-principal-software-engineer) · Santa Clara, CALIFORNIA, United States, Remote · first seen 2026-11-30
-- [Senior DevOps Engineer - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000163143149-senior-devops-engineer-flow) · Bangalore, , India · first seen 2026-11-30
-- [Senior Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000152401952-senior-software-engineer) · Canberra, AUSTRALIAN CAPITAL TERRITORY, Australia, Remote · first seen 2026-11-30
-- [Senior Software Engineer, DevOps - Moveworks (DevSecOps)](https://jobs.smartrecruiters.com/ServiceNow/744000152399499-senior-software-engineer-devops-moveworks-devsecops) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [Senior Staff Data Platform Software Engineer (Java Distributed Systems & Kafka)](https://jobs.smartrecruiters.com/ServiceNow/744000160787594-senior-staff-data-platform-software-engineer-java-distributed-systems-kafka) · Hyderabad, , India · first seen 2026-11-30
-- [Senior Staff DevOps Engineer - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160985589-senior-staff-devops-engineer-flow) · Waltham, Massachusetts, United States, Remote · first seen 2026-11-30
-- [Senior Staff DevOps Engineer - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160985419-senior-staff-devops-engineer-flow) · San Diego, California, United States, Remote · first seen 2026-11-30
-- [Senior Staff DevOps Engineer - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160984939-senior-staff-devops-engineer-flow) · Austin, Texas, United States, Remote · first seen 2026-11-30
-- [Senior Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160987819-senior-staff-software-engineer-ai-native-engineering-flow) · Addison, Texas, United States, Remote · first seen 2026-11-30
-- [Senior Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160987619-senior-staff-software-engineer-ai-native-engineering-flow) · San Diego, California, United States, Remote · first seen 2026-11-30
-- [Senior Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160987529-senior-staff-software-engineer-ai-native-engineering-flow) · Waltham, Massachusetts, United States, Remote · first seen 2026-11-30
-- [Software Engineer (Go & Kubernetes)](https://jobs.smartrecruiters.com/ServiceNow/744000163146999-software-engineer-go-kubernetes) · Hyderabad, , India · first seen 2026-11-30
-- [Sr Software Engineer - Cybersecurity Integrations (Armis)](https://jobs.smartrecruiters.com/ServiceNow/744000152833329-sr-software-engineer-cybersecurity-integrations-armis) · Bangalore, , India · first seen 2026-11-30
-- [Sr Staff Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162495859-sr-staff-software-engineer) · Albany, NEW YORK, United States, Remote · first seen 2026-11-30
-- [Sr Staff Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162495197-sr-staff-software-engineer) · Albany, NEW YORK, United States, Remote · first seen 2026-11-30
-- [Sr Staff Software Engineer- Access Security - Veza](https://jobs.smartrecruiters.com/ServiceNow/744000156067819-sr-staff-software-engineer-access-security-veza) · Minneapolis, Minnesota, United States, Remote · first seen 2026-11-30
-- [Staff AI Platform Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162683609-staff-ai-platform-engineer) · Hyderabad, , India · first seen 2026-11-30
-- [Staff Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162953819-staff-software-engineer) · Hyderabad, , India · first seen 2026-11-30
-- [Staff Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000159052719-staff-software-engineer) · Hyderabad, , India · first seen 2026-11-30
-- [Staff Software Engineer- Fullstack](https://jobs.smartrecruiters.com/ServiceNow/744000157456780-staff-software-engineer-fullstack) · Hyderabad, , India · first seen 2026-11-30
-- [Staff Software Engineer, AI Native Engineering, Integrations](https://jobs.smartrecruiters.com/ServiceNow/744000163090339-staff-software-engineer-ai-native-engineering-integrations) · Hyderabad, , India · first seen 2026-11-30
-- [Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160986535-staff-software-engineer-ai-native-engineering-flow) · Waltham, Massachusetts, United States, Remote · first seen 2026-11-30
-- [Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160986069-staff-software-engineer-ai-native-engineering-flow) · San Diego, California, United States, Remote · first seen 2026-11-30
-- [Staff Software Engineer, AI-Native Engineering - Flow](https://jobs.smartrecruiters.com/ServiceNow/744000160985839-staff-software-engineer-ai-native-engineering-flow) · Austin, Texas, United States, Remote · first seen 2026-11-30
-- [Staff SRE Engineer - Voice Core Platform](https://jobs.smartrecruiters.com/ServiceNow/744000155007399-staff-sre-engineer-voice-core-platform) · Hyderabad, Telangana, India · first seen 2026-11-30
-- [Staff Voice AI Engineer – Core Platform](https://jobs.smartrecruiters.com/ServiceNow/744000154629109-staff-voice-ai-engineer-core-platform) · Hyderabad, Telangana, India · first seen 2026-11-30
-
-### Sigmoid (1)
-
-- [DataOps Architect/Lead](https://job-boards.greenhouse.io/sigmoid/jobs/8816197002) · Bengaluru, Karnataka, India · first seen 2026-11-30
-
-### SingleStore (5)
-
-- [Cloud Platform Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7573638) · India · first seen 2026-11-28
-- [Director, AI Infrastructure & Strategic Partnerships](https://job-boards.greenhouse.io/singlestore/jobs/8336688) · United States · first seen 2026-11-28
-- [Senior Software Engineer \| Aura Platform](https://job-boards.greenhouse.io/singlestore/jobs/8159062) · United States · first seen 2026-11-28
-- [Sr./Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7866479) · United States, Portugal, India · first seen 2026-11-28
-- [Sr./Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7867768) · India · first seen 2026-11-28
-
-### Sixt (1)
-
-- [Site Reliability Engineer II (AI Engineer)](https://jobs.smartrecruiters.com/Sixt/744000164223289-site-reliability-engineer-ii-ai-engineer) · Bengaluru, Karnataka, , India · first seen 2026-11-30
-
-### Slice (5)
-
-- [DevSecOps Engineer - 2](https://careers.kula.ai/slice/67049) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [DevSecOps Engineer - 3](https://careers.kula.ai/slice/67048) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [SRE 1](https://careers.kula.ai/slice/64069) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [SRE 2](https://careers.kula.ai/slice/50600) · Bengaluru, Karnataka, India · first seen 2026-11-30
-- [SRE 3](https://careers.kula.ai/slice/50598) · Bengaluru, Karnataka, India · first seen 2026-11-30
-
-### Snowflake (4)
-
-- [Principal Software Engineer](https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949) · IN-Pune · Pune · India · first seen 2026-11-28
-- [Principal Software Engineer - AI Poland](https://jobs.ashbyhq.com/snowflake/b6e0f4a7-7e69-4c92-b3cc-13d018bbabe9) · PL-Poland-Remote · Remote · CH-Zurich-MSO · Zurich · Switzerland · first seen 2026-11-28
-- [Software Engineering Manager, AI Migrations](https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754) · IN-Pune · Pune · India · first seen 2026-11-28
-- [Solutions Architect, Observe](https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9) · US, Remote · Remote · United States · first seen 2026-11-28
-
-### Spotify (3)
-
-- [Backend Engineer - Data Infrastructure](https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c) · New York, NY; Toronto; Remote · first seen 2026-11-30
-- [Full Stack Engineer - Music](https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650) · New York, NY; Remote · first seen 2026-11-30
-- [Senior Software Engineer](https://jobs.lever.co/spotify/e04833c0-9cff-4b5e-b217-91a3bcb57051) · Toronto; Remote · first seen 2026-11-30
-
-### Stripe (20)
-
-- [Backend Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=6042172) · US-Remote, Chicago, Seattle, San Francisco · first seen 2026-11-28
-- [Backend Engineer, Developer & End-user Experience Platform](https://stripe.com/jobs/search?gh_jid=7292520) · Toronto Canada, San Francisco, Remote in US, Remote in Canada · first seen 2026-11-28
-- [Head of Strategic Accounts, Solutions Architecture](https://stripe.com/jobs/search?gh_jid=8361184) · San Francisco, CA or New York, NY or Remote · first seen 2026-11-28
-- [Policy Lead, AI Infrastructure](https://stripe.com/jobs/search?gh_jid=8334556) · US-Remote · first seen 2026-11-28
-- [Pre-Sales Solutions Architect, Money Management](https://stripe.com/jobs/search?gh_jid=7370967) · NYC, SF, Chi, Remote · first seen 2026-11-28
-- [Software Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=7618977) · Bangalore · first seen 2026-11-28
-- [Software Engineer, Data Orchestration](https://stripe.com/jobs/search?gh_jid=7230670) · N/A · first seen 2026-11-28
-- [Software Engineer, Financial Business Insights](https://stripe.com/jobs/search?gh_jid=7543868) · Bengaluru, India · first seen 2026-11-28
-- [Software Engineer, Metronome Infrastructure](https://stripe.com/jobs/search?gh_jid=8231439) · Toronto, Vancouver, Canada-Remote · first seen 2026-11-28
-- [Software Engineer, Payin](https://stripe.com/jobs/search?gh_jid=8185012) · Bengaluru · first seen 2026-11-28
-- [Software Engineer, Revenue and Financial Automation](https://stripe.com/jobs/search?gh_jid=8127182) · San Francisco, New York City, Seattle, Chicago, US-Remote · first seen 2026-11-28
-- [Software Engineer, Stripe Data Pipeline](https://stripe.com/jobs/search?gh_jid=8209970) · Bangalore · first seen 2026-11-28
-- [Software Engineer, Vulnerability Management](https://stripe.com/jobs/search?gh_jid=8089353) · US - Remote · first seen 2026-11-28
-- [Solutions Architect (India)](https://stripe.com/jobs/search?gh_jid=8042913) · Bengaluru · first seen 2026-11-28
-- [Specialist Solutions Architect, Billing](https://stripe.com/jobs/search?gh_jid=7728618) · Remote · US · first seen 2026-11-28
-- [Specialist Solutions Architect, Data](https://stripe.com/jobs/search?gh_jid=8144262) · SF, NY, Remote · first seen 2026-11-28
-- [Specialist Solutions Architect, Tax](https://stripe.com/jobs/search?gh_jid=8090244) · Chicago, Atlanta, Remote · first seen 2026-11-28
-- [Specialist Solutions Architecture, Link](https://stripe.com/jobs/search?gh_jid=8279202) · US-Remote · first seen 2026-11-28
-- [Staff Product Manager, GenAI and Agent Foundations](https://stripe.com/jobs/search?gh_jid=7517535) · Seattle, San Francisco, New York, US - Remote · first seen 2026-11-28
-- [Staff Software Engineer, Code Forge](https://stripe.com/jobs/search?gh_jid=8293644) · San Francisco, Seattle, US-Remote · first seen 2026-11-28
-
-### Synopsys (6)
-
-- [Enterprise Agentic Automation Developer/Solutions Architect](https://careers.synopsys.com/job/bengaluru/enterprise-agentic-automation-developer-solutions-architect/44408/101997038112) · Bengaluru, India · first seen 2026-11-30
-- [Microsoft 365 Platform Engineering, Staff](https://careers.synopsys.com/job/bengaluru/microsoft-365-platform-engineering-staff/44408/102931030688) · Bengaluru, India · first seen 2026-11-30
-- [Senior Cloud Operations Engineer, Staff](https://careers.synopsys.com/job/hyderabad/senior-cloud-operations-engineer-staff/44408/101731559152) · Hyderabad, India · first seen 2026-11-30
-- [Senior Staff Site Reliability Engineer](https://careers.synopsys.com/job/bengaluru/senior-staff-site-reliability-engineer/44408/101938929664) · Bengaluru, India · first seen 2026-11-30
-- [Site Reliability Engineer, Principal](https://careers.synopsys.com/job/united-states/site-reliability-engineer-principal/44408/102470445664) · first seen 2026-11-30
-- [Staff Software Engineer](https://careers.synopsys.com/job/bengaluru/staff-software-engineer/44408/93498496944) · Bengaluru, India · first seen 2026-11-30
-
-### Twilio (10)
-
-- [DevOps Engineer (Observability)](https://job-boards.greenhouse.io/twilio/jobs/8108771) · Remote - Ireland · first seen 2026-11-30
-- [Senior Software Engineer, Identity](https://job-boards.greenhouse.io/twilio/jobs/8056276) · Remote - US · first seen 2026-11-30
-- [Software Engineer](https://job-boards.greenhouse.io/twilio/jobs/8258573) · Remote - Ireland · first seen 2026-11-30
-- [Software Engineer (L2) Supernetwork](https://job-boards.greenhouse.io/twilio/jobs/8405809) · Remote - Ireland · first seen 2026-11-30
-- [Software Engineer (L2) SuperNetwork](https://job-boards.greenhouse.io/twilio/jobs/8405807) · Remote - Estonia · first seen 2026-11-30
-- [Software Engineer, (P2)](https://job-boards.greenhouse.io/twilio/jobs/8131089) · Remote - US · first seen 2026-11-30
-- [Staff Mobile Software Engineer (P4)](https://job-boards.greenhouse.io/twilio/jobs/8067027) · Remote - US · first seen 2026-11-30
-- [Staff Software Engineer (L4)](https://job-boards.greenhouse.io/twilio/jobs/8240288) · Remote - Ireland · first seen 2026-11-30
-- [Staff Software Engineer (L4) Data Platform](https://job-boards.greenhouse.io/twilio/jobs/7782805) · Remote - US · first seen 2026-11-30
-- [Staff, Fullstack Software Engineer (P4)](https://job-boards.greenhouse.io/twilio/jobs/8393931) · Remote - US · first seen 2026-11-30
-
-### Wells Fargo (13)
-
-- [Lead Software Engineer](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-564800-1) · Bengaluru, India · Hyderabad, India · first seen 2026-11-30
-- [Lead Software Engineer - Observability, Python, MongoDB, AI Framework](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466) · Hyderabad, India · first seen 2026-11-30
-- [Lead Software Engineer - SRE](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---SRE_R-589215) · Hyderabad, India · first seen 2026-11-30
-- [Lead Specialty Software Engineer - Algorithmic Trading, Java](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---Algorithmic-Trading--Java_R-564520) · Bengaluru, India · first seen 2026-11-30
-- [Senior Infrastructure Engineer](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Infrastructure-Engineer_R-564802-1) · Bengaluru, India · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer - C\#, .Net & ASP.Net Core](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer---C---Net---ASPNet-Core_R-582220) · Hyderabad, India · first seen 2026-11-30
-- [Senior Software Engineer - ServiceNow Discovery](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---ServiceNow-Discovery_R-583779) · Bengaluru, India · first seen 2026-11-30
-- [Senior Software Engineer - Workday Developer, Studio API, Orchestration](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer---Workday-Developer--Studio-API--Orchestration_R-578213) · Hyderabad, India · first seen 2026-11-30
-- [Senior Specialty Software Engineer - Java, E-Trading](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Java--E-Trading_R-564518-1) · Hyderabad, India · first seen 2026-11-30
-- [Software Engineering Manager-Java Full Stack](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Software-Engineering-Manager_R-570266) · Bengaluru, India · first seen 2026-11-30
-- [Software Engineering Manager-Java Full Stack](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Software-Engineering-Manager_R-570933) · Bengaluru, India · first seen 2026-11-30
-- [Systems Operations Manager - SRE](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Systems-Operations-Manager---SRE_R-585857) · Bengaluru, India · first seen 2026-11-30
-- [Technology Director - Digital Platform Engineering (Production Support)](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Technology-Director_R-588245) · Hyderabad, India · first seen 2026-11-30
-
-### Zensar Technologies (9)
-
-- [AI Central - Devops AI](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151505) · India · first seen 2026-11-30
-- [AI Central - Senior AI Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151475) · India · first seen 2026-11-30
-- [Azure Cloud Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151234) · Pune, Maharashtra, India · first seen 2026-11-30
-- [Databricks Platform Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153319) · Pune, Maharashtra, India · first seen 2026-11-30
-- [DevOps, DevSecOps Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154410) · Bangalore, Karnataka, India · first seen 2026-11-30
-- [GenAI Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153546) · India · first seen 2026-11-30
-- [Site Reliability Engineer (SRE) – Network & Infrastructure Automation- Pune - 8+ Years](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153061_2) · India · first seen 2026-11-30
-- [SRE](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154573) · Pune, Maharashtra, India · first seen 2026-11-30
-- [SRE](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/145985) · India · first seen 2026-11-30
-
-### Zeta (6)
-
-- [DevSecOps Engineer II](https://jobs.lever.co/zeta/a83bd184-4c9b-42b8-a6d4-7be310774a6a) · Hyderabad · first seen 2026-11-30
-- [Lead Site Reliability Engineer](https://jobs.lever.co/zeta/803792f5-0e9c-45bc-82ce-c0a552ce0cf8) · Hyderabad/Bangalore · first seen 2026-11-30
-- [Manager Site Reliability Engineer](https://jobs.lever.co/zeta/bf61238b-c630-4f34-a940-77398c388bb3) · Mumbai · first seen 2026-11-30
-- [Manager Site Reliability Engineer](https://jobs.lever.co/zeta/cac1b9e2-b9fd-4450-8d20-16d3c4f37a10) · Hyderabad · first seen 2026-11-30
-- [Senior Site Reliability Engineer](https://jobs.lever.co/zeta/6c5a8ebc-94b9-41f7-9a49-1659956343eb) · Hyderabad · first seen 2026-11-30
-- [Site Reliability Engineer- II](https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2) · Bangalore · first seen 2026-11-30
+| First seen | Posted | Company | Role | Location | Matched on |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2026-11-30 | Cisco | [Software Engineer - Python/Go - 5 to 8 yrs - BLR](https://careers.cisco.com/global/en/job/2031430/Software-Engineer-Python-Go-5-to-8-yrs-BLR) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-30 | JPMorgan Chase | [Lead Software Engineer Agentic AI Solutions , Java or Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802844) | Bengaluru, Karnataka, India | Software Engineer |
+| 2026-11-30 | 2026-11-30 | JPMorgan Chase | [Lead Software Engineer- Python, Perl/Shell Scripting, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806226) | Mumbai, Maharashtra, India | Software Engineer |
+| 2026-11-30 | 2026-11-30 | Omnissa | [Software Engineer/Senior SE- C\#.net Distributed System](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer-Senior-SE-Staff-Engineer--C-net_R-101683-1) | Bengaluru, India | Software Engineer |
+| 2026-11-30 | 2026-11-30 | Palo Alto Networks | [Principal Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Principal-Software-Engineer_JR-025238) | Office - India - Hyderabad | Software Engineer |
+| 2026-11-30 | 2026-11-30 | Zensar Technologies | [Cloud Platform Engineers](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154504) | Pune, Maharashtra, India | Platform Engineer |
+| 2026-11-30 | 2026-11-30 | Zensar Technologies | [Cloud Platform Engineers](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154505) | Pune, Maharashtra, India | Platform Engineer |
+| 2026-11-30 | 2026-11-30 | Zensar Technologies | [DevOps, CI/CD and Test Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154506) | Pune, Maharashtra, India | DevOps |
+| 2026-11-30 | 2026-11-28 | IBM | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147249) | Bangalore, IN · Hybrid | AI Engineer |
+| 2026-11-30 | 2026-11-27 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145752) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-27 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138297) | Hyderabad, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-26 | Cisco | [Software Engineer (AI & Full-Stack)](https://careers.cisco.com/global/en/job/2031525/Software-Engineer-AI-Full-Stack) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-25 | IBM | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=141748) | Bangalore, IN · Hybrid | Site Reliability |
+| 2026-11-30 | 2026-11-25 | IBM | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=139034) | Singapore, SG · Hybrid | Platform Engineer |
+| 2026-11-30 | 2026-11-24 | Qualcomm | [CPU Software Engineer](https://careers.qualcomm.com/careers?pid=446722234783&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-24 | Qualcomm | [CPU Software Engineer Senior](https://careers.qualcomm.com/careers?pid=446721979863&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-20 | Cisco | [Software Engineer](https://careers.cisco.com/global/en/job/2029784/Software-Engineer) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-20 | IBM | [Applied AI Specialist - Fullstack JS](https://careers.ibm.com/careers/JobDetail?jobId=145932) | Multiple Cities · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-20 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145769) | CHENNAI, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-20 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144207) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-20 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144187) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-19 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144179) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-19 | IBM | [Associate Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=140629) | Singapore, SG · Hybrid | Platform Engineer |
+| 2026-11-30 | 2026-11-19 | IBM | [Confluent - Senior Software Engineer - Stream Processing & Analytics](https://careers.ibm.com/careers/JobDetail?jobId=132730) | Multiple Cities · Remote | Software Engineer |
+| 2026-11-30 | 2026-11-19 | IBM | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142659) | Bangalore, IN · Hybrid | Platform Engineer |
+| 2026-11-30 | 2026-11-19 | IBM | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=141749) | Bangalore, IN · Hybrid | Site Reliability |
+| 2026-11-30 | 2026-11-19 | IBM | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=141750) | Bangalore, IN · Hybrid | Site Reliability |
+| 2026-11-30 | 2026-11-18 | Qualcomm | [Engineer, Senior-AI/GenAI/Python framework development](https://careers.qualcomm.com/careers?pid=446721586786&domain=qualcomm.com) | Hyderabad, Telangāna, India | GenAI |
+| 2026-11-30 | 2026-11-17 | IBM | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144245) | Tempe, US · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-17 | IBM | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142713) | Bangalore, IN · Hybrid | Site Reliability |
+| 2026-11-30 | 2026-11-17 | IBM | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=145105) | Plano, US · Hybrid | Platform Engineer |
+| 2026-11-30 | 2026-11-16 | IBM | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143835) | Brookhaven, US · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-16 | IBM | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143653) | Irving, US · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-12 | IBM | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140812) | Bangalore, IN · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-11 | Cisco | [IT Software Engineer](https://careers.cisco.com/global/en/job/2026174/IT-Software-Engineer) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-11 | Qualcomm | [Silicon & Data Automation Systems Software Engineer, Staff](https://careers.qualcomm.com/careers?pid=446719866629&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-10 | IBM | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140266) | Bangalore, IN · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-10 | IBM | [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140732) | Bangalore, IN · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-09 | IBM | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140207) | Bangalore, IN · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-08 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139489) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-08 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139483) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-06 | Cisco | [Software Engineer](https://careers.cisco.com/global/en/job/2030978/Software-Engineer) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-06 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139491) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-06 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139526) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-06 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139418) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-06 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139528) | Bangalore, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-11-05 | Cisco | [Software Engineer](https://careers.cisco.com/global/en/job/2026312/Software-Engineer) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-11-05 | IBM | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140250) | Bangalore, IN · Hybrid | DevOps |
+| 2026-11-30 | 2026-11-02 | Qualcomm | [Senior AI Platform / Agentic Systems Engineer](https://careers.qualcomm.com/careers?pid=446721896079&domain=qualcomm.com) | Hyderabad, Telangāna, India | AI Platform |
+| 2026-11-30 | 2026-10-30 | IBM | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138438) | Hyderabad, IN · Hybrid | Applied AI |
+| 2026-11-30 | 2026-10-28 | IBM | [Azure DevOps Engineer - SC MOD Required](https://careers.ibm.com/careers/JobDetail?jobId=133920) | Multiple Cities · Hybrid | DevOps |
+| 2026-11-30 | 2026-10-27 | IBM | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135916) | Bangalore, IN · Hybrid | AI Engineer |
+| 2026-11-30 | 2026-10-27 | Qualcomm | [AI Systems Software Engineer – Senior Engineer/Lead Senior Engineer](https://careers.qualcomm.com/careers?pid=446721694659&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-26 | IBM | [Senior Software Engineer II - Flink Table API](https://careers.ibm.com/careers/JobDetail?jobId=137556) | Ehningen, DE · Remote | Software Engineer |
+| 2026-11-30 | 2026-10-23 | Qualcomm | [Automotive Display Software Engineer](https://careers.qualcomm.com/careers?pid=446721164775&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-21 | Qualcomm | [Full Stack Software Engineer, Staff](https://careers.qualcomm.com/careers?pid=446720103301&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-19 | IBM | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=129561) | Bangalore, IN · Hybrid | Site Reliability |
+| 2026-11-30 | 2026-10-16 | IBM | [Confluent - Staff Software Engineer - Control Plane Core Infrastructure](https://careers.ibm.com/careers/JobDetail?jobId=135232) | Multiple Cities · Remote | Software Engineer |
+| 2026-11-30 | 2026-10-15 | IBM | [Confluent - Distributed Systems Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=132722) | Multiple Cities · Remote | Software Engineer |
+| 2026-11-30 | 2026-10-15 | Qualcomm | [Telematics Platform Engineer](https://careers.qualcomm.com/careers?pid=446720156834&domain=qualcomm.com) | Bangalore, India | Platform Engineer |
+| 2026-11-30 | 2026-10-14 | IBM | [Senior Software Engineer - Confluent Cloud Platform](https://careers.ibm.com/careers/JobDetail?jobId=125740) | Multiple Cities · Remote | Software Engineer |
+| 2026-11-30 | 2026-10-14 | Qualcomm | [Staff Engineer IT (Cloud Platform Engineering)](https://careers.qualcomm.com/careers?pid=446718406093&domain=qualcomm.com) | Hyderabad, Telangāna, India | Platform Engineer |
+| 2026-11-30 | 2026-10-13 | IBM | [Senior GenAI Architekt (m/w/d) für den Defense-Sektor](https://careers.ibm.com/careers/JobDetail?jobId=133893) | Multiple Cities · Hybrid | GenAI |
+| 2026-11-30 | 2026-10-12 | IBM | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136234) | Bangalore, IN · Hybrid | AI Engineer |
+| 2026-11-30 | 2026-10-06 | Qualcomm | [Linux Software Engineer](https://careers.qualcomm.com/careers?pid=446719814299&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-06 | Qualcomm | [Linux Software Engineer, Lead Senior](https://careers.qualcomm.com/careers?pid=446721133677&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-06 | Qualcomm | [Linux Software Engineer, Staff](https://careers.qualcomm.com/careers?pid=446721133651&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-10-05 | Cisco | [Software Engineer - Cloud Native BNG Solution Testing, Scale & Performance, Python \| 4-8 years](https://careers.cisco.com/global/en/job/2025250/Software-Engineer-Cloud-Native-BNG-Solution-Testing-Scale-Performance-Python-4-8-years) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-09-30 | Qualcomm | [Software Engineer, Senior – Virtual Platforms](https://careers.qualcomm.com/careers?pid=446719283054&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-09-29 | Qualcomm | [Senior Engineer- Python, CI/CD/Devops](https://careers.qualcomm.com/careers?pid=446718882611&domain=qualcomm.com) | Hyderabad, Telangāna, India | DevOps |
+| 2026-11-30 | 2026-09-17 | Qualcomm | [Principal Engineer, AI Platform Software Architecture](https://careers.qualcomm.com/careers?pid=446721115597&domain=qualcomm.com) | Chennai, Tamil Nādu, India | AI Platform |
+| 2026-11-30 | 2026-09-11 | Qualcomm | [Graphics Software Infrastructure Engineer](https://careers.qualcomm.com/careers?pid=446721050797&domain=qualcomm.com) | Bangalore, India | Infrastructure Engineer |
+| 2026-11-30 | 2026-09-11 | Qualcomm | [XR Software Engineer (All Levels - Multiple Positions)](https://careers.qualcomm.com/careers?pid=446721052756&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-09-01 | Qualcomm | [AI Engineer](https://careers.qualcomm.com/careers?pid=446719366353&domain=qualcomm.com) | Bangalore, India | AI Engineer |
+| 2026-11-30 | 2026-07-21 | Qualcomm | [CPU Software Engineer staff](https://careers.qualcomm.com/careers?pid=446719603001&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-07-09 | Qualcomm | [Senior DevOps Engineer – Observability Platform](https://careers.qualcomm.com/careers?pid=446719639437&domain=qualcomm.com) | Chennai, Tamil Nādu, India | DevOps |
+| 2026-11-30 | 2026-07-01 | Qualcomm | [Lead Architect – AI Platforms & Distributed Systems](https://careers.qualcomm.com/careers?pid=446719431947&domain=qualcomm.com) | Bangalore, India | AI Platform |
+| 2026-11-30 | 2026-07-01 | Qualcomm | [Staff Engineer – GenAI Platforms & Agentic SDLC](https://careers.qualcomm.com/careers?pid=446719073751&domain=qualcomm.com) | Hyderabad, Telangāna, India | GenAI, AI Platform |
+| 2026-11-30 | 2026-06-24 | Qualcomm | [AI Software Engineer – NPU/Hexagon DSP Kernel Optimization](https://careers.qualcomm.com/careers?pid=446719193740&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | 2026-06-17 | Qualcomm | [Engineer/ Sr Engineer/ Lead Sr Enginner, AI Platform Development](https://careers.qualcomm.com/careers?pid=446715641036&domain=qualcomm.com) | Bangalore, India | AI Platform |
+| 2026-11-30 | 2026-04-15 | Qualcomm | [Senior engineer / Lead engineer - Linux Kernel Software engineer](https://careers.qualcomm.com/careers?pid=446718043315&domain=qualcomm.com) | Bangalore, India | Software Engineer |
+| 2026-11-30 | - | Bloomberg | [Senior Software Engineer — Fixed Income & Derivatives, Emerging Markets (Pune)](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Fixed-Income-Derivatives-Emerging-Markets-Pune/20151) | Pune, India | Software Engineer |
+
+## Companies
+
+**On board** is every posting the board listed. **Matching** is how many passed your title and location filters and are open now.
+
+| Company | Board | On board | Matching | New | Read |
+| --- | --- | ---: | ---: | ---: | --- |
+| Adobe | workday | 266 | 1 | 0 | complete |
+| Adyen | greenhouse | 231 | 0 | 0 | complete |
+| Airbnb | greenhouse | 198 | 8 | 0 | complete |
+| Amazon | amazon | 10000 | 15 | 0 | **partial** |
+| Apple | apple | 145 | 50 | 0 | **partial** |
+| Arcana.io | greenhouse | 29 | 4 | 0 | complete |
+| Arcesium | greenhouse | 45 | 1 | 0 | complete |
+| Arista Networks | smartrecruiters | 218 | 33 | 0 | complete |
+| Atlassian | atlassian | 216 | 28 | 0 | complete |
+| Bloomberg | avature | 306 | 5 | 1 | **partial** |
+| Booking Holdings | jibeapply | 109 | 3 | 0 | complete |
+| ByteDance | feishu-jobs | 10000 | 0 | 0 | complete |
+| Calendly | greenhouse | 4 | 2 | 0 | complete |
+| Canva | smartrecruiters | 33 | 0 | 0 | complete |
+| Cashfree | kula | 35 | 0 | 0 | complete |
+| Celigo | greenhouse | 15 | 0 | 0 | complete |
+| Celonis | greenhouse | 254 | 6 | 0 | complete |
+| Cisco | phenom | 1129 | 113 | 7 | complete |
+| Cloudera | workday | 47 | 3 | 0 | complete |
+| Cloudflare | greenhouse | 536 | 41 | 0 | complete |
+| Cockroach Labs | greenhouse | 11 | 0 | 0 | complete |
+| Cohesity | workday | 178 | 3 | 0 | complete |
+| Coinbase India | greenhouse | 257 | 64 | 0 | complete |
+| CRED | lever | 12 | 0 | 0 | complete |
+| Crowdstrike | workday | 413 | 18 | 0 | complete |
+| Databricks | greenhouse | 892 | 116 | 0 | complete |
+| Datadog | greenhouse | 391 | 6 | 0 | complete |
+| DigitalOcean | greenhouse | 120 | 6 | 0 | complete |
+| DocuSign | jibeapply | 234 | 17 | 0 | complete |
+| DoorDash | greenhouse | 400 | 2 | 0 | complete |
+| Dropbox | greenhouse | 51 | 18 | 0 | complete |
+| Druva | greenhouse | 24 | 7 | 0 | complete |
+| eBay | workday | 270 | 29 | 0 | complete |
+| Expedia | workday | 107 | 0 | 0 | complete |
+| Figma | greenhouse | 138 | 0 | 0 | complete |
+| Five9 | greenhouse | 83 | 23 | 0 | complete |
+| Flexport | greenhouse | 207 | 0 | 0 | complete |
+| Flipkart | turbohire | 13 | 0 | 0 | complete |
+| Freshworks | smartrecruiters | 120 | 4 | 0 | complete |
+| GitHub | jibeapply | 108 | 0 | 0 | complete |
+| GitLab | greenhouse | 244 | 51 | 0 | complete |
+| GoDaddy | greenhouse | 27 | 7 | 0 | complete |
+| Goldman Sachs | goldman | 957 | 34 | 0 | complete |
+| Google | google | 240 | 64 | 0 | complete |
+| Groww | greenhouse | 9 | 0 | 0 | complete |
+| Harness | greenhouse | 68 | 10 | 0 | complete |
+| HighRadius | greenhouse | 61 | 3 | 0 | complete |
+| IBM | ibm | 4667 | 230 | 41 | complete |
+| InMobi | greenhouse | 64 | 1 | 0 | complete |
+| Intuit | radancy | 600 | 8 | 0 | complete |
+| JFrog | greenhouse | 84 | 2 | 0 | complete |
+| JPMorgan Chase | oraclecloud | 6582 | 59 | 2 | complete |
+| Keka HR | keka | 47 | 4 | 0 | complete |
+| Kotak Mahindra Bank | oraclecloud | 10000 | 8 | 0 | complete |
+| Marvell | workday | 421 | 1 | 0 | complete |
+| Meesho | lever | 60 | 3 | 0 | complete |
+| Mercans | sitemap | 38 | 2 | 0 | complete |
+| MindTickle | lever | 17 | 0 | 0 | complete |
+| MongoDB | greenhouse | 423 | 31 | 0 | complete |
+| Navi Technologies | turbohire | 48 | 0 | 0 | complete |
+| NetApp | eightfold | 343 | 29 | 0 | complete |
+| Netflix | - | - | 31 | 0 | **failed** |
+| Okta | greenhouse | 358 | 65 | 0 | complete |
+| Omnissa | workday | 118 | 21 | 1 | complete |
+| OpenText | phenom | 346 | 0 | 0 | complete |
+| Optum | radancy | 6480 | 57 | 0 | complete |
+| Oracle | oraclecloud | 2845 | 205 | 0 | complete |
+| Palo Alto Networks | workday | 1324 | 30 | 1 | complete |
+| PayPal | eightfold | 375 | 9 | 0 | complete |
+| Paytm | lever | 197 | 1 | 0 | complete |
+| PayU | successfactors | 149 | 14 | 0 | complete |
+| PhonePe | smartrecruiters | 163 | 21 | 0 | complete |
+| Piramal | - | - | 0 | 0 | **failed** |
+| Qualcomm | eightfold | 2000 | 26 | 26 | **partial** |
+| Razorpay | greenhouse | 21 | 0 | 0 | complete |
+| Rippling | rippling | 413 | 35 | 0 | complete |
+| Rubrik | greenhouse | 237 | 18 | 0 | complete |
+| Salesforce | workday | 1550 | 19 | 0 | complete |
+| Saviynt | lever | 67 | 2 | 0 | complete |
+| SentinelOne | greenhouse | 252 | 15 | 0 | complete |
+| ServiceNow | smartrecruiters | 966 | 30 | 0 | complete |
+| Setu (Pine Labs) | turbohire | 0 | 0 | 0 | **partial** |
+| Sigmoid | greenhouse | 43 | 1 | 0 | complete |
+| SingleStore | greenhouse | 41 | 5 | 0 | complete |
+| Sixt | smartrecruiters | 544 | 1 | 0 | complete |
+| Slice | kula | 38 | 5 | 0 | complete |
+| Snowflake | ashby | 380 | 4 | 0 | complete |
+| Spotify | lever | 98 | 3 | 0 | complete |
+| Sprinklr | workday | 62 | 0 | 0 | complete |
+| Stripe | greenhouse | 771 | 20 | 0 | complete |
+| Swiggy | smartrecruiters | 151 | 0 | 0 | complete |
+| Synopsys | radancy | 761 | 6 | 0 | complete |
+| Twilio | greenhouse | 113 | 10 | 0 | complete |
+| Wells Fargo | workday | 994 | 13 | 0 | complete |
+| Workday | workday | 308 | 0 | 0 | complete |
+| Zensar Technologies | oraclecloud | 196 | 12 | 3 | complete |
+| Zeta | lever | 38 | 6 | 0 | complete |
+| Zoho | zoho-recruit | 2 | 0 | 0 | complete |
 
 ## Recently closed
 
@@ -2012,9 +204,10 @@ _None._
 
 ## Could not check
 
-| Company | Provider | Problem |
+| Company | Board | Problem |
 | --- | --- | --- |
 | Piramal | - | HTTP 403 Forbidden |
+| Netflix | - | HTTP 429 TOO MANY REQUESTS |
 
 Postings for these companies were left as they were. Nothing was marked closed.
 
@@ -2022,9 +215,11 @@ Postings for these companies were left as they were. Nothing was marked closed.
 
 These boards were not read completely, so some postings may be missing and none were marked closed.
 
-- Setu (Pine Labs): board returned no postings
-- Amazon: partial read (page-cap, 10000 of 10000)
-- Apple: partial read (page-cap)
-- Bloomberg: partial read (page-cap)
-- Qualcomm: partial read (cap-or-fetch-error)
+| Company | Board | Why |
+| --- | --- | --- |
+| Setu (Pine Labs) | turbohire | board returned no postings |
+| Amazon | amazon | partial read (page-cap, 10000 of 10000) |
+| Apple | apple | partial read (page-cap) |
+| Bloomberg | avature | partial read (page-cap) |
+| Qualcomm | eightfold | partial read (cap-or-fetch-error) |
 
