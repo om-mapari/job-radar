@@ -1,8 +1,8 @@
 # All open postings
 
-_Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings and the per-company summary are in [openings.md](openings.md)._
+_Last checked 2026-12-03 (UTC). 1975 postings open at 77 companies. New postings and the per-company summary are in [openings.md](openings.md)._
 
-[Adobe (1)](#adobe-1) · [Adyen (2)](#adyen-2) · [Airbnb (5)](#airbnb-5) · [Amazon (15)](#amazon-15) · [Apple (51)](#apple-51) · [Arcana.io (4)](#arcanaio-4) · [Arcesium (1)](#arcesium-1) · [Arista Networks (33)](#arista-networks-33) · [Atlassian (28)](#atlassian-28) · [Bloomberg (6)](#bloomberg-6) · [Booking Holdings (3)](#booking-holdings-3) · [Calendly (2)](#calendly-2) · [Celonis (6)](#celonis-6) · [Cisco (132)](#cisco-132) · [Cloudera (3)](#cloudera-3) · [Cloudflare (44)](#cloudflare-44) · [Cohesity (3)](#cohesity-3) · [Coinbase India (64)](#coinbase-india-64) · [Crowdstrike (19)](#crowdstrike-19) · [Databricks (117)](#databricks-117) · [Datadog (6)](#datadog-6) · [DigitalOcean (8)](#digitalocean-8) · [DocuSign (18)](#docusign-18) · [DoorDash (2)](#doordash-2) · [Dropbox (20)](#dropbox-20) · [Druva (6)](#druva-6) · [eBay (29)](#ebay-29) · [Five9 (22)](#five9-22) · [Freshworks (4)](#freshworks-4) · [GitLab (52)](#gitlab-52) · [GoDaddy (5)](#godaddy-5) · [Goldman Sachs (32)](#goldman-sachs-32) · [Google (63)](#google-63) · [Harness (10)](#harness-10) · [HighRadius (3)](#highradius-3) · [IBM (252)](#ibm-252) · [InMobi (1)](#inmobi-1) · [Intuit (6)](#intuit-6) · [JFrog (3)](#jfrog-3) · [JPMorgan Chase (74)](#jpmorgan-chase-74) · [Keka HR (4)](#keka-hr-4) · [Kotak Mahindra Bank (7)](#kotak-mahindra-bank-7) · [Marvell (1)](#marvell-1) · [Meesho (2)](#meesho-2) · [Mercans (2)](#mercans-2) · [MongoDB (34)](#mongodb-34) · [NetApp (30)](#netapp-30) · [Netflix (33)](#netflix-33) · [Okta (64)](#okta-64) · [Omnissa (21)](#omnissa-21) · [Optum (68)](#optum-68) · [Oracle (215)](#oracle-215) · [Palo Alto Networks (31)](#palo-alto-networks-31) · [PayPal (8)](#paypal-8) · [Paytm (1)](#paytm-1) · [PayU (14)](#payu-14) · [PhonePe (22)](#phonepe-22) · [Qualcomm (27)](#qualcomm-27) · [Rippling (34)](#rippling-34) · [Rubrik (18)](#rubrik-18) · [Salesforce (20)](#salesforce-20) · [Saviynt (2)](#saviynt-2) · [SentinelOne (16)](#sentinelone-16) · [ServiceNow (30)](#servicenow-30) · [Sigmoid (1)](#sigmoid-1) · [SingleStore (5)](#singlestore-5) · [Sixt (1)](#sixt-1) · [Slice (5)](#slice-5) · [Snowflake (4)](#snowflake-4) · [Spotify (3)](#spotify-3) · [Stripe (20)](#stripe-20) · [Synopsys (6)](#synopsys-6) · [Twilio (12)](#twilio-12) · [Wells Fargo (14)](#wells-fargo-14) · [Zensar Technologies (15)](#zensar-technologies-15) · [Zeta (6)](#zeta-6)
+[Adobe (1)](#adobe-1) · [Adyen (2)](#adyen-2) · [Airbnb (5)](#airbnb-5) · [Amazon (15)](#amazon-15) · [Apple (51)](#apple-51) · [Arcana.io (4)](#arcanaio-4) · [Arcesium (1)](#arcesium-1) · [Arista Networks (33)](#arista-networks-33) · [Atlassian (27)](#atlassian-27) · [Bloomberg (7)](#bloomberg-7) · [Booking Holdings (5)](#booking-holdings-5) · [Calendly (1)](#calendly-1) · [Celonis (6)](#celonis-6) · [Cisco (143)](#cisco-143) · [Cloudera (3)](#cloudera-3) · [Cloudflare (44)](#cloudflare-44) · [Cohesity (3)](#cohesity-3) · [Coinbase India (62)](#coinbase-india-62) · [Crowdstrike (20)](#crowdstrike-20) · [Databricks (115)](#databricks-115) · [Datadog (6)](#datadog-6) · [DigitalOcean (8)](#digitalocean-8) · [DocuSign (16)](#docusign-16) · [DoorDash (2)](#doordash-2) · [Dropbox (18)](#dropbox-18) · [Druva (2)](#druva-2) · [eBay (31)](#ebay-31) · [Five9 (22)](#five9-22) · [Freshworks (4)](#freshworks-4) · [GitLab (52)](#gitlab-52) · [GoDaddy (5)](#godaddy-5) · [Goldman Sachs (32)](#goldman-sachs-32) · [Google (65)](#google-65) · [Harness (10)](#harness-10) · [HighRadius (3)](#highradius-3) · [IBM (247)](#ibm-247) · [InMobi (1)](#inmobi-1) · [Intuit (7)](#intuit-7) · [JFrog (4)](#jfrog-4) · [JPMorgan Chase (85)](#jpmorgan-chase-85) · [Keka HR (4)](#keka-hr-4) · [Kotak Mahindra Bank (7)](#kotak-mahindra-bank-7) · [Marvell (1)](#marvell-1) · [Meesho (2)](#meesho-2) · [Mercans (2)](#mercans-2) · [MongoDB (34)](#mongodb-34) · [NetApp (30)](#netapp-30) · [Netflix (33)](#netflix-33) · [Okta (64)](#okta-64) · [Omnissa (20)](#omnissa-20) · [Optum (68)](#optum-68) · [Oracle (222)](#oracle-222) · [Palo Alto Networks (31)](#palo-alto-networks-31) · [PayPal (9)](#paypal-9) · [Paytm (1)](#paytm-1) · [PayU (14)](#payu-14) · [PhonePe (22)](#phonepe-22) · [Qualcomm (29)](#qualcomm-29) · [Rippling (34)](#rippling-34) · [Rubrik (17)](#rubrik-17) · [Salesforce (22)](#salesforce-22) · [Saviynt (2)](#saviynt-2) · [SentinelOne (16)](#sentinelone-16) · [ServiceNow (30)](#servicenow-30) · [Sigmoid (1)](#sigmoid-1) · [SingleStore (5)](#singlestore-5) · [Sixt (1)](#sixt-1) · [Slice (5)](#slice-5) · [Snowflake (4)](#snowflake-4) · [Spotify (3)](#spotify-3) · [Stripe (20)](#stripe-20) · [Synopsys (5)](#synopsys-5) · [Twilio (12)](#twilio-12) · [Wells Fargo (14)](#wells-fargo-14) · [Workday (1)](#workday-1) · [Zensar Technologies (16)](#zensar-technologies-16) · [Zeta (6)](#zeta-6)
 
 ## Adobe (1)
 
@@ -156,13 +156,12 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-01-05 | [Software Engineer (Routing Protocols)](https://jobs.smartrecruiters.com/aristanetworks/744000101547755-software-engineer-routing-protocols) | Bengaluru, KA, India | 2026-11-30 | Software Engineer |
 | 2025-03-27 | [Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)](https://jobs.smartrecruiters.com/aristanetworks/744000050199285-software-engineer-cloud-eos-team-poland-romania-hungary-greece) | Remote, , Ireland, Remote | 2026-11-30 | Software Engineer |
 
-## Atlassian (28)
+## Atlassian (27)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
 | - | [Backend Software Engineer](https://careers-americas.icims.com/jobs/27794/backend-software-engineer/job) | Canada - Canada · Remote - Remote | 2026-11-28 | Software Engineer |
 | - | [Full Stack Software Engineer](https://careers-americas.icims.com/jobs/25566/full-stack-software-engineer/job) | Canada - Canada · Remote - Remote | 2026-11-28 | Software Engineer |
-| - | [Infrastructure Engineer, DX](https://careers-americas.icims.com/jobs/27536/infrastructure-engineer%2c-dx-/job) | - | 2026-11-30 | Infrastructure Engineer |
 | - | [Infrastructure Engineer, DX](https://careers-americas.icims.com/jobs/27536/infrastructure-engineer%2c-dx/job) | San Francisco - United States - San Francisco, California 94104 United States ·… | 2026-12-02 | Infrastructure Engineer |
 | - | [Partner Solutions Architect](https://careers-apac-atlassian.icims.com/jobs/27392/partner-solutions-architect/job) | Singapore - Singapore - Central Singapore Singapore · Remote - Remote | 2026-11-28 | Solutions Architect |
 | - | [Principal Backend Software Engineer](https://careers-americas.icims.com/jobs/25586/principal-backend-software-engineer/job) | San Francisco - United States - San Francisco, California 94104 United States ·… | 2026-11-28 | Software Engineer |
@@ -189,10 +188,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Senior Solutions Architect](https://careers-australia-atlassian.icims.com/jobs/26323/senior-solutions-architect/job) | Sydney - Australia - Sydney, 2000 Australia · Remote - Remote | 2026-11-28 | Solutions Architect |
 | - | [Senior Solutions Architect \| DX](https://globalcareers-atlassian.icims.com/jobs/26327/senior-solutions-architect-%7c-dx/job) | London - United Kingdom - London, EC1V United Kingdom · Remote - UK - Remote | 2026-11-28 | Solutions Architect |
 
-## Bloomberg (6)
+## Bloomberg (7)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| - | [Senior Software Engineer - Data License Analytics, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Data-License-Analytics-Pune/46263) | Pune, India | 2026-12-03 | Software Engineer |
 | - | [Senior Software Engineer - Electronic Trading, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Electronic-Trading-Pune/20031) | Pune, India | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer - Insights Platform, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Insights-Platform-Pune/19982) | Pune, India | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer — Fixed Income & Derivatives, Emerging Markets (Pune)](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Fixed-Income-Derivatives-Emerging-Markets-Pune/20151) | Pune, India | 2026-11-30 | Software Engineer |
@@ -200,20 +200,21 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Senior Software Engineer- Core Products Engineering, Pune](https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Core-Products-Engineering-Pune/21954) | Pune, India | 2026-12-02 | Software Engineer |
 | - | [Software Engineering Team Leader (Engineering Manager) -Anomaly Platform, Pune](https://bloomberg.avature.net/careers/JobDetail/Software-Engineering-Team-Leader-Engineering-Manager-Anomaly-Platform-Pune/21041) | Pune, India | 2026-11-30 | Software Engineer |
 
-## Booking Holdings (3)
+## Booking Holdings (5)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
 | - | [Platform Engineer II](https://jobs.booking.com/jobs/30642) | Bangalore, India | 2026-11-30 | Platform Engineer |
 | - | [Senior Platform Engineer I](https://jobs.booking.com/jobs/30077) | Bangalore, India | 2026-11-30 | Platform Engineer |
 | - | [Senior Site Reliability Engineering I](https://jobs.booking.com/jobs/30654) | Bangalore, India | 2026-12-02 | Site Reliability |
+| - | [Site Reliability Engineering - IC - E](https://jobs.booking.com/jobs/30668) | Bangalore, India | 2026-12-03 | Site Reliability |
+| - | [Software Engineering - IC - E](https://jobs.booking.com/jobs/32190) | Bangalore, India | 2026-12-03 | Software Engineer |
 
-## Calendly (2)
+## Calendly (1)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
 | 2026-09-28 | [Senior Full Stack Engineer, Website Development](https://job-boards.greenhouse.io/calendly/jobs/8846049002) | Remote - US | 2026-11-30 | Full Stack Engineer |
-| 2026-07-10 | [Staff Platform Engineer](https://job-boards.greenhouse.io/calendly/jobs/8628979002) | Remote - US | 2026-11-30 | Platform Engineer |
 
 ## Celonis (6)
 
@@ -226,10 +227,23 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-22 | [Applied AI Value Consultant](https://job-boards.greenhouse.io/celonis/jobs/8016645003?gh_jid=8016645003) | Toronto, Canada | 2026-11-30 | Applied AI |
 | 2026-08-18 | [Full stack AI Engineer](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003) | Bangalore, India | 2026-11-30 | AI Engineer |
 
-## Cisco (132)
+## Cisco (143)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake](https://careers.cisco.com/global/en/job/2030402/Software-Engineer-Python-RAG-LLM-AI-Gen-AI-Snowflake) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Cloud Engineer - Java \| AWS \| PostgreSQL \| CI/CD (Jenkins, GitHub) \| Ansible (4 to 7 Years)](https://careers.cisco.com/global/en/job/2028840/Cloud-Engineer-Java-AWS-PostgreSQL-CI-CD-Jenkins-GitHub-Ansible-4-to-7-Years) | Bangalore, India | 2026-12-03 | Cloud Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2031208/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2030911/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2031354/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2030565/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2030521/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer](https://careers.cisco.com/global/en/job/2027860/Software-Engineer) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer - Python Developer \| 7-11 years \| Bangalore](https://careers.cisco.com/global/en/job/2031076/Software-Engineer-Python-Developer-7-11-years-Bangalore) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer – Python \| Data Center Networking, Kubernetes, Virtualization & Test Automation - 8 to 10 years](https://careers.cisco.com/global/en/job/2029007/Software-Engineer-Python-Data-Center-Networking-Kubernetes-Virtualization-Test-Automation-8-to-10-years) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer-Python, Cloud, K8, Kafka, Exp-3-6 Yrs, Bangalore](https://careers.cisco.com/global/en/job/2031307/Software-Engineer-Python-Cloud-K8-Kafka-Exp-3-6-Yrs-Bangalore) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer-Python, Cloud, Kafka, Exp: 6-10 Yrs, Bangalore](https://careers.cisco.com/global/en/job/2031305/Software-Engineer-Python-Cloud-Kafka-Exp-6-10-Yrs-Bangalore) | Bangalore, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/2031350/Software-Engineering-Technical-Leader) | Bangalore, India | 2026-12-03 | Software Engineer |
 | 2026-12-01 | [Cloud Engineer - Backend (Java/Python, Kafka, Microservices, REST APIs, Database Management, Kubernetes, Docker, Jenkins) (4- 8 Years)](https://careers.cisco.com/global/en/job/2030980/Cloud-Engineer-Backend-Java-Python-Kafka-Microservices-REST-APIs-Database-Management-Kubernetes-Docker-Jenkins-4-8-Years) | Bangalore, India | 2026-12-02 | Cloud Engineer |
 | 2026-12-01 | [Senior Software Engineer – Java & Network Management or Networking from 8+ Years](https://careers.cisco.com/global/en/job/2029295/Senior-Software-Engineer-Java-Network-Management-or-Networking-from-8-Years) | Bangalore, India | 2026-12-02 | Software Engineer |
 | 2026-12-01 | [Senior Software Engineer – System QA, System design, L2,L3, Dataplane, Forwarding](https://careers.cisco.com/global/en/job/2032547/Senior-Software-Engineer-System-QA-System-design-L2-L3-Dataplane-Forwarding) | Bangalore, India | 2026-12-02 | Software Engineer |
@@ -280,7 +294,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-24 | [AI Engineer](https://careers.cisco.com/global/en/job/2028964/AI-Engineer) | Bangalore, India | 2026-11-30 | AI Engineer |
 | 2026-11-24 | [Software Engineer](https://careers.cisco.com/global/en/job/2031718/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Software Engineer - 9+ yrs - Full Stack development (React.js/Angular, Java/Python)](https://careers.cisco.com/global/en/job/2016783/Software-Engineer-9-yrs-Full-Stack-development-React-js-Angular-Java-Python) | Bangalore, India | 2026-11-30 | Software Engineer |
-| 2026-11-24 | [Software Engineer (Kafka, distributed databases, AWS, Golang/Java, Clickhouse \| 8-12 Years \| Bangalore)](https://careers.cisco.com/global/en/job/2024399/Software-Engineer-Kafka-distributed-databases-AWS-Golang-Java-Clickhouse-8-12-Years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Software Engineer \| Golang, AWS, K8's, Microservices \| 7 to 11 Years \| Bangalore](https://careers.cisco.com/global/en/job/2031415/Software-Engineer-Golang-AWS-K8-s-Microservices-7-to-11-Years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Software Engineering Technical Leader \| Golang, AWS, K8's, Microservices \| 8 to 15 Years \| Bangalore](https://careers.cisco.com/global/en/job/2031414/Software-Engineering-Technical-Leader-Golang-AWS-K8-s-Microservices-8-to-15-Years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-23 | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/2030089/Site-Reliability-Engineer) | Bangalore, India | 2026-11-30 | Site Reliability |
@@ -321,10 +334,8 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-11 | [Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging \| 4-9 years \| Bangalore)](https://careers.cisco.com/global/en/job/2025101/Software-Engineer-Networking-protocols-Broadband-Network-Gateway-BNG-Linux-Pipeline-Debugging-4-9-years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Software Engineer \| C/C++, L2/L3 protocols, Optical networking \|4-8 Years](https://careers.cisco.com/global/en/job/2026394/Software-Engineer-C-C-L2-L3-protocols-Optical-networking-4-8-Years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-09 | [Software Engineer](https://careers.cisco.com/global/en/job/2027972/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
-| 2026-11-06 | [Senior Software Engineer – Java Full Stack, ReactJS & Networking from 8+ Years (Open)](https://careers.cisco.com/global/en/job/2029295/Senior-Software-Engineer-Java-Full-Stack-ReactJS-Networking-from-8-Years-Open) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-06 | [Software Engineer](https://careers.cisco.com/global/en/job/2026395/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-06 | [Software Engineer](https://careers.cisco.com/global/en/job/2030978/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
-| 2026-11-06 | [Software Engineer – Java Full Stack, ReactJS & Networking from 4+ Years](https://careers.cisco.com/global/en/job/2029299/Software-Engineer-Java-Full-Stack-ReactJS-Networking-from-4-Years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-06 | [Software Engineer-Python Automation \|Optical Technologies\| 4 to 9yrs \| Bangalore](https://careers.cisco.com/global/en/job/2026672/Software-Engineer-Python-Automation-Optical-Technologies-4-to-9yrs-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-11-05 | [Site Reliability Engineer - Any Database Stack (ElastiCache/Redis) \| AWS \| Terraform \| Ansible \| Jenkins (4-7 Years)](https://careers.cisco.com/global/en/job/2028838/Site-Reliability-Engineer-Any-Database-Stack-ElastiCache-Redis-AWS-Terraform-Ansible-Jenkins-4-7-Years) | Bangalore, India | 2026-11-30 | Site Reliability |
 | 2026-11-05 | [Software Engineer](https://careers.cisco.com/global/en/job/2023746/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
@@ -337,7 +348,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-27 | [Software Engineer - C/C++ programmer, Linux, Python Scripting - 5 to 8 years - Bangalore](https://careers.cisco.com/global/en/job/2026814/Software-Engineer-C-C-programmer-Linux-Python-Scripting-5-to-8-years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-26 | [Software Engineer: C/C++/Python & Layer 2 (L2), Layer 3 (L3), VXLAN \| 5 to 9yrs\| Bangalore](https://careers.cisco.com/global/en/job/2028666/Software-Engineer-C-C-Python-Layer-2-L2-Layer-3-L3-VXLAN-5-to-9yrs-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-22 | [Software Engineer](https://careers.cisco.com/global/en/job/2026331/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
-| 2026-10-22 | [Software Engineer](https://careers.cisco.com/global/en/job/2026817/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-22 | [Software Engineer](https://careers.cisco.com/global/en/job/2026818/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-19 | [Software Engineer - C/C++ Networking & Security](https://careers.cisco.com/global/en/job/2024167/Software-Engineer-C-C-Networking-Security) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-19 | [Software Engineering Technical Leader\| Go/Java/Python/C++ , AI, Securtiy Domain \| 8 to 14 Years \| Bangalore](https://careers.cisco.com/global/en/job/2027393/Software-Engineering-Technical-Leader-Go-Java-Python-C-AI-Securtiy-Domain-8-to-14-Years-Bangalore) | Bangalore, India | 2026-11-30 | Software Engineer |
@@ -345,6 +355,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-13 | [Software Engineer](https://careers.cisco.com/global/en/job/2027309/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-12 | [Software engineer](https://careers.cisco.com/global/en/job/2027739/Software-engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-05 | [Software Engineer](https://careers.cisco.com/global/en/job/2025032/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
+| 2026-10-05 | [Software Engineer - 5 to 8yrs - Java, CI/CD, Cloud Deployments](https://careers.cisco.com/global/en/job/2024519/Software-Engineer-5-to-8yrs-Java-CI-CD-Cloud-Deployments) | Bangalore, India | 2026-12-03 | Software Engineer |
 | 2026-10-05 | [Software Engineer - Cloud Native BNG Solution Testing, Scale & Performance, Python \| 4-8 years](https://careers.cisco.com/global/en/job/2025250/Software-Engineer-Cloud-Native-BNG-Solution-Testing-Scale-Performance-Python-4-8-years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-05 | [Software Engineer \| C or C++, Packet/Slow Path , L2& L3 Protocols \| Bangalore \| 5 to 7 years](https://careers.cisco.com/global/en/job/2025445/Software-Engineer-C-or-C-Packet-Slow-Path-L2-L3-Protocols-Bangalore-5-to-7-years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-10-05 | [Software Engineer \| C or C++, Packet/Slow Path , L2& L3 Protocols \| Bangalore \| 7 + to 10 years](https://careers.cisco.com/global/en/job/2025395/Software-Engineer-C-or-C-Packet-Slow-Path-L2-L3-Protocols-Bangalore-7-to-10-years) | Bangalore, India | 2026-11-30 | Software Engineer |
@@ -353,13 +364,14 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-09-30 | [Software Engineer, Silicon One Software- Customer Experience - SDK - L2/L3](https://careers.cisco.com/global/en/job/2015832/Software-Engineer-Silicon-One-Software-Customer-Experience-SDK-L2-L3) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-09-30 | [Software Engineering Technical Leader - Customer Experience / SDK - L2/L3, MPLS](https://careers.cisco.com/global/en/job/2015829/Software-Engineering-Technical-Leader-Customer-Experience-SDK-L2-L3-MPLS) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-09-29 | [Software Engineer](https://careers.cisco.com/global/en/job/2025525/Software-Engineer) | Bangalore, India | 2026-11-30 | Software Engineer |
-| 2026-09-28 | [Software Engineer \| GO Programming, Cloud-Native, PPPOE/IPOE, Microservices, DHCPV4/DHCPV6 \| 8-14 Years](https://careers.cisco.com/global/en/job/2025245/Software-Engineer-GO-Programming-Cloud-Native-PPPOE-IPOE-Microservices-DHCPV4-DHCPV6-8-14-Years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-09-23 | [Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)](https://careers.cisco.com/global/en/job/2022839/Software-Engineer-C-C-Python-scripting-L2-L3-Networking-5-9-Years) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-09-16 | [Software Engineer/Platform Engineer - Kubernetes + Golang/Python + AI (5+ Years)](https://careers.cisco.com/global/en/job/2024098/Software-Engineer-Platform-Engineer-Kubernetes-Golang-Python-AI-5-Years) | Bangalore, India | 2026-11-30 | Platform Engineer, Software Engineer |
 | 2026-09-11 | [Software Engineering Technical Leader - Devops/SRE, AWS, Python/Go - 9 - 14 years](https://careers.cisco.com/global/en/job/2023378/Software-Engineering-Technical-Leader-Devops-SRE-AWS-Python-Go-9-14-years) | Bangalore, India | 2026-11-30 | DevOps, SRE, Software Engineer |
 | 2026-09-02 | [Software Engineer - C Programming \| Linux \| Hardware Protocol - BLR , 8+ yrs](https://careers.cisco.com/global/en/job/2023643/Software-Engineer-C-Programming-Linux-Hardware-Protocol-BLR-8-yrs) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-09-01 | [Director, Software Engineering \| ( Enterprise Systems, ERP's & Supply Chain )](https://careers.cisco.com/global/en/job/2020964/Director-Software-Engineering-Enterprise-Systems-ERP-s-Supply-Chain) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-08-31 | [Senior Software Engineer - C/C++, IIoT Wireless & Satellite Networking \|8-12 years](https://careers.cisco.com/global/en/job/2016548/Senior-Software-Engineer-C-C-IIoT-Wireless-Satellite-Networking-8-12-years) | Bangalore, India | 2026-11-30 | Software Engineer |
+| 2026-08-26 | [Senior Site Reliability Engineer](https://careers.cisco.com/global/en/job/2015509/Senior-Site-Reliability-Engineer) | Bangalore, India | 2026-12-03 | Site Reliability |
+| 2026-07-31 | [Software Engineering Technical Leader - 12+yrs - C/C++, Wireless, Linux/RTOS/Networking OS internals](https://careers.cisco.com/global/en/job/2017385/Software-Engineering-Technical-Leader-12-yrs-C-C-Wireless-Linux-RTOS-Networking-OS-internals) | Bangalore, India | 2026-12-03 | Software Engineer |
 | 2026-07-19 | [Software Engineer, Delivery Platform](https://careers.cisco.com/global/en/job/2017487/Software-Engineer-Delivery-Platform) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-06-03 | [Senior Software Engineer - C/C++ Networking & Security](https://careers.cisco.com/global/en/job/2011857/Senior-Software-Engineer-C-C-Networking-Security) | Bangalore, India | 2026-11-30 | Software Engineer |
 
@@ -424,11 +436,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
-| 2026-11-17 | [Senior Manager , Software Engineering- AI/RAG Platform (Gaia)](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Senior-Manager---Software-Engineering_R05095-1) | Bangalore - India (Office) | 2026-11-30 | Software Engineer |
+| 2026-11-18 | [Senior Manager , Software Engineering- AI/RAG Platform (Gaia)](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Senior-Manager---Software-Engineering_R05095-1) | Bangalore - India (Office) | 2026-11-30 | Software Engineer |
 | 2026-11-06 | [Staff Software Engineer](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Cohesity---Bangalore---Elnath/Software-Engineer--Storage-Filesystem_R02376) | Cohesity - Bangalore - Elnath | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer — Active Directory Internals & Directory Services](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Staff-Software-Engineer---Active-Directory-Internals---Directory-Services_R04803) | Bangalore - India (Office) | 2026-11-30 | Software Engineer |
 
-## Coinbase India (64)
+## Coinbase India (62)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -445,7 +457,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-09 | [Software Engineer-1, Money Movement](https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-11-09 | [Software Engineer, Wallets, Liquidity and Bridging Team](https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-11-09 | [Staff Software Engineer, AI Developer Productivity](https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842) | Remote - USA | 2026-11-28 | Software Engineer |
-| 2026-11-06 | [Senior Software Engineer (Institutional, USDC)](https://www.coinbase.com/careers/positions/8357772?gh_jid=8357772) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-11-06 | [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-11-06 | [Staff Software Engineer - Backend (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515) | Remote - Canada | 2026-11-28 | Software Engineer |
 | 2026-11-06 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850) | Remote - USA | 2026-11-28 | Software Engineer |
@@ -467,7 +478,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-09-28 | [Senior Software Engineer, Backend - Overseer (Platform)](https://www.coinbase.com/careers/positions/8238630?gh_jid=8238630) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-09-25 | [Staff Software Engineer (Platform - Financial Engineering)](https://www.coinbase.com/careers/positions/8204243?gh_jid=8204243) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-09-17 | [Senior Machine Learning Platform Engineer - Identity](https://www.coinbase.com/careers/positions/8211490?gh_jid=8211490) | Remote - USA | 2026-11-28 | Platform Engineer |
-| 2026-09-11 | [Senior Software Engineer (Institutional, Client Lifecycle)](https://www.coinbase.com/careers/positions/8193862?gh_jid=8193862) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-09-10 | [Senior Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-09-10 | [Senior Staff Software Engineer, Platform - IAM](https://www.coinbase.com/careers/positions/8155366?gh_jid=8155366) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2026-09-09 | [Senior Software Engineer, Core Infra Systems](https://www.coinbase.com/careers/positions/8172100?gh_jid=8172100) | Remote - USA | 2026-11-28 | Software Engineer |
@@ -497,10 +507,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-02-20 | [Staff Software Engineer, Frontend (Consumer - Advanced Trading)](https://www.coinbase.com/careers/positions/7629141?gh_jid=7629141) | Remote - USA | 2026-11-28 | Software Engineer |
 | 2025-12-19 | [Senior Software Engineer (EAA)](https://www.coinbase.com/careers/positions/7483221?gh_jid=7483221) | Remote - USA | 2026-11-28 | Software Engineer |
 
-## Crowdstrike (19)
+## Crowdstrike (20)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Sr. GTM AI Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-GTM-AI-Engineer--Remote-_R30294) | USA - Remote | 2026-12-03 | AI Engineer |
 | 2026-11-30 | [Sr. Engineering Manager - Site Reliability (Hybrid, London)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/United-Kingdom---London/Sr-Manager---Site-Reliability-Engineering--Hybrid--London-_R31124) | United Kingdom - London · Romania - Bucharest · Ireland - Remote | 2026-11-30 | Site Reliability |
 | 2026-11-26 | [Sr. Software Engineer - Mac Sensor (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-Mac-Sensor-Engineer--Hybrid-_R30143) | USA - Remote, CA | 2026-11-30 | Software Engineer |
 | 2026-11-25 | [DevOps Engineer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30874) | USA - Remote, CA | 2026-11-30 | DevOps |
@@ -521,14 +532,16 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Infrastructure Engineer III, TechOps CICD Image Management (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174) | USA - Remote | 2026-11-30 | Infrastructure Engineer |
 | - | [Sr. Software Engineer - Rust (Remote, IND)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Remote-KA/Sr-Software-Engineer---C-----Remote-_R23714) | India - Remote, KA | 2026-11-30 | Software Engineer |
 
-## Databricks (117)
+## Databricks (115)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002) | Bengaluru, India | 2026-12-03 | Solutions Architect |
+| 2026-12-02 | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002) | Mumbai, India | 2026-12-03 | Solutions Architect |
+| 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002) | London, United Kingdom | 2026-12-02 | Solutions Architect |
+| 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002) | Paris, France | 2026-12-02 | Solutions Architect |
 | 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002) | Amsterdam, Netherlands | 2026-12-02 | Solutions Architect |
 | 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002) | Berlin, Germany · Munich, Germany | 2026-12-02 | Solutions Architect |
-| 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002) | Paris, France | 2026-12-02 | Solutions Architect |
-| 2026-12-01 | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002) | London, United Kingdom | 2026-12-02 | Solutions Architect |
 | 2026-12-01 | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002) | United States | 2026-12-02 | Solutions Architect |
 | 2026-11-30 | [Solutions Architect (Pre-sales) - Kansai Region](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002) | Remote - Japan | 2026-11-30 | Solutions Architect |
 | 2026-11-23 | [Solutions Architect - Financial Services (Insurance)](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) | Illinois · Massachusetts · New Jersey +1 more | 2026-11-28 | Solutions Architect |
@@ -568,11 +581,8 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-15 | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) | Remote - Germany | 2026-11-28 | Solutions Architect |
 | 2026-10-13 | [Sr. Staff Security Software Engineer - Agentic Security Engineering](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) | Remote - California | 2026-11-28 | Software Engineer |
 | 2026-10-09 | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002) | San Francisco, California · Seattle, Washington | 2026-11-28 | Solutions Architect |
-| 2026-10-06 | [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8735545002) | Atlanta, Georgia · Remote - Colorado · Remote - Texas | 2026-11-28 | Solutions Architect |
 | 2026-10-06 | [Senior Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002) | Austin, Texas · Chicago, Illinois · Dallas, Texas +2 more | 2026-11-28 | Solutions Architect |
-| 2026-10-06 | [Solutions Architect - Retail, Consumer Goods, Travel & Hospitality](https://databricks.com/company/careers/open-positions/job?gh_jid=8615016002) | Central - United States · Northeast - United States · Remote - New York +1 more | 2026-11-28 | Solutions Architect |
 | 2026-10-02 | [Manager, Delivery Solutions Architects](https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002) | Sao Paulo, Brazil | 2026-11-28 | Solutions Architect |
-| 2026-09-30 | [Manager, Delivery Solutions Architects - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8821959002) | Illinois · Massachusetts · New York +2 more | 2026-11-28 | Solutions Architect |
 | 2026-09-30 | [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) | Bengaluru, India | 2026-11-28 | Software Engineer |
 | 2026-09-29 | [Delivery Solutions Architect - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002) | Georgia · Illinois · Massachusetts +3 more | 2026-11-28 | Solutions Architect |
 | 2026-09-28 | [Delivery Solutions Architect - Digital Native Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8736473002) | United States | 2026-11-28 | Solutions Architect |
@@ -603,7 +613,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-08-10 | [Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)](https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002) | United States | 2026-11-28 | Solutions Architect |
 | 2026-08-06 | [Delivery Solutions Architect - Oil & Gas](https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002) | Remote - Texas | 2026-11-28 | Solutions Architect |
 | 2026-08-05 | [Solutions Architect - Core FSI](https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002) | Mumbai, India | 2026-11-28 | Solutions Architect |
-| 2026-08-03 | [Solutions Architect - Digital Native Business, Named Accounts](https://databricks.com/company/careers/open-positions/job?gh_jid=8569640002) | Nevada · Remote - California · Remote - Colorado +2 more | 2026-11-28 | Solutions Architect |
 | 2026-07-28 | [Solutions Architect (Portuguese Speaking) Madrid Spain](https://databricks.com/company/careers/open-positions/job?gh_jid=8653583002) | Madrid | 2026-11-28 | Solutions Architect |
 | 2026-07-27 | [Solutions Architect - Communications, Media, Entertainment and Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002) | Remote - Colorado | 2026-11-28 | Solutions Architect |
 | 2026-07-27 | [Solutions Architect - Financial Services (Banking and Payments)](https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002) | Atlanta, Georgia · Chicago, Illinois · Dallas, Texas +2 more | 2026-11-28 | Solutions Architect |
@@ -667,7 +676,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-07-29 | [Senior Software Engineer II - Billing Engineering](https://www.digitalocean.com/careers/position/apply/?gh_jid=7986946) | Bengaluru | 2026-11-30 | Software Engineer |
 | 2026-06-12 | [Staff Software Engineer, Applied ML](https://www.digitalocean.com/careers/position/apply/?gh_jid=7986414) | Hyderabad | 2026-11-30 | Software Engineer |
 
-## DocuSign (18)
+## DocuSign (16)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -686,9 +695,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Software Engineer](https://careers.docusign.com/jobs/30385) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer](https://careers.docusign.com/jobs/30400) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer - Oracle Fusion Finance](https://careers.docusign.com/jobs/30364) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| - | [Software Engineer, Commerce Backend](https://careers.docusign.com/jobs/28864) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | - | [Sr. Manager, DevSecOps](https://careers.docusign.com/jobs/28780) | Bengaluru, India | 2026-11-30 | DevSecOps |
-| - | [Sr. Software Engineer, Commerce Backend](https://careers.docusign.com/jobs/28874) | Bengaluru, India | 2026-11-30 | Software Engineer |
 
 ## DoorDash (2)
 
@@ -697,7 +704,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-13 | [Solutions Architect, Business Technology Security](https://job-boards.greenhouse.io/doordashusa/jobs/8386180) | Atlanta, GA · Charlotte, NC · Tampa, FL +6 more | 2026-11-30 | Solutions Architect |
 | 2026-08-31 | [Solutions Architect, Total Rewards](https://job-boards.greenhouse.io/doordashusa/jobs/8166906) | United States - Remote | 2026-11-30 | Solutions Architect |
 
-## Dropbox (20)
+## Dropbox (18)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -718,25 +725,21 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-08 | [Principal Software Engineer, Product Engineering](https://jobs.dropbox.com/listing/8261911?gh_jid=8261911) | Remote - US: All locations | 2026-11-30 | Software Engineer |
 | 2026-10-08 | [Principal Software Engineer, Product Engineering](https://jobs.dropbox.com/listing/8261916?gh_jid=8261916) | Remote - Canada: Select locations | 2026-11-30 | Software Engineer |
 | 2026-04-28 | [Infrastructure Software Engineer](https://jobs.dropbox.com/listing/7758123?gh_jid=7758123) | Remote - Mexico | 2026-11-30 | Software Engineer |
-| 2026-02-16 | [Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/7172839?gh_jid=7172839) | Remote - Mexico | 2026-11-30 | Software Engineer |
 | 2025-07-16 | [Senior Infrastructure Software Engineer](https://jobs.dropbox.com/listing/6333181?gh_jid=6333181) | Remote - Poland | 2026-11-30 | Software Engineer |
-| 2025-01-03 | [Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/6449729?gh_jid=6449729) | Remote - Poland | 2026-11-30 | Software Engineer |
 
-## Druva (6)
+## Druva (2)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
-| 2026-11-16 | [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8814695002/?gh_jid=8814695002) | Pune, Maharashtra, India | 2026-11-30 | Software Engineer |
 | 2026-10-16 | [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8720275002/?gh_jid=8720275002) | Hyderabad, Andhra Pradesh, India | 2026-11-30 | Software Engineer |
-| 2026-08-04 | [Senior Staff Software Engineer](https://www.druva.com/why-druva/explore/careers/jobs/8564138002/?gh_jid=8564138002) | Pune, Maharashtra, India | 2026-11-30 | Software Engineer |
-| 2026-03-13 | [Senior Staff Software Engineer, Distributed Systems](https://www.druva.com/why-druva/explore/careers/jobs/8207141002/?gh_jid=8207141002) | Pune, Maharashtra, India | 2026-11-30 | Software Engineer |
 | 2025-12-09 | [Senior Staff Software Engineer - Engineering Escalations](https://www.druva.com/why-druva/explore/careers/jobs/8192672002/?gh_jid=8192672002) | Pune, Maharashtra, India | 2026-11-30 | Software Engineer |
-| 2025-04-03 | [Senior Staff Software Engineer (DataLake)](https://www.druva.com/why-druva/explore/careers/jobs/7892681002/?gh_jid=7892681002) | Pune, Maharashtra, India | 2026-11-30 | Software Engineer |
 
-## eBay (29)
+## eBay (31)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Opensearch Backend Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Opensearch-Backend-Engineer_R0076428) | Bengaluru, India | 2026-12-03 | Backend Engineer |
+| 2026-12-02 | [AI Engineer - AI & Automation](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/AI-Engineer---AI---Automation_R0077155) | Bengaluru, India | 2026-12-03 | AI Engineer |
 | 2026-11-23 | [Software Engineer 3](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer-3_R0072644) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-17 | [MTS 2, Software Engineer](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS-2--Software-Engineer_R0073026) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-12 | [Software Engineer - Cloud SRE](https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer---Cloud-SRE_R0076998) | Bengaluru, India | 2026-11-30 | SRE, Software Engineer |
@@ -807,9 +810,9 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) | Remote · United States of America | 2026-12-03 | Solutions Architect |
 | 2026-12-01 | [Backend Engineer (Go), Primitives: Workflow Engine](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) | Remote, United Kingdom | 2026-12-02 | Backend Engineer |
 | 2026-11-30 | [Intermediate Backend Engineer, Abuse Engineering](https://job-boards.greenhouse.io/gitlab/jobs/8950620002) | Remote, Canada | 2026-11-30 | Backend Engineer |
-| 2026-11-23 | [Applied AI Engineer, Enterprise AI](https://job-boards.greenhouse.io/gitlab/jobs/8940982002) | Bangalore, India | 2026-11-30 | AI Engineer, Applied AI |
 | 2026-11-20 | [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8957066002) | Remote, Canada | 2026-11-30 | Platform Engineer |
 | 2026-11-20 | [Senior Solutions Architect Operations Manager](https://job-boards.greenhouse.io/gitlab/jobs/8957097002) | Remote, Canada | 2026-11-30 | Solutions Architect |
 | 2026-11-18 | [Solutions Architect - SLED (East)](https://job-boards.greenhouse.io/gitlab/jobs/8941364002) | Remote, United States | 2026-11-30 | Solutions Architect |
@@ -883,7 +886,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Engineering-L2-Bengaluru-Vice President-Software Engineering](https://higher.gs.com/roles/181950) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [GBM - Prime Services Custody Engineering - Bengaluru - Vice President - Software Engineering](https://higher.gs.com/roles/183217) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [GBM - TxB Platform Eng - Bengaluru - Vice President - Software Engineering](https://higher.gs.com/roles/176088) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
-| - | [GBM-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/184878) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
+| - | [Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru](https://higher.gs.com/roles/185273) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
 | - | [Global Investment Research-Associate-Software Engineering](https://higher.gs.com/roles/188067) | Bengaluru, Karnataka, India · Singapore · Birmingham, West Midlands, England, U… | 2026-11-30 | Software Engineer |
 | - | [Software Engineer - Global Investment Research - Vice President](https://higher.gs.com/roles/187975) | Birmingham, West Midlands, England, United Kingdom · Greater London, England, U… | 2026-11-30 | Software Engineer |
 | - | [Software Engineer, Global Investment Research, Agentic Systems](https://higher.gs.com/roles/187976) | Dallas, TX, United States · New York, NY, United States · London, Greater Londo… | 2026-11-30 | Software Engineer |
@@ -907,7 +910,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/189478) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/189479) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 
-## Google (63)
+## Google (65)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -930,6 +933,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Senior Software Engineer, Google Enterprise Network](https://www.google.com/about/careers/applications/jobs/results/134562225502200518-senior-software-engineer-google-enterprise-network) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer, ML Compiler, Frameworks and Performance](https://www.google.com/about/careers/applications/jobs/results/141397531467621062-senior-software-engineer-ml-compiler-frameworks-and-performance) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer, Search AI Infra](https://www.google.com/about/careers/applications/jobs/results/102559582366114502-senior-software-engineer-search-ai-infra) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
+| - | [Senior Software Engineer, Windows Systems, Google Cloud M2VM](https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm) | Pune, Maharashtra, India · Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
 | - | [Senior Software Engineering Manager, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/109220521786122950-senior-software-engineering-manager-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Senior Staff Software Engineer, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112050766083957446-senior-staff-software-engineer-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Senior Staff Software Engineer, ML/Quality Search](https://www.google.com/about/careers/applications/jobs/results/109675655980819142-senior-staff-software-engineer-mlquality-search) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
@@ -941,9 +945,9 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Software Engineer III, Full Stack, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/101212497425375942-software-engineer-iii-full-stack-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer III, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112342031807718086-software-engineer-iii-infrastructure-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer III, Networking, GGN WANForms](https://www.google.com/about/careers/applications/jobs/results/109696625353335494-software-engineer-iii-networking-ggn-wanforms) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
+| - | [Software Engineer III, Networking, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/127964514711675590-software-engineer-iii-networking-google-cloud) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
 | - | [Software Engineer III, Security/Privacy, gTech Risk](https://www.google.com/about/careers/applications/jobs/results/130896050276704966-software-engineer-iii-securityprivacy-gtech-risk) | Hyderabad, Telangana, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer Manager II, Infrastructure](https://www.google.com/about/careers/applications/jobs/results/125423877273592518-software-engineer-manager-ii-infrastructure) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
-| - | [Software Engineer Manager, Google Cloud Business Platform](https://www.google.com/about/careers/applications/jobs/results/99642940942361286-software-engineer-manager-google-cloud-business-platform) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer, Fleet Analytics, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/141496697866855110-software-engineer-fleet-analytics-phd-early-career-2026) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer, Knowledge Catalog Data Products](https://www.google.com/about/careers/applications/jobs/results/75184274717713094-software-engineer-knowledge-catalog-data-products) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Software Engineer, Persistent Disk, PhD, Early Career, 2026](https://www.google.com/about/careers/applications/jobs/results/95785531123606214-software-engineer-persistent-disk-phd-early-career-2026) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
@@ -958,14 +962,15 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Software Engineering Manager, GCE Node, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/113096814327931590-software-engineering-manager-gce-node-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Solutions Architect, Industry Solutions, Healthcare and Life Sciences](https://www.google.com/about/careers/applications/jobs/results/93875038234518214-solutions-architect-industry-solutions-healthcare-and-life-sciences) | Bengaluru, Karnataka, India · Gurugram, Haryana, India | 2026-11-30 | Solutions Architect |
 | - | [Staff Software Engineer, Cloud AI Gemini Enterprise](https://www.google.com/about/careers/applications/jobs/results/123542917821145798-staff-software-engineer-cloud-ai-gemini-enterprise) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
-| - | [Staff Software Engineer, Core, Code Search](https://www.google.com/about/careers/applications/jobs/results/101867916537799366-staff-software-engineer-core-code-search) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Enterprise Product Architecture, Core](https://www.google.com/about/careers/applications/jobs/results/113355370553844422-staff-software-engineer-enterprise-product-architecture-core) | Hyderabad, Telangana, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, GCBP CORE (Customer/Ordering/Revenue Engineering)](https://www.google.com/about/careers/applications/jobs/results/78185965083861702-staff-software-engineer-gcbp-core-customerorderingrevenue-engineering) | Hyderabad, Telangana, India · Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/112072232559092422-staff-software-engineer-google-cloud) | Bengaluru, Karnataka, India · Hyderabad, Telangana, India | 2026-11-30 | Software Engineer |
+| - | [Staff Software Engineer, Google Cloud, Applied AI, Commerce AI](https://www.google.com/about/careers/applications/jobs/results/81579039713567430-staff-software-engineer-google-cloud-applied-ai-commerce-ai) | Bengaluru, Karnataka, India | 2026-12-03 | Applied AI, Software Engineer |
 | - | [Staff Software Engineer, Google Distributed Cloud, Compute](https://www.google.com/about/careers/applications/jobs/results/85570429057409734-staff-software-engineer-google-distributed-cloud-compute) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Google SecOps](https://www.google.com/about/careers/applications/jobs/results/119011617802199750-staff-software-engineer-google-secops) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Infrastructure](https://www.google.com/about/careers/applications/jobs/results/133297092687733446-staff-software-engineer-infrastructure) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/133997893911487174-staff-software-engineer-infrastructure-google-cloud) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
+| - | [Staff Software Engineer, Infrastructure, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/90007449175499462-staff-software-engineer-infrastructure-google-cloud) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
 | - | [Staff Software Engineer, Machine Learning, Geo](https://www.google.com/about/careers/applications/jobs/results/104937753002549958-staff-software-engineer-machine-learning-geo) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Migration](https://www.google.com/about/careers/applications/jobs/results/84788943651775174-staff-software-engineer-migration) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer, Multimodal Search](https://www.google.com/about/careers/applications/jobs/results/118416391169548998-staff-software-engineer-multimodal-search) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
@@ -998,13 +1003,36 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-06-29 | [Senior DevOps Engineer](https://www.highradius.com/about/careers-list/?gh_jid=7707598003) | Hyderabad, Telangana, India | 2026-11-30 | DevOps |
 | 2026-04-22 | [Associate Architect - Site Reliability](https://www.highradius.com/about/careers-list/?gh_jid=7137932003) | Hyderabad, Telangana, India | 2026-11-30 | Site Reliability |
 
-## IBM (252)
+## IBM (247)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
-| 2026-12-01 | [AI Software Engineer, Digital Workforce-Python with Typescript/React](https://careers.ibm.com/careers/JobDetail?jobId=136506) | Multiple Cities · Hybrid | 2026-12-02 | Software Engineer |
+| 2026-12-03 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147247) | Bangalore, IN · Hybrid | 2026-12-03 | AI Engineer |
+| 2026-12-03 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142713) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
+| 2026-12-03 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142717) | Hyderabad, IN · Hybrid | 2026-11-30 | Site Reliability |
+| 2026-12-03 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142719) | Hyderabad, IN · Hybrid | 2026-11-30 | Site Reliability |
+| 2026-12-02 | [AI Platform Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147179) | SÃO PAULO, BR · Hybrid | 2026-12-03 | Platform Engineer, AI Platform |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139363) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139362) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139360) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139482) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139361) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139479) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139364) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139367) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138440) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Confluent - Staff Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147513) | Multiple Cities · Remote | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [DevOps Engineer - DWP](https://careers.ibm.com/careers/JobDetail?jobId=146622) | Multiple Cities · Hybrid | 2026-12-03 | DevOps |
+| 2026-12-02 | [DevOps Engineer - HMRC](https://careers.ibm.com/careers/JobDetail?jobId=146632) | Multiple Cities · Hybrid | 2026-12-03 | DevOps |
+| 2026-12-02 | [Entry Level Software Engineer 2027](https://careers.ibm.com/careers/JobDetail?jobId=146407) | Austin, US · Hybrid | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Integration & Backend Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147174) | SÃO PAULO, BR · Hybrid | 2026-12-03 | Backend Engineer |
+| 2026-12-02 | [Senior/Lead Agentic AI Engineer – Agent Orchestration & Conversational AI](https://careers.ibm.com/careers/JobDetail?jobId=147166) | SÃO PAULO, BR · Hybrid | 2026-12-03 | AI Engineer |
+| 2026-12-02 | [SRE Lead](https://careers.ibm.com/careers/JobDetail?jobId=147630) | SÃO PAULO, BR · Hybrid | 2026-12-03 | SRE |
 | 2026-12-01 | [AI Software Engineer, Digital Workforce-Python with Typescript/React](https://careers.ibm.com/careers/JobDetail?jobId=136505) | Multiple Cities · Hybrid | 2026-12-02 | Software Engineer |
+| 2026-12-01 | [AI Software Engineer, Digital Workforce-Python with Typescript/React](https://careers.ibm.com/careers/JobDetail?jobId=136506) | Multiple Cities · Hybrid | 2026-12-02 | Software Engineer |
+| 2026-12-01 | [AI Software Engineer, Digital Workforce-Python with Typescript/React](https://careers.ibm.com/careers/JobDetail?jobId=136507) | Multiple Cities · Hybrid | 2026-12-03 | Software Engineer |
 | 2026-12-01 | [Confluent - Senior Software Engineer - Kafka](https://careers.ibm.com/careers/JobDetail?jobId=132718) | Multiple Cities · Remote | 2026-12-02 | Software Engineer |
+| 2026-12-01 | [Confluent - Staff Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=133661) | Multiple Cities · Remote | 2026-12-03 | Software Engineer |
 | 2026-12-01 | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=146996) | Multiple Cities · Hybrid | 2026-12-02 | Platform Engineer |
 | 2026-12-01 | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=146998) | Multiple Cities · Hybrid | 2026-12-02 | Platform Engineer |
 | 2026-12-01 | [Senior Software Engineer - Data Management](https://careers.ibm.com/careers/JobDetail?jobId=139495) | Bangalore, IN | 2026-11-30 | Software Engineer |
@@ -1013,14 +1041,12 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-30 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147244) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-11-30 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147246) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-11-30 | [Confluent - Staff Software Engineer - Infrastructure](https://careers.ibm.com/careers/JobDetail?jobId=130914) | Multiple Cities · Remote | 2026-12-02 | Software Engineer |
-| 2026-11-30 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=147347) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
+| 2026-11-30 | [Confluent - Staff Software Engineer II - Secure Compute](https://careers.ibm.com/careers/JobDetail?jobId=130917) | Multiple Cities · Remote | 2026-12-03 | Software Engineer |
 | 2026-11-30 | [Senior Cloud Security Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=137705) | Multiple Cities · Hybrid | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Senior Software Engineer - Confluent](https://careers.ibm.com/careers/JobDetail?jobId=146337) | Bangalore, IN · Remote | 2026-12-02 | Software Engineer |
 | 2026-11-30 | [Senior Staff Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=145462) | Hyderabad, IN · Hybrid | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Software Engineer - Data & AI Products](https://careers.ibm.com/careers/JobDetail?jobId=139590) | Bangalore, IN · Hybrid | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Software Engineer - Data & AI Products](https://careers.ibm.com/careers/JobDetail?jobId=139591) | Bangalore, IN · Hybrid | 2026-12-02 | Software Engineer |
-| 2026-11-30 | [Software Engineer - Data Management](https://careers.ibm.com/careers/JobDetail?jobId=139498) | Bangalore, IN | 2026-11-30 | Software Engineer |
-| 2026-11-28 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147249) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-11-27 | [AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147167) | Multiple Cities · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-11-27 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138297) | Hyderabad, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-27 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145752) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
@@ -1058,14 +1084,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-20 | [Applied AI Specialist - Fullstack JS](https://careers.ibm.com/careers/JobDetail?jobId=145934) | Multiple Cities · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144183) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144187) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144207) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144211) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145745) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145759) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145765) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145769) | CHENNAI, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145796) | CHENNAI, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145800) | GURGAON, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145801) | GURGAON, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145806) | GURGAON, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-20 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=145807) | GURGAON, IN · Hybrid | 2026-11-30 | Applied AI |
@@ -1082,8 +1105,8 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-19 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144175) | Kolkata, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-19 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=144179) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-19 | [Associate Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=140629) | Singapore, SG · Hybrid | 2026-11-30 | Platform Engineer |
+| 2026-11-19 | [Confluent - Senior Software Engineer - Stream Processing & Analytics](https://careers.ibm.com/careers/JobDetail?jobId=132730) | Multiple Cities · Remote | 2026-12-03 | Software Engineer |
 | 2026-11-19 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143969) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-19 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144263) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-19 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144266) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-19 | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142659) | Bangalore, IN · Hybrid | 2026-11-30 | Platform Engineer |
 | 2026-11-19 | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142662) | Bangalore, IN · Hybrid | 2026-11-30 | Platform Engineer |
@@ -1094,9 +1117,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-19 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=142816) | Multiple Cities · Hybrid | 2026-11-30 | Platform Engineer |
 | 2026-11-19 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=143534) | Kolkata, IN · Hybrid | 2026-11-30 | Platform Engineer |
 | 2026-11-18 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142551) | LUCKNOW, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-18 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143927) | Tempe, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-18 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=143774) | TUCSON, US · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-18 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143998) | CORAL GABLES, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-18 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138272) | Hyderabad, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-18 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=138445) | PUNE, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-18 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=143273) | CHENNAI, IN · Hybrid | 2026-11-30 | Applied AI |
@@ -1107,61 +1128,41 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-18 | [Software Engineer - Terraform Foundations](https://careers.ibm.com/careers/JobDetail?jobId=138604) | Multiple Cities · Hybrid | 2026-11-30 | Software Engineer |
 | 2026-11-18 | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144606) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
 | 2026-11-18 | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144611) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-18 | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144615) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
 | 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142549) | LUCKNOW, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144948) | PARAMUS, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143686) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
-| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143723) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
-| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143713) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
 | 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143706) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
-| 2026-11-17 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=143965) | Tempe, US · Hybrid | 2026-11-30 | Site Reliability |
+| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143713) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
+| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143723) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
+| 2026-11-17 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144948) | PARAMUS, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142724) | LUCKNOW, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144027) | Tempe, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144245) | Tempe, US · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144269) | Tempe, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144294) | Tempe, US · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-17 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=145026) | San Francisco, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-17 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135952) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-11-17 | [Confluent - Software Engineer (Full-Stack, UX-Focused) — Observability](https://careers.ibm.com/careers/JobDetail?jobId=140625) | Multiple Cities · Hybrid | 2026-11-30 | Software Engineer |
-| 2026-11-17 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144259) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
 | 2026-11-17 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144253) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
+| 2026-11-17 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144259) | Bangalore, IN · Hybrid | 2026-12-02 | DevOps |
 | 2026-11-17 | [Senior Consultant, AI Engineering](https://careers.ibm.com/careers/JobDetail?jobId=142608) | Denver, US · Hybrid | 2026-11-30 | AI Engineer |
-| 2026-11-17 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142713) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-17 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142717) | Hyderabad, IN · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-17 | [Site Reliability Engineering Professional](https://careers.ibm.com/careers/JobDetail?jobId=142719) | Hyderabad, IN · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-17 | [Software Engineer - Confluent Cloud Platform (United Kingdom)](https://careers.ibm.com/careers/JobDetail?jobId=122186) | Hursley, GB · Remote | 2026-11-30 | Software Engineer |
 | 2026-11-17 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=145105) | Plano, US · Hybrid | 2026-11-30 | Platform Engineer |
-| 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143569) | Lansing, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143732) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143738) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143748) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143777) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143815) | DURHAM, US · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143835) | Brookhaven, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=142569) | PUNE, IN · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-16 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=144351) | Brookhaven, US · Hybrid | 2026-11-30 | Site Reliability |
-| 2026-11-16 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=142728) | LUCKNOW, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Application Developer-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143653) | Irving, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136206) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
-| 2026-11-16 | [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144147) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144152) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144236) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Infrastructure Specialist-AWS DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144237) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143950) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143957) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=143962) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-16 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=144240) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141226) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-16 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=143701) | No City, US · Hybrid | 2026-11-30 | Platform Engineer |
 | 2026-11-13 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=142568) | PUNE, IN · Hybrid | 2026-11-30 | Site Reliability |
 | 2026-11-12 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139486) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-12 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139497) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-12 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139569) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-12 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140812) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-12 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140815) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-12 | [Infrastructure Specialist-Azure DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140816) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-12 | [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141222) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-12 | [Infrastructure Specialist-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=141230) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
+| 2026-11-12 | [Lead AWS Full Stack Engineer - eDV Clearance required](https://careers.ibm.com/careers/JobDetail?jobId=138921) | Multiple Cities · Hybrid | 2026-12-03 | Full Stack Engineer |
 | 2026-11-12 | [Senior Staff Software Engineer - Confluent Kafka Storage (Remote)](https://careers.ibm.com/careers/JobDetail?jobId=131606) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Confluent - Senior Software Engineer I - Observability](https://careers.ibm.com/careers/JobDetail?jobId=140643) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Software Engineer II - Performance Engineering](https://careers.ibm.com/careers/JobDetail?jobId=138139) | Bangalore, IN · Hybrid | 2026-11-30 | Software Engineer |
@@ -1191,27 +1192,25 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-07 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139477) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-07 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139539) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-07 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139556) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-07 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139565) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-07 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139572) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140245) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139366) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139381) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
+| 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139400) | Bangalore, IN · Hybrid | 2026-12-02 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139414) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139418) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139435) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139455) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139475) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139491) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
+| 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139526) | Bangalore, IN · Hybrid | 2026-12-03 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139528) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139549) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
 | 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139567) | Bangalore, IN · Hybrid | 2026-11-30 | Applied AI |
-| 2026-11-06 | [Applied AI Specialist-Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=139400) | Bangalore, IN · Hybrid | 2026-12-02 | Applied AI |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140205) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140236) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140238) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140248) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140250) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
-| 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140252) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140259) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Application Consultant-DevOps](https://careers.ibm.com/careers/JobDetail?jobId=140263) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-11-05 | [Confluent Senior Software Engineer II, Secure Compute](https://careers.ibm.com/careers/JobDetail?jobId=134475) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
@@ -1230,6 +1229,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-30 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136182) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-10-30 | [Software Engineer - Linux, KVM & OpenShift Virtualization (w/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139090) | Ehningen, DE · Hybrid | 2026-11-30 | Software Engineer |
 | 2026-10-28 | [AWS - DevOps Engineer - SC MOD Required](https://careers.ibm.com/careers/JobDetail?jobId=133854) | Multiple Cities · Hybrid | 2026-11-30 | DevOps |
+| 2026-10-28 | [Azure DevOps Engineer - SC MOD Required](https://careers.ibm.com/careers/JobDetail?jobId=133920) | Multiple Cities · Hybrid | 2026-12-03 | DevOps |
 | 2026-10-28 | [Confluent Staff Software Engineer - Kafka](https://careers.ibm.com/careers/JobDetail?jobId=135999) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
 | 2026-10-27 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135916) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-10-26 | [Application Consultant-Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=134451) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
@@ -1240,11 +1240,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-19 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135789) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-10-19 | [Technical Architect-Multi Cloud Site Reliability](https://careers.ibm.com/careers/JobDetail?jobId=129561) | Bangalore, IN · Hybrid | 2026-11-30 | Site Reliability |
 | 2026-10-16 | [Confluent - Staff Software Engineer - Control Plane Core Infrastructure](https://careers.ibm.com/careers/JobDetail?jobId=135232) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
-| 2026-10-16 | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=137412) | New York, US · Hybrid | 2026-11-30 | DevOps |
 | 2026-10-15 | [Confluent - Distributed Systems Software Engineer](https://careers.ibm.com/careers/JobDetail?jobId=132722) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
 | 2026-10-15 | [Senior Cyber Security Platform Engineer](https://careers.ibm.com/careers/JobDetail?jobId=135872) | Taguig City, PH · Hybrid | 2026-11-30 | Platform Engineer |
 | 2026-10-15 | [Solutions Architect](https://careers.ibm.com/careers/JobDetail?jobId=137038) | Multiple Cities · Hybrid | 2026-11-30 | Solutions Architect |
 | 2026-10-14 | [Senior Software Engineer - Confluent Cloud Platform](https://careers.ibm.com/careers/JobDetail?jobId=125740) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
+| 2026-10-13 | [Senior GenAI Architekt (m/w/d) für den Defense-Sektor](https://careers.ibm.com/careers/JobDetail?jobId=133893) | Multiple Cities · Hybrid | 2026-12-03 | GenAI |
 | 2026-10-12 | [Cloud & AI Engineer](https://careers.ibm.com/careers/JobDetail?jobId=136234) | Bangalore, IN · Hybrid | 2026-11-30 | AI Engineer |
 | 2026-10-07 | [Delivery Consultant - zDevOps](https://careers.ibm.com/careers/JobDetail?jobId=123592) | Bangalore, IN · Hybrid | 2026-11-30 | DevOps |
 | 2026-10-02 | [Confluent - Senior Software Engineer - Cloud Compute Platform](https://careers.ibm.com/careers/JobDetail?jobId=131516) | Multiple Cities · Remote | 2026-11-30 | Software Engineer |
@@ -1261,29 +1261,44 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | --- | --- | --- | --- | --- |
 | 2026-11-30 | [Product Manager - Platform Engineering](https://job-boards.greenhouse.io/inmobi/jobs/8420110) | Bangalore | 2026-11-30 | Platform Engineer |
 
-## Intuit (6)
+## Intuit (7)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
 | - | [Director, Software Engineering](https://jobs.intuit.com/job/bengaluru/director-software-engineering/27595/99388135520) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-software-engineer/27595/102882221616) | Bangalore, India | 2026-11-30 | Software Engineer |
+| - | [Senior Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-software-engineer/27595/104085225536) | Bangalore, India | 2026-12-03 | Software Engineer |
 | - | [Senior Staff Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-staff-software-engineer/27595/103413361248) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Senior Staff Software Engineer](https://jobs.intuit.com/job/bengaluru/senior-staff-software-engineer/27595/103560855392) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Full Stack Finance](https://jobs.intuit.com/job/bengaluru/staff-software-engineer-full-stack-finance/27595/99834291664) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer (SRE) - Business Intelligence](https://jobs.intuit.com/job/bengaluru/staff-software-engineer-sre-business-intelligence/27595/101619852720) | Bangalore, India | 2026-11-30 | SRE, Software Engineer |
 
-## JFrog (3)
+## JFrog (4)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [DevOps Tech Lead](https://join.jfrog.com/job/?job=8433182&gh_jid=8433182) | Bengaluru | 2026-12-03 | DevOps |
 | 2026-11-10 | [Solutions Architect, New Logo](https://join.jfrog.com/job/?job=8364130&gh_jid=8364130) | germany | 2026-12-02 | Solutions Architect |
 | 2026-10-29 | [Senior Professional Services DevOps Engineer](https://join.jfrog.com/job/?job=8285651&gh_jid=8285651) | Remote, US | 2026-11-28 | DevOps |
 | 2026-10-20 | [Professional Services DevOps Architect](https://join.jfrog.com/job/?job=8286457&gh_jid=8286457) | Remote, US | 2026-11-28 | DevOps |
 
-## JPMorgan Chase (74)
+## JPMorgan Chase (85)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Infrastructure Engineer III- F5 Load balancing](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812755) | Bengaluru, Karnataka, India | 2026-12-03 | Infrastructure Engineer |
+| 2026-12-03 | [Lead Software Engineer - Java Springboot with Cloud Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811930) | Hyderabad, Telangana, India | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Lead Software Engineer - Pyspark, AWS, Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786029) | Pune, Maharashtra, India | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Software Engineer III - .Net Core/Java and React/Angular with AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802823) | Pune, Maharashtra, India | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Software Engineer III Java Spring Kafka support](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812574) | Hyderabad, Telangana, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Director of Software Engineering - Java, AWS, React(UI)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812559) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765001) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Lead Software Engineer - Java/Python Full stack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809735) | Hyderabad, Telangana, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Lead Software Engineer Python AWS AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799994) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Security Operations Senior Associate - Applied AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812676) | Hyderabad, Telangana, India | 2026-12-03 | Applied AI |
+| 2026-12-02 | [Software Engineer II - Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812503) | Mumbai, Maharashtra, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer III - Learning Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805023) | Bengaluru, Karnataka, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Software Engineer III- React, TypeScript](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804266) | Mumbai, Maharashtra, India | 2026-12-03 | Software Engineer |
 | 2026-12-01 | [Applied AI ML Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805378) | Bengaluru, Karnataka, India | 2026-12-02 | Applied AI |
 | 2026-12-01 | [Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806746) | Hyderabad, Telangana, India | 2026-12-02 | Software Engineer |
 | 2026-12-01 | [Lead Software Engineer - Python, Kubernetes, Terraform, System Design, AI Agentic Skills](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808750) | Bengaluru, Karnataka, India | 2026-12-02 | Software Engineer |
@@ -1303,10 +1318,8 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-30 | [Senior Lead Software Engineer - Java, AWS, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804812) | Mumbai, Maharashtra, India | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Software Engineer II - Java/DevOps](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807410) | Bengaluru, Karnataka, India | 2026-11-30 | DevOps, Software Engineer |
 | 2026-11-30 | [Software Engineer III- ServiceNow QA Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800029) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
-| 2026-11-30 | [Software Engineer III-Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799173) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Software Engineer III-Docker/ECS/Kubernetes](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801176) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Sr Lead Software Engineer - Java, AWS, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804821) | Bengaluru, Karnataka, India | 2026-12-02 | Software Engineer |
-| 2026-11-29 | [Lead Software Engineer - SRE, DevOps, Platform Engineering](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801588) | Bengaluru, Karnataka, India | 2026-11-30 | DevOps, Platform Engineer, SRE, Software Engineer |
 | 2026-11-27 | [Applied AI ML Associate Senior](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806206) | Bengaluru, Karnataka, India | 2026-11-30 | Applied AI |
 | 2026-11-27 | [Director of Software Engineering - Data Engineering, PySpark/Spark, Databricks](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812421) | Bengaluru, Karnataka, India | 2026-11-30 | Software Engineer |
 | 2026-11-27 | [Infrastructure Engineer II -Kubernetes, Kafka and Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812490) | Bengaluru, Karnataka, India | 2026-11-30 | Infrastructure Engineer |
@@ -1516,12 +1529,12 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496) | Bengaluru, India | 2026-12-03 | Software Engineer |
 | 2026-12-01 | [Manager, Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323) | Bengaluru | 2026-12-02 | Site Reliability |
 | 2026-11-27 | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Senior Site Reliability Engineer - Kubernetes & AWS](https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907) | Bengaluru | 2026-11-30 | Site Reliability |
 | 2026-11-20 | [Senior Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-19 | [Principal Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102) | Bengaluru | 2026-11-30 | Software Engineer |
-| 2026-11-12 | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8263825?gh_jid=8263825) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-12 | [Staff Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Senior Software Engineer - Full Stack Developer](https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353) | Bengaluru, India | 2026-11-30 | Software Engineer |
@@ -1535,7 +1548,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-29 | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8323977?gh_jid=8323977) | Bengaluru, India | 2026-11-30 | Site Reliability |
 | 2026-10-27 | [Staff Software Engineer, Security Engineering](https://www.okta.com/company/careers/opportunity/8325962?gh_jid=8325962) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-10-22 | [Senior Software Engineer - (Java & System design)](https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376) | Bengaluru | 2026-11-30 | Software Engineer |
-| 2026-10-12 | [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-10-12 | [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916) | Bengaluru | 2026-11-30 | Software Engineer |
 | 2026-10-09 | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-10-08 | [Staff Software Engineer - Full Stack](https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-10-07 | [Staff Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386) | Bengaluru, India | 2026-11-30 | Software Engineer |
@@ -1545,7 +1558,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-01 | [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984) | Bengaluru, India | 2026-11-30 | Site Reliability |
 | 2026-09-30 | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975) | Bengaluru, India | 2026-11-30 | Site Reliability |
 | 2026-09-30 | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-09-30 | [Staff Software Engineer, OIN](https://www.okta.com/company/careers/opportunity/8239421?gh_jid=8239421) | Toronto, Ontario, Canada | 2026-11-30 | Software Engineer |
 | 2026-09-29 | [Staff Software Engineer, Lifecycle Management](https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-09-25 | [Senior Software Engineer Salesforce](https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-09-24 | [Principal UI Software Engineer](https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910) | Bengaluru, India | 2026-11-30 | Software Engineer |
@@ -1566,6 +1578,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-08-03 | [Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)](https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369) | Bengaluru, India | 2026-11-30 | SRE |
 | 2026-07-31 | [Staff Site Reliability Engineer, Federal (TS/SCI)](https://www.okta.com/company/careers/opportunity/8097489?gh_jid=8097489) | Maryland · Washington, DC | 2026-11-30 | Site Reliability |
 | 2026-07-20 | [Senior Software Engineer in Test, Federal Classified](https://www.okta.com/company/careers/opportunity/8069707?gh_jid=8069707) | Maryland · Washington, DC | 2026-11-30 | Software Engineer |
+| 2026-07-08 | [Principal Software Engineer in Test](https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905) | Bengaluru | 2026-12-03 | Software Engineer |
 | 2026-06-19 | [Software Engineering Manager - Core & Resilience Engineering](https://www.okta.com/company/careers/opportunity/8001002?gh_jid=8001002) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-06-18 | [Principal Software Engineer - macOS](https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-06-18 | [Staff Software Engineer - Windows](https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091) | Bengaluru, India | 2026-11-30 | Software Engineer |
@@ -1581,24 +1594,23 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2025-09-23 | [Manager, Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309) | Bengaluru, India | 2026-11-30 | Site Reliability |
 | 2025-02-28 | [Staff Site Reliability Engineer, Security- GCP](https://www.okta.com/company/careers/opportunity/6671260?gh_jid=6671260) | Bengaluru, India | 2026-11-30 | Site Reliability |
 
-## Omnissa (21)
+## Omnissa (20)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
-| 2026-11-30 | [Software Engineer/Senior SE- C\#.net Distributed System](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer-Senior-SE-Staff-Engineer--C-net_R-101683-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-26 | [Senior Engineer - DevOps & Platform Engineering (AI-Driven Developer Productivity) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Engineer----DevOps---Platform-Engineering--AI-Driven-Developer-Productivity----Bengaluru_R-102534-1) | Bengaluru, India | 2026-11-30 | DevOps, Platform Engineer |
-| 2026-11-20 | [Senior Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-101816-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-20 | [Software Engineer ( C\# .net)-Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer---C--net_R-101999-2) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-18 | [Senior Software Engineer - Java (Bengaluru)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-102184-2) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-18 | [Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-Technical-Staff-3_R-101860-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-12-03 | [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-of-Technical-Staff--C---Distributed-systems-_R-100949) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-12-01 | [Software Engineer/Senior SE- C\#.net Distributed System](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer-Senior-SE-Staff-Engineer--C-net_R-101683-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-11-27 | [Senior Engineer - DevOps & Platform Engineering (AI-Driven Developer Productivity) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Engineer----DevOps---Platform-Engineering--AI-Driven-Developer-Productivity----Bengaluru_R-102534-1) | Bengaluru, India | 2026-11-30 | DevOps, Platform Engineer |
+| 2026-11-21 | [Senior Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-101816-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-11-19 | [Senior Software Engineer - Java (Bengaluru)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Member-of-Technical-Staff_R-102184-2) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-11-19 | [Software Engineer (Java) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-Technical-Staff-3_R-101860-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-17 | [Senior Software Engineer](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Remote---California/Senior-Software-Engineer_R-101720) | Remote - California · Atlanta, Georgia Office | 2026-11-30 | Software Engineer |
-| 2026-11-12 | [Senior Software Engineer(C\# & .NET Framework) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Software-Engineer-C----NET-Framework----Bengaluru_R-102510-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-11-13 | [Senior Software Engineer(C\# & .NET Framework) - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Software-Engineer-C----NET-Framework----Bengaluru_R-102510-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
+| 2026-11-11 | [Software/Sr.Software Engineer - C\#.net](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Chennai-India/Software-SrSoftware-Engineer---C-net_R-101978) | Chennai, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Staff Engineer DevOps - Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Senior-Engineer-DevOps---Bengaluru_R-102315-1) | Bengaluru, India · Chennai, India | 2026-11-30 | DevOps |
 | 2026-11-10 | [Software Engineer (Platform/Backend) - UEM Reporting Pipeline](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Atlanta-Georgia-Office/Software-Engineer--Platform-Backend----UEM-Reporting-Pipeline_R-102431) | Atlanta, Georgia Office · Remote - Mexico · Remote - Canada | 2026-11-30 | Software Engineer |
-| 2026-11-10 | [Software/Sr.Software Engineer - C\#.net](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Chennai-India/Software-SrSoftware-Engineer---C-net_R-101978) | Chennai, India | 2026-11-30 | Software Engineer |
+| 2026-11-04 | [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/R-100949-Senior-Software-Engineer--C---Distributed-systems---Bengaluru_R-102202-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-04 | [Software Engineer (Platform/Backend) - ClickHouse](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer--Platform-Backend----ClickHouse_R-101972) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-03 | [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Member-of-Technical-Staff--C---Distributed-systems-_R-100949) | Bengaluru, India | 2026-11-30 | Software Engineer |
-| 2026-11-03 | [Senior Software Engineer (C\#, Distributed systems)- Bengaluru](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/R-100949-Senior-Software-Engineer--C---Distributed-systems---Bengaluru_R-102202-1) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | 2026-11-03 | [Staff DevOps Engineer](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Mountain-View-California-Office/Staff-DevOps-Engineer_R-101975) | Mountain View, California Office · Remote - California | 2026-11-30 | DevOps |
 | - | [Software Engineer - C++ Linux](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/India-Chennai-Office-One-Paramount/Software-Engineer---C---Linux_R-102321) | India-Chennai-Office-One Paramount | 2026-11-30 | Software Engineer |
 | - | [Software Engineer (Backend Engineer)](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer--Backend-Engineer-_R-101758) | Bengaluru, India | 2026-11-30 | Backend Engineer, Software Engineer |
@@ -1612,18 +1624,18 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
 | - | [Assoc Software Engineer II](https://careers.unitedhealthgroup.com/job/hyderabad/assoc-software-engineer-ii/34088/98761412144) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
+| - | [Associate Software Engineer II](https://careers.unitedhealthgroup.com/job/hyderabad/associate-software-engineer-ii/34088/98761412144) | Hyderabad, Telangana | 2026-12-03 | Software Engineer |
 | - | [Associate Software Engineering Manager](https://careers.unitedhealthgroup.com/job/hyderabad/associate-software-engineering-manager/34088/103973034528) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [DevOps Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/devops-engineer/34088/103108017136) | Bengaluru, Karnataka | 2026-11-30 | DevOps |
 | - | [Director Software Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/director-software-engineering/34088/102882853184) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
-| - | [Director Software Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/director-software-engineering/34088/104057297472) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
 | - | [Director Software Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/director-software-engineering/34088/104057297104) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
+| - | [Director Software Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/director-software-engineering/34088/104057297472) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
 | - | [Full Stack Engineer - Go, React, Javascript, Java-Springboot](https://careers.unitedhealthgroup.com/job/hyderabad/full-stack-engineer-go-react-javascript-java-springboot/34088/103062906384) | Hyderabad, Telangana | 2026-11-30 | Full Stack Engineer |
-| - | [Full Stack Engineer - Java](https://careers.unitedhealthgroup.com/job/hyderabad/full-stack-engineer-java/34088/101293195232) | Hyderabad, Telangana | 2026-11-30 | Full Stack Engineer |
 | - | [Lead Data Analyst (Scala, Pyspark, Azure Databricks, GenAI)](https://careers.unitedhealthgroup.com/job/hyderabad/lead-data-analyst-scala-pyspark-azure-databricks-genai/34088/101329852672) | Hyderabad, Telangana | 2026-11-30 | GenAI |
 | - | [Lead DevOps Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/lead-devops-engineer/34088/103402591680) | Bengaluru, Karnataka | 2026-11-30 | DevOps |
 | - | [Lead Full Stack Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer/34088/103051748592) | Hyderabad, Telangana | 2026-11-30 | Full Stack Engineer |
-| - | [Lead Full Stack Engineer - Data Structures and Algorithms](https://careers.unitedhealthgroup.com/job/bengaluru/lead-full-stack-engineer-data-structures-and-algorithms/34088/100921637056) | Bengaluru, Karnataka | 2026-11-30 | Full Stack Engineer |
 | - | [Lead Full Stack Engineer - Java](https://careers.unitedhealthgroup.com/job/noida/lead-full-stack-engineer-java/34088/101289988752) | Noida, Uttar Pradesh | 2026-11-30 | Full Stack Engineer |
+| - | [Lead Full Stack Engineer - Java and React](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer-java-and-react/34088/104107939520) | Hyderabad, Telangana | 2026-12-03 | Full Stack Engineer |
 | - | [Lead Full Stack Engineer - Java, React](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer-java-react/34088/101895870608) | Hyderabad, Telangana | 2026-11-30 | Full Stack Engineer |
 | - | [Lead Full Stack Engineer - Springboot,React,AWS](https://careers.unitedhealthgroup.com/job/hyderabad/lead-full-stack-engineer-springboot-react-aws/34088/103062906256) | Hyderabad, Telangana | 2026-11-30 | Full Stack Engineer |
 | - | [Lead Software Engineer - AWS Contact Center Migrations](https://careers.unitedhealthgroup.com/job/hyderabad/lead-software-engineer-aws-contact-center-migrations/34088/103145008752) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
@@ -1631,15 +1643,12 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Principal Software Engineer](https://careers.unitedhealthgroup.com/job/chennai/principal-software-engineer/34088/103187558784) | Chennai, Tamil Nadu | 2026-11-30 | Software Engineer |
 | - | [Principal Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/principal-software-engineer/34088/102787386384) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [Senior Cloud Architect](https://careers.unitedhealthgroup.com/job/noida/senior-cloud-architect/34088/96491209552) | Noida, Uttar Pradesh | 2026-11-30 | Cloud Architect |
-| - | [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/senior-full-stack-engineer/34088/103973035056) | Bengaluru, Karnataka | 2026-11-30 | Full Stack Engineer |
 | - | [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/noida/senior-full-stack-engineer/34088/101293195664) | Noida, Uttar Pradesh | 2026-11-30 | Full Stack Engineer |
 | - | [Senior Full Stack Engineer](https://careers.unitedhealthgroup.com/job/noida/senior-full-stack-engineer/34088/102312593520) | Noida, Uttar Pradesh | 2026-11-30 | Full Stack Engineer |
 | - | [Senior Full Stack Engineer - .Net, C\#, Microservices, React, Angular](https://careers.unitedhealthgroup.com/job/bengaluru/senior-full-stack-engineer-net-c-microservices-react-angular/34088/99964592144) | Bengaluru, Karnataka | 2026-11-30 | Full Stack Engineer |
 | - | [Senior Quality Analyst - Selenium, Automation Testing, CICD and DevOps/ Rx Claims](https://careers.unitedhealthgroup.com/job/hyderabad/senior-quality-analyst-selenium-automation-testing-cicd-and-devops-rx-claims/34088/98247238624) | Hyderabad, Telangana | 2026-11-30 | DevOps |
-| - | [Senior Site Reliability Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/senior-site-reliability-engineer/34088/102269913552) | Hyderabad, Telangana | 2026-11-30 | Site Reliability |
 | - | [Senior Site Reliability Engineer - Splunk](https://careers.unitedhealthgroup.com/job/noida/senior-site-reliability-engineer-splunk/34088/102309592096) | Noida, Uttar Pradesh | 2026-11-30 | Site Reliability |
 | - | [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer/34088/102655299264) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
-| - | [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineer/34088/103981183200) | Chennai, Tamil Nadu | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer/34088/103359671664) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer - Devops](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-devops/34088/104057296496) | Hyderabad, Telangana | 2026-12-02 | DevOps, Software Engineer |
 | - | [Senior Software Engineer - ETL - Data Integration Engineering](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-etl-data-integration-engineering/34088/103981182880) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
@@ -1648,6 +1657,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Senior Software Engineer - Python, C, C++, Rust or GO](https://careers.unitedhealthgroup.com/job/noida/senior-software-engineer-python-c-c-rust-or-go/34088/103456905104) | Noida, Uttar Pradesh | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer - ServiceNow Development, Service Portal, Integrations, Scripting](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-servicenow-development-service-portal-integrations-scripting/34088/103103185632) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer I](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i/34088/104057297312) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
+| - | [Senior Software Engineer I](https://careers.unitedhealthgroup.com/job/pune/senior-software-engineer-i/34088/104068425520) | Pune, Maharashtra | 2026-12-03 | Software Engineer |
 | - | [Senior Software Engineer I - Java, React or NodeJS, Azure, AI](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineer-i-java-react-or-nodejs-azure-ai/34088/104057296640) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
 | - | [Senior Software Engineer II](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102267105104) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineer II](https://careers.unitedhealthgroup.com/job/bengaluru/senior-software-engineer-ii/34088/102572327392) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
@@ -1660,17 +1670,18 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Senior Software Engineer-Full Stack, API, AWS or Azure or GCP](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineer-full-stack-api-aws-or-azure-or-gcp/34088/103537533920) | Chennai, Tamil Nadu | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineering Lead](https://careers.unitedhealthgroup.com/job/chennai/senior-software-engineering-lead/34088/101422041168) | Chennai, Tamil Nadu | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/102787386144) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
+| - | [Senior Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead/34088/104113459936) | Hyderabad, Telangana | 2026-12-03 | Software Engineer |
 | - | [Senior Software Engineering Lead - OIC, HCM , APIs](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead-oic-hcm-apis/34088/101333215808) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [Senior Software Engineering Lead - Python or Go](https://careers.unitedhealthgroup.com/job/hyderabad/senior-software-engineering-lead-python-or-go/34088/104053681104) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
 | - | [Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineer/34088/100000201488) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
+| - | [Software Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineer/34088/104068425584) | Hyderabad, Telangana | 2026-12-03 | Software Engineer |
 | - | [Software Engineer - Conversational AI](https://careers.unitedhealthgroup.com/job/noida/software-engineer-conversational-ai/34088/104053681520) | Noida, Uttar Pradesh | 2026-12-02 | Software Engineer |
 | - | [Software Engineer - Data Engineer](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineer-data-engineer/34088/103051748528) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [Software Engineer (Azure, Devops Engineer)](https://careers.unitedhealthgroup.com/job/noida/software-engineer-azure-devops-engineer/34088/103184509296) | Noida, Uttar Pradesh | 2026-11-30 | DevOps, Software Engineer |
+| - | [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead/34088/104057297008) | Bengaluru, Karnataka | 2026-12-02 | Software Engineer |
 | - | [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead/34088/101597531376) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
 | - | [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead/34088/101856055776) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
-| - | [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead/34088/104057297008) | Bengaluru, Karnataka | 2026-12-02 | Software Engineer |
 | - | [Software Engineering Lead](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead/34088/102874035120) | Hyderabad, Telangana | 2026-12-02 | Software Engineer |
-| - | [Software Engineering Lead - DevOps, Java](https://careers.unitedhealthgroup.com/job/noida/software-engineering-lead-devops-java/34088/102301252144) | Noida, Uttar Pradesh | 2026-11-30 | DevOps, Software Engineer |
 | - | [Software Engineering Lead - Dot Net](https://careers.unitedhealthgroup.com/job/india/software-engineering-lead-dot-net/34088/102052353232) | India | 2026-11-30 | Software Engineer |
 | - | [Software Engineering Lead - Java](https://careers.unitedhealthgroup.com/job/noida/software-engineering-lead-java/34088/97617457664) | Noida, Uttar Pradesh | 2026-11-30 | Software Engineer |
 | - | [Software Engineering Lead - Java FSE](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-java-fse/34088/101597531360) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
@@ -1679,14 +1690,28 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Software Engineering Lead - Java, React, AWS](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-java-react-aws/34088/98348974736) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
 | - | [Software Engineering Lead - React, Python, Cloud, Gen AI](https://careers.unitedhealthgroup.com/job/bengaluru/software-engineering-lead-react-python-cloud-gen-ai/34088/102139055952) | Bengaluru, Karnataka | 2026-11-30 | Software Engineer |
 | - | [Software Engineering Lead - Springboot, Python, Kubernetes, Docker, Mongo DB](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-springboot-python-kubernetes-docker-mongo-db/34088/102009151632) | Hyderabad, Telangana | 2026-11-30 | Software Engineer |
+| - | [Software Engineering Lead- Salesforce Developer, AI Enabled](https://careers.unitedhealthgroup.com/job/hyderabad/software-engineering-lead-salesforce-developer-ai-enabled/34088/104068425424) | Hyderabad, Telangana | 2026-12-03 | Software Engineer |
 
-## Oracle (215)
+## Oracle (222)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348394) | India | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346325) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348292) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348044) | India · BENGALURU, KARNATAKA, India | 2026-11-30 | Site Reliability |
+| 2026-12-02 | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352278) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352428) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352393) | BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348327) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352431) | BENGALURU, KARNATAKA, India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348225) | India | 2026-12-03 | Software Engineer |
+| 2026-12-02 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348396) | India | 2026-12-03 | Software Engineer |
+| 2026-12-01 | [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352090) | BENGALURU, KARNATAKA, India | 2026-12-03 | Infrastructure Engineer |
 | 2026-12-01 | [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348628) | India | 2026-12-02 | Software Engineer |
 | 2026-12-01 | [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351677) | BENGALURU, KARNATAKA, India | 2026-12-02 | Software Engineer |
 | 2026-12-01 | [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351961) | BENGALURU, KARNATAKA, India | 2026-12-02 | Software Engineer |
+| 2026-12-01 | [Senior Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352091) | BENGALURU, KARNATAKA, India | 2026-12-03 | Site Reliability |
 | 2026-11-30 | [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351372) | NOIDA, UTTAR PRADESH, India · BENGALURU, KARNATAKA, India · PUNE, MAHARASHTRA,… | 2026-12-02 | Software Engineer |
 | 2026-11-30 | [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351816) | BENGALURU, KARNATAKA, India · NOIDA, UTTAR PRADESH, India | 2026-12-02 | Site Reliability |
 | 2026-11-30 | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350624) | BENGALURU, KARNATAKA, India | 2026-12-02 | Software Engineer |
@@ -1711,13 +1736,13 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-26 | [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351678) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-26 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349695) | India | 2026-11-30 | Software Engineer |
 | 2026-11-25 | [Applied AI Architect](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351471) | India · BENGALURU, KARNATAKA, India | 2026-11-30 | Applied AI |
-| 2026-11-25 | [Applied AI Architect for Oracle Fusion ERP and SCM](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351486) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Applied AI |
 | 2026-11-25 | [Data Systems Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351420) | BENGALURU, KARNATAKA, India | 2026-12-02 | Software Engineer |
 | 2026-11-25 | [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349130) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-25 | [Principal Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348330) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-25 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350036) | HYDERABAD, TELANGANA, India · BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-25 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348229) | India | 2026-11-30 | Software Engineer |
 | 2026-11-25 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348230) | India | 2026-11-30 | Software Engineer |
+| 2026-11-24 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351336) | India · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-12-03 | Site Reliability |
 | 2026-11-24 | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351029) | HYDERABAD, TELANGANA, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348812) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-24 | [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351364) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
@@ -1726,7 +1751,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-23 | [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351187) | BENGALURU, KARNATAKA, India | 2026-11-30 | Site Reliability |
 | 2026-11-23 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/340738) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-23 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348280) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
-| 2026-11-20 | [Lead Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351060) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-20 | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348619) | India | 2026-11-30 | Software Engineer |
 | 2026-11-20 | [Senior Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350293) | India · BENGALURU, KARNATAKA, India · NOIDA, UTTAR PRADESH, India | 2026-11-30 | Software Engineer |
 | 2026-11-19 | [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347132) | BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-11-30 | Software Engineer |
@@ -1750,14 +1774,13 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-17 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350749) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Software Engineer |
 | 2026-11-16 | [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344696) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-16 | [Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350731) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Infrastructure Engineer |
-| 2026-11-16 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348044) | India · BENGALURU, KARNATAKA, India | 2026-11-30 | Site Reliability |
 | 2026-11-16 | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349597) | India | 2026-11-30 | Software Engineer |
 | 2026-11-16 | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349608) | India | 2026-11-30 | Software Engineer |
 | 2026-11-16 | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350619) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-16 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350051) | India | 2026-11-30 | Infrastructure Engineer |
-| 2026-11-16 | [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350627) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-16 | [Senior Software Engineer, Core Infrastructure- OCI](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350730) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-15 | [Senior Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350567) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Site Reliability |
+| 2026-11-13 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350520) | India · HYDERABAD, TELANGANA, India | 2026-12-03 | Site Reliability |
 | 2026-11-13 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346250) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-13 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344441) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-12 | [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/344640) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
@@ -1766,9 +1789,9 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-12 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348282) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-12 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348283) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350289) | India · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-11-30 | Site Reliability |
+| 2026-11-11 | [Oracle Autonomous Database Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350290) | India · BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-12-03 | Site Reliability |
 | 2026-11-11 | [Principal Data Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350277) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-11-11 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347241) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Infrastructure Engineer |
-| 2026-11-10 | [Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350159) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-10 | [Principal Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350149) | India | 2026-11-30 | Software Engineer |
 | 2026-11-10 | [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350102) | India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-10 | [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350189) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Infrastructure Engineer |
@@ -1794,7 +1817,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-11-03 | [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349583) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-03 | [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349585) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-03 | [Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349586) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
-| 2026-11-03 | [Principal Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349475) | BENGALURU, KARNATAKA, India · HYDERABAD, TELANGANA, India | 2026-11-30 | Site Reliability |
 | 2026-11-03 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347857) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-03 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349626) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-11-03 | [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349604) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
@@ -1816,7 +1838,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-27 | [Principal Systems Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348937) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Software Engineer |
 | 2026-10-27 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347265) | India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-27 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348918) | India | 2026-11-30 | Infrastructure Engineer |
-| 2026-10-27 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348923) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-27 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348927) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-27 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348931) | India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-27 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346320) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Software Engineer |
@@ -1845,7 +1866,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-26 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348833) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-26 | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348834) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
 | 2026-10-26 | [Senior Manager, Core Infrastructure Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346313) | BENGALURU, KARNATAKA, India | 2026-11-30 | Infrastructure Engineer |
-| 2026-10-26 | [Senior Manager, Platform Software Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347929) | India | 2026-11-30 | Software Engineer |
 | 2026-10-26 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/342725) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-10-26 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346880) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-10-26 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346911) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
@@ -1872,7 +1892,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348234) | India | 2026-11-30 | Software Engineer |
 | 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348235) | India | 2026-11-30 | Software Engineer |
 | 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348236) | India | 2026-11-30 | Software Engineer |
-| 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348253) | India | 2026-11-30 | Software Engineer |
 | 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348254) | India | 2026-11-30 | Software Engineer |
 | 2026-10-21 | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348295) | BENGALURU, KARNATAKA, India | 2026-11-30 | Software Engineer |
 | 2026-10-19 | [Lead Principal Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347917) | BENGALURU, KARNATAKA, India · India | 2026-11-30 | Infrastructure Engineer |
@@ -1936,10 +1955,11 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Staff IT Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-022998) | Office - India - Bangalore Bagmane Tech Park | 2026-11-30 | Software Engineer |
 | - | [Staff Site Reliability Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-Site-Reliability-Engineer_JR-022397) | Office - India - Bangalore Bagmane Tech Park | 2026-11-30 | Site Reliability |
 
-## PayPal (8)
+## PayPal (9)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [Senior Software Engineer - Backend (Java))](https://paypal.eightfold.ai/careers?pid=274922260677&domain=paypal.com) | Chennai, Tamil Nadu, India · Bangalore, Karnataka, India | 2026-12-03 | Software Engineer |
 | 2026-11-26 | [Sr Software Engineer - Java ( MuleSoft/Informatica)](https://paypal.eightfold.ai/careers?pid=274923544512&domain=paypal.com) | Bangalore, Karnataka, India | 2026-11-30 | Software Engineer |
 | 2026-11-26 | [Staff Software Engineer](https://paypal.eightfold.ai/careers?pid=274923541872&domain=paypal.com) | Bangalore, Karnataka, India | 2026-11-30 | Software Engineer |
 | 2026-11-26 | [Staff Software Engineer, Back End](https://paypal.eightfold.ai/careers?pid=274923420762&domain=paypal.com) | Bangalore, Karnataka, India · Chennai, Tamil Nadu, India | 2026-11-30 | Software Engineer |
@@ -2001,7 +2021,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-09-04 | [Site Reliability Engineer - On-Prem (4 to 12 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001753-site-reliability-engineer-on-prem-4-to-12-years) | Bengaluru, Karnataka, India | 2026-11-28 | Site Reliability |
 | 2026-09-04 | [Site Reliability Engineer - On-Prem (4 to 8 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001770-site-reliability-engineer-on-prem-4-to-8-years) | Bengaluru, Karnataka, India | 2026-11-28 | Site Reliability |
 
-## Qualcomm (27)
+## Qualcomm (29)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -2032,6 +2052,8 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-06-24 | [AI Software Engineer – NPU/Hexagon DSP Kernel Optimization](https://careers.qualcomm.com/careers?pid=446719193740&domain=qualcomm.com) | Bangalore, India | 2026-11-30 | Software Engineer |
 | 2026-06-17 | [Engineer/ Sr Engineer/ Lead Sr Enginner, AI Platform Development](https://careers.qualcomm.com/careers?pid=446715641036&domain=qualcomm.com) | Bangalore, India | 2026-11-30 | AI Platform |
 | 2026-04-15 | [Senior engineer / Lead engineer - Linux Kernel Software engineer](https://careers.qualcomm.com/careers?pid=446718043315&domain=qualcomm.com) | Bangalore, India | 2026-11-30 | Software Engineer |
+| 2026-02-27 | [CPU Architecture Validation Infrastructure Engineer](https://careers.qualcomm.com/careers?pid=446715228264&domain=qualcomm.com) | Bangalore, India | 2026-12-03 | Infrastructure Engineer |
+| 2026-01-16 | [AI and DSP Applications Software Engineer](https://careers.qualcomm.com/careers?pid=446716241943&domain=qualcomm.com) | Hyderabad, Telangāna, India | 2026-12-03 | Software Engineer |
 
 ## Rippling (34)
 
@@ -2063,16 +2085,16 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Staff Software Engineer - Accounting Integrations](https://ats.rippling.com/rippling/jobs/865e199b-dc78-4b63-bb28-cdbee1ae6d4b) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - App Components](https://ats.rippling.com/rippling/jobs/bed8b350-ec70-4ae5-a7f6-6ad1c5739048) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Global Payroll](https://ats.rippling.com/rippling/jobs/7933da5c-86a8-4ec9-8974-e69e5ed2d76d) | Bangalore, India | 2026-11-30 | Software Engineer |
-| - | [Staff Software Engineer - Ledger](https://ats.rippling.com/rippling/jobs/ddf6a612-6f24-4ece-a211-3cfe4c5ca670) | San Francisco, CA, United States · Toronto, Canada, Remote · Boston, MA, United… | 2026-11-30 | Software Engineer |
+| - | [Staff Software Engineer - Ledger](https://ats.rippling.com/rippling/jobs/ddf6a612-6f24-4ece-a211-3cfe4c5ca670) | Washington, DC, United States, Remote · Toronto, Canada, Remote · Boston, MA, U… | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Payments](https://ats.rippling.com/rippling/jobs/27dcd84e-15e0-492d-87de-03a1a986f077) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - PEO](https://ats.rippling.com/rippling/jobs/a5d44d14-a0a0-4920-988b-ca513a51ccdc) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Rippling AI](https://ats.rippling.com/rippling/jobs/a85f4703-0d12-4148-adeb-075e78024248) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Rippling AI](https://ats.rippling.com/rippling/jobs/ff353c88-a860-4d95-9af5-1c99def25962) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer - Tax Platform](https://ats.rippling.com/rippling/jobs/0e488412-db51-4f4b-b3b2-5acd2b27a506) | Bangalore, India | 2026-11-30 | Software Engineer |
 | - | [Staff Software Engineer -Tax Setup](https://ats.rippling.com/rippling/jobs/a16529ca-3227-4c17-ac19-f72072ad32a3) | Bangalore, India | 2026-11-30 | Software Engineer |
-| - | [Staff Software Engineer, Payroll Calculation](https://ats.rippling.com/rippling/jobs/c5e31a2b-ae00-4389-9c80-a6e4f61dc603) | Toronto, Canada · Chicago, IL, United States · Austin, TX, United States +10 mo… | 2026-11-30 | Software Engineer |
+| - | [Staff Software Engineer, Payroll Calculation](https://ats.rippling.com/rippling/jobs/c5e31a2b-ae00-4389-9c80-a6e4f61dc603) | FL, United States, Remote · New York, NY, United States · Toronto, Canada +10 m… | 2026-11-30 | Software Engineer |
 
-## Rubrik (18)
+## Rubrik (17)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -2090,15 +2112,16 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2026-10-21 | [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724) | Bangalore | 2026-11-30 | AI Engineer |
 | 2026-10-21 | [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808) | Bangalore, India | 2026-11-30 | AI Engineer |
 | 2026-10-15 | [Senior AI Engineer - Enterprise Agentic Systems](https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834) | Bangalore | 2026-11-30 | AI Engineer |
-| 2026-10-13 | [Senior Software Engineer - Enterprise AI](https://www.rubrik.com/company/careers/departments/job.8273699?gh_jid=8273699) | Bangalore | 2026-11-30 | Software Engineer |
 | 2026-09-08 | [Global Solutions Architect](https://www.rubrik.com/company/careers/departments/job.8140609?gh_jid=8140609) | USA , Remote | 2026-11-30 | Solutions Architect |
 | 2026-09-01 | [Global Solutions Architect - Cloud](https://www.rubrik.com/company/careers/departments/job.8154541?gh_jid=8154541) | London, United Kingdom | 2026-11-30 | Solutions Architect |
 | 2026-08-31 | [Software Engineer - IAM](https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918) | Pune | 2026-11-30 | Software Engineer |
 
-## Salesforce (20)
+## Salesforce (22)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Software Engineering PMTS (Apache, Kafka, Terraform)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744) | India - Hyderabad | 2026-12-03 | Software Engineer |
+| 2026-12-03 | [Software Engineering, MTS (Backend)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272) | India - Hyderabad | 2026-12-03 | Software Engineer |
 | 2026-11-30 | [MTS/SMTS/LMTS/ Software Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413) | India - Hyderabad · India - Bangalore | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Senior Manager, Software Engineering -Workday Financials](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Manager--Software-Engineering--Workday-HCM-Financials---Integrations_JR363947) | India - Hyderabad · India - Bangalore | 2026-11-30 | Software Engineer |
 | 2026-11-30 | [Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1) | India - Hyderabad | 2026-11-30 | Software Engineer |
@@ -2257,7 +2280,7 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | 2025-11-07 | [Software Engineer, Data Orchestration](https://stripe.com/jobs/search?gh_jid=7230670) | N/A | 2026-11-28 | Software Engineer |
 | 2024-06-14 | [Backend Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=6042172) | US-Remote, Chicago, Seattle, San Francisco | 2026-11-28 | Backend Engineer |
 
-## Synopsys (6)
+## Synopsys (5)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
@@ -2265,7 +2288,6 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Microsoft 365 Platform Engineering, Staff](https://careers.synopsys.com/job/bengaluru/microsoft-365-platform-engineering-staff/44408/102931030688) | Bengaluru, India | 2026-11-30 | Platform Engineer |
 | - | [Senior Cloud Operations Engineer, Staff](https://careers.synopsys.com/job/hyderabad/senior-cloud-operations-engineer-staff/44408/101731559152) | Hyderabad, India | 2026-11-30 | Cloud Operations |
 | - | [Senior Staff Site Reliability Engineer](https://careers.synopsys.com/job/bengaluru/senior-staff-site-reliability-engineer/44408/101938929664) | Bengaluru, India | 2026-11-30 | Site Reliability |
-| - | [Site Reliability Engineer, Principal](https://careers.synopsys.com/job/united-states/site-reliability-engineer-principal/44408/102470445664) | - | 2026-11-30 | Site Reliability |
 | - | [Staff Software Engineer](https://careers.synopsys.com/job/bengaluru/staff-software-engineer/44408/93498496944) | Bengaluru, India | 2026-11-30 | Software Engineer |
 
 ## Twilio (12)
@@ -2304,23 +2326,30 @@ _Last checked 2026-12-02 (UTC). 1951 postings open at 76 companies. New postings
 | - | [Lead Specialty Software Engineer - Algorithmic Trading, Java](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---Algorithmic-Trading--Java_R-564520) | Bengaluru, India | 2026-11-30 | Software Engineer |
 | - | [Senior Specialty Software Engineer - Java, E-Trading](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Java--E-Trading_R-564518-1) | Hyderabad, India | 2026-11-30 | Software Engineer |
 
-## Zensar Technologies (15)
+## Workday (1)
 
 | Posted | Role | Location | First seen | Matched on |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [AI Platforms Engineer](https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1) | IND.Pune | 2026-12-03 | AI Platform |
+
+## Zensar Technologies (16)
+
+| Posted | Role | Location | First seen | Matched on |
+| --- | --- | --- | --- | --- |
+| 2026-12-03 | [Senior Java AWS Engineer(Open Banking Domain)](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153762) | Hyderabad, Telangana, India | 2026-12-03 | AWS Engineer |
+| 2026-12-02 | [AWS Cloud / DevOps Engineer (IaC, ECS Fargate & Observability)](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/152671) | Bangalore, Karnataka, India | 2026-12-03 | DevOps |
+| 2026-12-02 | [SRE](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154573) | Pune, Maharashtra, India | 2026-11-30 | SRE |
 | 2026-12-01 | [Azure Cloud Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151234) | Pune, Maharashtra, India | 2026-11-30 | Cloud Architect |
 | 2026-11-30 | [AES - DE - Agile - Azure Devops ALM Tool](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153282) | India | 2026-11-30 | DevOps |
 | 2026-11-30 | [AI Central - Devops AI](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151502) | India | 2026-12-02 | DevOps |
 | 2026-11-30 | [AI Central - Senior AI Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151475) | India | 2026-11-30 | AI Engineer |
 | 2026-11-30 | [AI Engineering Manager](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154375) | Pune, Maharashtra, India | 2026-11-30 | AI Engineer |
+| 2026-11-30 | [AI Platform Administrator](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154288) | India | 2026-12-03 | AI Platform |
 | 2026-11-30 | [Cloud Platform Engineers](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154504) | Pune, Maharashtra, India | 2026-11-30 | Platform Engineer |
 | 2026-11-30 | [Cloud Platform Engineers](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154505) | Pune, Maharashtra, India | 2026-11-30 | Platform Engineer |
-| 2026-11-30 | [DevOps, CI/CD and Test Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154506) | Pune, Maharashtra, India | 2026-11-30 | DevOps |
 | 2026-11-30 | [DevOps, DevSecOps Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154410) | Bangalore, Karnataka, India | 2026-11-30 | DevOps, DevSecOps |
 | 2026-11-30 | [Software Engineer - Senior/Team Lead](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/150905) | India | 2026-11-30 | Software Engineer |
-| 2026-11-30 | [SRE](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154573) | Pune, Maharashtra, India | 2026-11-30 | SRE |
 | 2026-11-26 | [SRE](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/145985) | India | 2026-11-30 | SRE |
-| 2026-11-23 | [Databricks Platform Engineer](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153319) | Pune, Maharashtra, India | 2026-11-30 | Platform Engineer |
 | 2026-11-19 | [GenAI Architect](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153546) | India | 2026-11-30 | GenAI |
 | 2026-11-09 | [Site Reliability Engineer (SRE) – Network & Infrastructure Automation- Pune - 8+ Years](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153061_2) | India | 2026-11-30 | Site Reliability, SRE |
 
