@@ -430,6 +430,7 @@ console.log('radar tests ok');
   assert.equal(describeVisa('Work from anywhere in the world.'), 'remote-anywhere');
   assert.equal(describeVisa('We are a fully remote company.'), 'remote');
   assert.equal(describeVisa('Build backend services in Go.'), 'no-mention');
+  assert.equal(describeVisa('We do not discriminate on age, citizenship or marital status.'), 'no-mention', 'equal-opportunity wording is not a requirement');
   assert.equal(visaTag({ location: 'Hybrid · Austin, TX', description: 'We offer visa sponsorship.' }), 'visa');
   assert.equal(visaTag({ location: 'Remote · Bengaluru, India; Remote · United States', description: 'No sponsorship.' }), '', 'a location that includes India is not abroad');
 }

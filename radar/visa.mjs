@@ -30,7 +30,8 @@ const NEGATIVE_SPONSOR = [
 const LOCAL_AUTH = [
   new RegExp(`\\b(?:authori[sz]ed|eligible|legally entitled|permitted|right) to work (?:in|for)\\b${GAP(40)}\\b(?:us|u\\.s\\.|usa|united states|uk|united kingdom|canada|germany|france|netherlands|ireland|australia|singapore|eu|european union|japan|uae)\\b`),
   new RegExp(`\\bmust (?:currently )?(?:reside|live|be located|be based|be a resident)\\b${GAP(25)}\\b(?:in|within)\\b`),
-  /\b(?:u\.?s\.? citizen|citizenship|security clearance|ts\/sci|permanent resident|green card)\b/,
+  // Not bare "citizenship": equal-opportunity boilerplate lists it as a protected trait.
+  /\b(?:u\.?s\.? citizens?(?: only|ship (?:is )?required)|citizenship (?:is )?required|must be a (?:u\.?s\.? |us )?citizen|active (?:secret|top secret|ts) clearance|security clearance (?:is )?required|ts\/sci)\b/,
 ];
 
 const VISA = [
@@ -58,7 +59,6 @@ const REMOTE_ANYWHERE = [
   new RegExp(`\\bremote\\b${GAP(15)}\\banywhere\\b`),
   /\banywhere in the world\b/,
   /\blocation[- ]independent\b/,
-  /\bglobally distributed\b/,
   new RegExp(`\\bremote\\b${GAP(20)}\\b(?:india|apac|asia)\\b`),
   /\bopen to (?:candidates|applicants|talent) (?:globally|from anywhere|worldwide|in india)\b/,
 ];
