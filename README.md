@@ -58,6 +58,21 @@ Add an entry to `tracked_companies` in `portals.yml`:
 
 The provider is picked from the URL. If `npm run validate` says no provider recognizes it, set `provider:` yourself (see `npm run providers -- --list`) or ask for a new provider.
 
+### Boards behind Cloudflare
+
+Some boards answer Node's TLS handshake with HTTP 429 and a `cf-mitigated` challenge. For those, add a `transport` key to the entry:
+
+```yaml
+- name: Example Co
+  careers_url: https://example.com/careers
+  transport: curl
+```
+
+- `curl` fetches every request for that board through the system curl (`curl.exe` on Windows). curl must be installed and on your PATH.
+- `auto` uses the normal transport and retries through curl only after a Cloudflare challenge.
+- Without the key, the normal transport is used.
+- Untested on GitHub Actions: Cloudflare may block datacenter IPs, so the daily scan can still fail for these boards.
+
 ## Layout
 
 | Path | Purpose |

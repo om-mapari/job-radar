@@ -1,6 +1,7 @@
 // Fetches every enabled entry through its provider and applies the title filter.
 // No AI, no writes: it returns plain results for state.mjs and report.mjs.
-import { makeHttpCtx } from '../providers/_http.mjs';
+import { isCloudflareChallenge, makeHttpCtx } from '../providers/_http.mjs';
+import { makeCurlCtx as defaultMakeCurlCtx } from './curl-transport.mjs';
 import { buildTitleFilter } from '../title-keywords.mjs';
 import { resolveProvider } from '../providers/_registry.mjs';
 import { withConnectionScope } from '../providers/_connection-scope.mjs';
@@ -8,13 +9,14 @@ import { boardTruncation } from '../lib/board-truncation.mjs';
 import { canonicalJobKey, normalizeUrl } from '../url-key.mjs';
 import { enabledEntries, entryTitleFilter, resolveSettings } from './config.mjs';
 import { buildLocationFilter } from './filters.mjs';
+import { visaTag } from './visa.mjs';
 
 /**
  * @typedef {object} EntryResult
  * @property {string} name        Entry name from portals.yml.
  * @property {string} provider    Provider id, or '' when none resolved.
  * @property {'ok'|'error'} status
- * @property {{key: string, title: string, url: string, company: string, location: string, posted: string, matchedOn: string, postedAt?: number}[]} jobs
+ * @property {{key: string, title: string, url: string, company: string, location: string, posted: string, matchedOn: string, visa: string, postedAt?: number}[]} jobs
  *   Postings that passed the filters. `posted` is the board's date (YYYY-MM-DD) or ''; `matchedOn` lists the positive keywords the title matched.
  * @property {number} fetched     Postings the provider returned before filtering.
  * @property {boolean} complete   True only when the whole board was read, so a missing posting may count as closed.
@@ -53,14 +55,37 @@ async function withDeadline(fn, ms) {
   }
 }
 
-async function runPool(items, limit, worker) {
+/**
+ * Run worker over items with `limit` lanes. `groupOf(item)` names the provider an
+ * item belongs to, and `groupLimits[group]` caps how many of that group run at
+ * once. A lane that finds every waiting item blocked sleeps until one finishes,
+ * so a capped provider never stops other providers from using the free lanes.
+ * Results come back in item order.
+ */
+export async function runPool(items, limit, worker, { groupOf = () => '', groupLimits = {} } = {}) {
   const out = new Array(items.length);
-  let next = 0;
+  const pending = items.map((item, index) => ({ item, index, group: groupOf(item) || '' }));
+  const running = new Map();
+  const sleepers = [];
+  const wakeAll = () => { for (const wake of sleepers.splice(0)) wake(); };
+  const canStart = (p) => !p.group || (running.get(p.group) ?? 0) < (groupLimits[p.group] ?? Infinity);
   const lanes = Array.from({ length: Math.min(Math.max(limit, 1), items.length) }, async () => {
     for (; ;) {
-      const idx = next++;
-      if (idx >= items.length) return;
-      out[idx] = await worker(items[idx], idx);
+      let at = -1;
+      for (; ;) {
+        if (pending.length === 0) return;
+        at = pending.findIndex(canStart);
+        if (at !== -1) break;
+        await new Promise((resolve) => sleepers.push(resolve));
+      }
+      const [p] = pending.splice(at, 1);
+      running.set(p.group, (running.get(p.group) ?? 0) + 1);
+      try {
+        out[p.index] = await worker(p.item, p.index);
+      } finally {
+        running.set(p.group, running.get(p.group) - 1);
+        wakeAll();
+      }
     }
   });
   await Promise.all(lanes);
@@ -80,8 +105,29 @@ function keywordMatchers(config, entry) {
   if (!Array.isArray(list)) return [];
   return list.filter((k) => typeof k === 'string' && k.trim()).map((k) => ({ keyword: k.trim(), test: buildTitleFilter({ positive: [k] }) }));
 }
+/**
+ * The request context for one entry. `transport: curl` sends every request through curl;
+ * `transport: auto` uses the normal transport and retries once through curl after a Cloudflare challenge.
+ * A curl failure (including a missing binary) is thrown by the request, so it becomes a normal per-company error.
+ */
+export function ctxForEntry(entry, makeCtx, makeCurlCtx) {
+  if (entry?.transport === 'curl') return makeCurlCtx({ base: makeCtx });
+  const ctx = makeCtx();
+  if (entry?.transport !== 'auto') return ctx;
+  let curl;
+  const wrap = (name) => async (...args) => {
+    try {
+      return await ctx[name](...args);
+    } catch (err) {
+      if (!isCloudflareChallenge(err)) throw err;
+      curl ??= makeCurlCtx({ base: makeCtx });
+      return curl[name](...args);
+    }
+  };
+  return { ...ctx, fetchJson: wrap('fetchJson'), fetchText: wrap('fetchText'), fetchResponse: wrap('fetchResponse') };
+}
 /** Scan one entry. Never throws: a failure becomes an `error` result. */
-export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx = makeHttpCtx } = {}) {
+export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx = makeHttpCtx, makeCurlCtx = defaultMakeCurlCtx } = {}) {
   const started = Date.now();
   const base = { name: entry.name, provider: '', status: 'error', jobs: [], fetched: 0, complete: false, note: '', ms: 0 };
   const done = (patch) => ({ ...base, ...patch, ms: Date.now() - started });
@@ -93,8 +139,8 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
     const filter = entryTitleFilter(config, entry);
     const locationOk = buildLocationFilter(config?.location_filter);
     const keywords = keywordMatchers(config, entry);
-    const ctx = { ...makeCtx(), titleWanted: (title) => filter(title) };
-    const raw = await withDeadline(() => provider.fetch(entry, ctx), timeoutMs ?? resolveSettings(config).company_timeout_seconds * 1000);
+    const ctx = { ...ctxForEntry(entry, makeCtx, makeCurlCtx), titleWanted: (title) => filter(title) };
+    const raw = await withDeadline(() => provider.fetch(entry, ctx), entry.timeout_seconds ? entry.timeout_seconds * 1000 : timeoutMs ?? resolveSettings(config).company_timeout_seconds * 1000);
     if (!Array.isArray(raw)) return done({ provider: provider.id, note: 'provider returned something other than a list' });
 
     const seen = new Set();
@@ -113,6 +159,7 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
         key, title, url, company: cleanText(job.company) || entry.name, location: cleanText(job.location),
         posted: postedDate(job.postedAt),
         matchedOn: keywords.filter((k) => k.test(title)).map((k) => k.keyword).join(', '),
+        visa: visaTag(job),
       };
       if (Number.isFinite(job.postedAt)) row.postedAt = job.postedAt;
       jobs.push(row);
@@ -145,9 +192,33 @@ export async function scanAll(config, providers, { only = [], onResult, makeCtx 
   const settings = resolveSettings(config);
   const wanted = only.map((n) => n.trim().toLowerCase()).filter(Boolean);
   const entries = enabledEntries(config).filter((e) => wanted.length === 0 || wanted.includes(String(e.name).trim().toLowerCase()));
-  return runPool(entries, settings.concurrency, async (entry) => {
+  // Start the slow boards first. With a fixed number of lanes, a board that
+  // starts last runs alone at the end and sets the total time. Results go back
+  // in config order so reports do not change.
+  const ranked = entries.map((entry, index) => ({ entry, index, weight: expectedWeight(entry) }))
+    .sort((a, b) => b.weight - a.weight || a.index - b.index);
+  // Some hosts (Workday, Eightfold) start refusing requests when many of their
+  // boards are read at the same moment, so settings.provider_limits caps those.
+  const groupOf = ({ entry }) => {
+    const resolved = resolveProvider(entry, providers);
+    return resolved && !('error' in resolved) ? resolved.provider.id : '';
+  };
+  const ordered = await runPool(ranked, settings.concurrency, async ({ entry }) => {
     const result = await scanEntry(entry, config, providers, { timeoutMs: settings.company_timeout_seconds * 1000, makeCtx });
     onResult?.(result);
     return result;
-  });
+  }, { groupOf, groupLimits: settings.provider_limits ?? {} });
+  const results = new Array(entries.length);
+  ranked.forEach(({ index }, k) => { results[index] = ordered[k]; });
+  return results;
+}
+
+/**
+ * A rough guess of how long an entry takes, used only to order the scan.
+ * Entries that raise their own timeout or page cap are the slow ones.
+ */
+export function expectedWeight(entry) {
+  const timeout = Number.isFinite(entry?.timeout_seconds) ? entry.timeout_seconds : 0;
+  const pages = Number.isFinite(entry?.max_pages) ? entry.max_pages : 0;
+  return timeout + pages * 5;
 }

@@ -10,6 +10,7 @@ export const DEFAULT_SETTINGS = {
   close_after_missed_runs: 2,
   keep_closed_days: 7,
   new_window_days: 7,
+  provider_limits: {},
 };
 
 const SETTING_RANGES = {
@@ -20,6 +21,8 @@ const SETTING_RANGES = {
   new_window_days: [1, 60],
 };
 
+/** Values accepted for an entry's transport key. Without the key, requests use the normal transport. */
+export const TRANSPORTS = ['curl', 'auto'];
 const TOP_LEVEL_KEYS = new Set(['title_filter', 'location_filter', 'tracked_companies', 'job_boards', 'settings']);
 
 /** Parse portals.yml. Throws a readable error when the file is missing or malformed. */
@@ -49,13 +52,14 @@ export function enabledEntries(config) {
   return list.filter((e) => e && typeof e === 'object' && e.enabled !== false);
 }
 
-/** Title matcher for an entry: its own title_filter keys replace the global ones. */
+/** Title matcher for an entry: its own positive list replaces the global one; its negative list is added to the global one. */
 export function entryTitleFilter(config, entry) {
   const global = config?.title_filter || {};
   const own = entry?.title_filter || {};
+  const list = (v) => (Array.isArray(v) ? v : []);
   return buildTitleFilter({
     positive: own.positive ?? global.positive,
-    negative: own.negative ?? global.negative,
+    negative: [...list(global.negative), ...list(own.negative)],
   });
 }
 
@@ -115,6 +119,15 @@ export function validateConfig(config, providers) {
     if (!settings || typeof settings !== 'object' || Array.isArray(settings)) errors.push('settings must be a mapping');
     else {
       for (const [key, value] of Object.entries(settings)) {
+        if (key === 'provider_limits') {
+          if (!value || typeof value !== 'object' || Array.isArray(value)) errors.push('settings.provider_limits must be a mapping of provider id to a whole number from 1 to 20');
+          else {
+            for (const [id, n] of Object.entries(value)) {
+              if (!Number.isInteger(n) || n < 1 || n > 20) errors.push(`settings.provider_limits.${id} must be a whole number from 1 to 20`);
+            }
+          }
+          continue;
+        }
         const range = SETTING_RANGES[key];
         if (!range) { warnings.push(`unknown setting "${key}" is ignored`); continue; }
         if (!Number.isInteger(value) || value < range[0] || value > range[1]) {
@@ -140,6 +153,12 @@ export function validateConfig(config, providers) {
       if (names.has(lower)) errors.push(`${label} is listed twice (also ${names.get(lower)})`);
       else names.set(lower, group);
       if (entry.enabled !== undefined && typeof entry.enabled !== 'boolean') errors.push(`${label}: enabled must be true or false`);
+      if (entry.transport !== undefined && !TRANSPORTS.includes(entry.transport)) {
+        errors.push(`${label}: transport must be one of ${TRANSPORTS.join(", ")} (got ${JSON.stringify(entry.transport)})`);
+      }
+      if (entry.timeout_seconds !== undefined && !(Number.isFinite(entry.timeout_seconds) && entry.timeout_seconds >= 10 && entry.timeout_seconds <= 1800)) {
+        errors.push(`${label}: timeout_seconds must be a number from 10 to 1800`);
+      }
       for (const key of ['careers_url', 'api']) {
         if (entry[key] === undefined) continue;
         let url = null;

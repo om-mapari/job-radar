@@ -3,11 +3,12 @@ import { mkdtempSync, readFileSync, existsSync, rmSync, writeFileSync } from 'no
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { validateConfig, loadConfig } from '../radar/config.mjs';
-import { postedDate, scanEntry } from '../radar/scanner.mjs';
+import { ctxForEntry, postedDate, scanEntry, scanAll, expectedWeight, runPool } from '../radar/scanner.mjs';
 import { runScan } from '../radar/run.mjs';
 import { applyRun, parseState, serializeState } from '../radar/state.mjs';
 import { csvCell, headingAnchor, mdText, mdUrl, renderAllOpen, renderCsv, renderReport, shortLocation } from '../radar/report.mjs';
 import { buildLocationFilter } from '../radar/filters.mjs';
+import { describeVisa, visaTag } from '../radar/visa.mjs';
 
 // A provider whose postings come from the entry itself, so no network is involved.
 const fake = {
@@ -259,7 +260,7 @@ try {
   assert.equal(st.stats.added, 0);
   assert.equal(st.rows[0].first_seen, '2026-03-01');
   assert.equal(st.rows[0].posted, '2026-02-20');
-  assert.match(serializeState(st.rows).split('\n')[0], /\tposted\tmatched_on$/);
+  assert.match(serializeState(st.rows).split('\n')[0], /\tposted\tmatched_on\tvisa$/);
 }
 // ---- report layout --------------------------------------------------------------
 {
@@ -272,9 +273,11 @@ try {
   assert.equal(csvCell('-1'), "'-1");
   assert.equal(csvCell('Pune, India'), '"Pune, India"');
   assert.equal(csvCell('Plain'), 'Plain');
-  const row = (o) => ({ key: o.key, source: o.source ?? 'Acme', company: o.source ?? 'Acme', title: o.title, url: `https://e.com/${o.key}`, location: o.location ?? 'Pune',
+  const row = (o) => ({
+    key: o.key, source: o.source ?? 'Acme', company: o.source ?? 'Acme', title: o.title, url: `https://e.com/${o.key}`, location: o.location ?? 'Pune',
     first_seen: o.first_seen ?? '2026-03-05', last_seen: '2026-03-05', status: o.status ?? 'open', missed: '0', miss_date: '', closed_at: o.closed_at ?? '', origin: o.origin ?? 'scan',
-    posted: o.posted ?? '', matched_on: o.matched_on ?? 'SRE' });
+    posted: o.posted ?? '', matched_on: o.matched_on ?? 'SRE'
+  });
   const rows = [
     row({ key: 'a', title: 'Old SRE', posted: '2026-01-02', origin: 'baseline', first_seen: '2026-03-01' }),
     row({ key: 'b', title: 'Fresh SRE', posted: '2026-03-04' }),
@@ -289,7 +292,7 @@ try {
   const info = { today: '2026-03-05', newWindowDays: 7, baseline: false, stats: {}, enabledNames: ['Acme', 'Big', 'Down'] };
   const md = renderReport(rows, results, info);
   const newPart = md.split('## Companies')[0];
-  assert.match(newPart, /\| First seen \| Posted \| Company \| Role \| Location \| Matched on \|/);
+  assert.match(newPart, /\| First seen \| Posted \| Company \| Role \| Location \| Matched on \| Visa \|/);
   assert.match(newPart, /\| 2026-03-05 \| 2026-03-04 \| Acme \| \[Fresh SRE\]/);
   assert.match(newPart, /\| 2026-03-05 \| - \| Acme \| \[Undated SRE\]/, 'no posted date shows a dash');
   assert.doesNotMatch(newPart, /Old SRE/, 'a baseline row is not new');
@@ -305,12 +308,128 @@ try {
   assert.ok(acme.indexOf('Fresh SRE') < acme.indexOf('Old SRE') && acme.indexOf('Old SRE') < acme.indexOf('Undated SRE'), 'newest posted first, undated last');
   assert.doesNotMatch(all, /Gone SRE/, 'closed postings are not in all-open.md');
   const csv = renderCsv(rows, results, info).trim().split('\n');
-  assert.equal(csv[0], 'first_seen,posted,company,title,location,matched_on,new,url');
+  assert.equal(csv[0], 'first_seen,posted,company,title,location,matched_on,visa,new,url');
   assert.equal(csv.length, 4, 'header plus the three open postings');
-  assert.equal(csv[1], '2026-03-05,2026-03-04,Acme,Fresh SRE,Pune,SRE,yes,https://e.com/b');
-  assert.match(csv[3], /^2026-03-01,2026-01-02,Acme,Old SRE,Pune,SRE,,https:/);
+  assert.equal(csv[1], '2026-03-05,2026-03-04,Acme,Fresh SRE,Pune,SRE,,yes,https://e.com/b');
+  assert.match(csv[3], /^2026-03-01,2026-01-02,Acme,Old SRE,Pune,SRE,,,https:/);
+}
+// ---- per-entry timeout_seconds ----------------------------------------------------
+{
+  const v = (t) => validateConfig({ title_filter: baseFilter, tracked_companies: [entry('A', [], { timeout_seconds: t })] }, providers);
+  assert.deepEqual(v(1000).errors, []);
+  assert.ok(v(5).errors.some((e) => /timeout_seconds must be/.test(e)));
+  assert.ok(v('x').errors.some((e) => /timeout_seconds must be/.test(e)));
+  const slow = { id: 'slow', async fetch() { await new Promise((r) => setTimeout(r, 300)); return []; } };
+  const cfg = { title_filter: baseFilter };
+  const quick = await scanEntry({ name: 'S', provider: 'slow' }, cfg, { slow }, { timeoutMs: 50 });
+  assert.equal(quick.status ?? quick.error ? 'err' : 'ok', 'err');
+  const ok = await scanEntry({ name: 'S', provider: 'slow', timeout_seconds: 10 }, cfg, { slow }, { timeoutMs: 50 });
+  assert.ok(!ok.error, 'entry timeout_seconds overrides the global timeout');
+}
+// ---- transport key ----------------------------------------------------------------
+{
+  const v = (transport) => validateConfig({ title_filter: baseFilter, tracked_companies: [entry('A', [], { transport })] }, providers);
+  assert.deepEqual(v('curl').errors, []);
+  assert.deepEqual(v('auto').errors, []);
+  assert.ok(v('wget').errors.some((e) => /transport must be one of curl, auto/.test(e)));
+  assert.ok(v(true).errors.some((e) => /transport must be one of/.test(e)));
+  assert.deepEqual(validateConfig({ title_filter: baseFilter, tracked_companies: [entry('A', [])] }, providers).errors, []);
+  const cfg = { title_filter: baseFilter };
+  const calls = [];
+  const fakeCurl = ({ base }) => { calls.push(base); return { curl: true }; };
+  const probe = fakeProvider();
+  function fakeProvider() { return { id: 'probe', async fetch(e, ctx) { return [{ title: 'Engineer', url: 'https://e.com/1', _ctx: ctx.curl ? 'curl' : 'node' }]; } }; }
+  const withProbe = new Map([['probe', probe]]);
+  const plain = await scanEntry({ name: 'P', provider: 'probe' }, cfg, withProbe, { timeoutMs: 5000, makeCtx, makeCurlCtx: fakeCurl });
+  assert.equal(plain.status, 'ok');
+  assert.equal(calls.length, 0, 'no transport key never builds a curl ctx');
+  const viaCurl = await scanEntry({ name: 'P', provider: 'probe', transport: 'curl' }, cfg, withProbe, { timeoutMs: 5000, makeCtx, makeCurlCtx: fakeCurl });
+  assert.equal(viaCurl.status, 'ok');
+  assert.deepEqual(calls, [makeCtx], 'curl ctx wraps the normal makeCtx');
+  // A curl failure (e.g. curl not installed) is an ordinary per-company error.
+  const missing = () => ({ async fetchJson() { throw new Error('curl not found'); } });
+  const needsCurl = { id: 'needs', async fetch(e, ctx) { await ctx.fetchJson('https://e.com'); return []; } };
+  const bad = await scanEntry({ name: 'B', provider: 'needs', transport: 'curl' }, cfg, new Map([['needs', needsCurl]]), { timeoutMs: 5000, makeCtx, makeCurlCtx: missing });
+  assert.equal(bad.status, 'error');
+  assert.match(bad.note, /curl not found/);
+  const throwsAtBuild = await scanEntry({ name: 'B', provider: 'needs', transport: 'curl' }, cfg, new Map([['needs', needsCurl]]), { timeoutMs: 5000, makeCtx, makeCurlCtx: () => { throw new Error('curl missing'); } });
+  assert.equal(throwsAtBuild.status, 'error');
+  // auto: retry through curl only after a Cloudflare challenge.
+  const challenge = Object.assign(new Error('HTTP 429'), { status: 429, cfMitigated: 'challenge' });
+  const nodeCtx = (err) => () => ({ async fetchJson() { throw err; } });
+  const curlOk = () => ({ async fetchJson() { return { via: 'curl' }; } });
+  assert.deepEqual(await ctxForEntry({ transport: 'auto' }, nodeCtx(challenge), curlOk).fetchJson('u'), { via: 'curl' });
+  await assert.rejects(ctxForEntry({ transport: 'auto' }, nodeCtx(new Error('boom')), curlOk).fetchJson('u'), /boom/);
+  await assert.rejects(ctxForEntry({}, nodeCtx(challenge), curlOk).fetchJson('u'), /429/);
 }
 // ---- loadConfig errors -----------------------------------------------------------
 assert.throws(() => loadConfig(path.join(tmpdir(), 'jr-does-not-exist.yml')), /not found/);
 
 console.log('radar tests ok');
+// ---- scan order: slow boards start first, results stay in config order -----
+{
+  assert.equal(expectedWeight({ name: 'a' }), 0);
+  assert.equal(expectedWeight({ name: 'a', timeout_seconds: 600, max_pages: 100 }), 1100);
+  const started = [];
+  const orderProvider = {
+    id: 'order',
+    async fetch(e) { started.push(e.name); return []; },
+  };
+  const orderProviders = new Map([['order', orderProvider]]);
+  const orderConfig = {
+    title_filter: baseFilter,
+    settings: { concurrency: 1 },
+    tracked_companies: [
+      { name: 'Fast', provider: 'order' },
+      { name: 'Slow', provider: 'order', timeout_seconds: 900 },
+      { name: 'Medium', provider: 'order', max_pages: 50 },
+    ],
+  };
+  const results = await scanAll(orderConfig, orderProviders, { makeCtx });
+  assert.deepEqual(started, ['Slow', 'Medium', 'Fast'], 'slow entries start first');
+  assert.deepEqual(results.map((r) => r.name), ['Fast', 'Slow', 'Medium'], 'results keep config order');
+}
+// ---- per-provider limits ----------------------------------------------------
+{
+  const items = [
+    { n: 'a1', g: 'a' }, { n: 'a2', g: 'a' }, { n: 'a3', g: 'a' },
+    { n: 'b1', g: 'b' }, { n: 'b2', g: 'b' }, { n: 'c1', g: '' },
+  ];
+  const live = { a: 0, b: 0 };
+  const peak = { a: 0, b: 0 };
+  const startedBeforeA3Done = [];
+  let a3Done = false;
+  const res = await runPool(items, 4, async (it) => {
+    if (it.g) { live[it.g]++; peak[it.g] = Math.max(peak[it.g], live[it.g]); }
+    if (!a3Done) startedBeforeA3Done.push(it.n);
+    await new Promise((r) => setTimeout(r, it.g === 'a' ? 20 : 5));
+    if (it.n === 'a3') a3Done = true;
+    if (it.g) live[it.g]--;
+    return it.n;
+  }, { groupOf: (it) => it.g, groupLimits: { a: 1 } });
+  assert.deepEqual(res, ['a1', 'a2', 'a3', 'b1', 'b2', 'c1'], 'results keep item order');
+  assert.equal(peak.a, 1, 'group a never runs more than one at a time');
+  assert.ok(peak.b >= 2, 'group b is not held back by the cap on a');
+  assert.ok(startedBeforeA3Done.includes('b2') && startedBeforeA3Done.includes('c1'), 'free lanes run other providers while a is capped');
+  const bad = validateConfig({ title_filter: baseFilter, settings: { provider_limits: { workday: 0 } }, tracked_companies: [entry('A', [])] }, providers);
+  assert.ok(bad.errors.some((e) => /provider_limits\.workday/.test(e)));
+  const good = validateConfig({ title_filter: baseFilter, settings: { provider_limits: { workday: 4 } }, tracked_companies: [entry('A', [])] }, providers);
+  assert.deepEqual(good.errors, []);
+  assert.deepEqual(good.warnings.filter((w) => /provider_limits/.test(w)), []);
+}
+
+// ---- visa hints ---------------------------------------------------------------
+{
+  assert.equal(visaTag({ location: 'Pune, India', description: 'We sponsor visas.' }), '', 'India postings are not checked');
+  assert.equal(visaTag({ location: '', description: 'We sponsor visas.' }), '', 'no location is not checked');
+  assert.equal(visaTag({ location: 'Austin, TX' }), 'unknown', 'no description');
+  assert.equal(describeVisa('Visa sponsorship is available for this role. Relocation assistance is provided.'), 'visa, relocation');
+  assert.equal(describeVisa('We are unable to provide visa sponsorship for this role.'), 'no-sponsorship');
+  assert.equal(describeVisa('No visa sponsorship. You must be authorized to work in the United States.'), 'no-sponsorship, local-auth-required');
+  assert.equal(describeVisa('This role does not offer sponsorship, but we do sponsor H-1B transfers elsewhere.'), 'no-sponsorship, visa', 'both signals are shown');
+  assert.equal(describeVisa('Work from anywhere in the world.'), 'remote-anywhere');
+  assert.equal(describeVisa('We are a fully remote company.'), 'remote');
+  assert.equal(describeVisa('Build backend services in Go.'), 'no-mention');
+  assert.equal(visaTag({ location: 'Hybrid · Austin, TX', description: 'We offer visa sponsorship.' }), 'visa');
+  assert.equal(visaTag({ location: 'Remote · Bengaluru, India; Remote · United States', description: 'No sponsorship.' }), '', 'a location that includes India is not abroad');
+}

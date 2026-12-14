@@ -94,14 +94,16 @@ export function renderReport(rows, results, info) {
     + `${count(fresh.length, 'new posting')} in the last ${count(newWindowDays, 'day')}, ${count(open.length, 'posting')} open now._`, '');
   out.push('Every open posting: [all-open.md](all-open.md). Searchable table: [openings.csv](openings.csv).', '');
   out.push('**Posted** is the date the job board gives (`-` when it gives none). **First seen** is the day this scanner first found the posting. '
-    + '**Matched on** is the title keyword that let the posting in.', '');
+    + '**Matched on** is the title keyword that let the posting in. '
+    + '**Visa** is filled only for postings outside India, from keywords in the job description: `visa`, `relocation`, `remote-anywhere`, `remote`, '
+    + '`no-sponsorship`, `local-auth-required`, `no-mention`, or `unknown` when the board gives no description. It is a hint, so read the posting.', '');
 
   out.push(`## New in the last ${count(newWindowDays, 'day')}`, '');
   if (fresh.length === 0) out.push(baseline ? '_Nothing yet. New postings will appear here from the next run._' : '_Nothing new._');
   else {
-    out.push('| First seen | Posted | Company | Role | Location | Matched on |', '| --- | --- | --- | --- | --- | --- |');
+    out.push('| First seen | Posted | Company | Role | Location | Matched on | Visa |', '| --- | --- | --- | --- | --- | --- | --- |');
     for (const r of fresh) {
-      out.push(`| ${r.first_seen} | ${dash(r.posted)} | ${mdText(r.company)} | ${link(r.title, r.url)} | ${dash(mdText(shortLocation(r.location)))} | ${dash(mdText(r.matched_on))} |`);
+      out.push(`| ${r.first_seen} | ${dash(r.posted)} | ${mdText(r.company)} | ${link(r.title, r.url)} | ${dash(mdText(shortLocation(r.location)))} | ${dash(mdText(r.matched_on))} | ${dash(mdText(r.visa))} |`);
     }
   }
   out.push('');
@@ -173,9 +175,9 @@ export function renderAllOpen(rows, results, info) {
   for (const source of sources) {
     const list = bySource.get(source).sort((a, b) => byPostedDesc(a, b) || a.title.localeCompare(b.title));
     out.push(`## ${mdText(source)} (${list.length})`, '');
-    out.push('| Posted | Role | Location | First seen | Matched on |', '| --- | --- | --- | --- | --- |');
+    out.push('| Posted | Role | Location | First seen | Matched on | Visa |', '| --- | --- | --- | --- | --- | --- |');
     for (const r of list) {
-      out.push(`| ${dash(r.posted)} | ${link(r.title, r.url)} | ${dash(mdText(shortLocation(r.location)))} | ${r.first_seen} | ${dash(mdText(r.matched_on))} |`);
+      out.push(`| ${dash(r.posted)} | ${link(r.title, r.url)} | ${dash(mdText(shortLocation(r.location)))} | ${r.first_seen} | ${dash(mdText(r.matched_on))} | ${dash(mdText(r.visa))} |`);
     }
     out.push('');
   }
@@ -192,7 +194,7 @@ export function csvCell(value) {
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
-export const CSV_COLUMNS = ['first_seen', 'posted', 'company', 'title', 'location', 'matched_on', 'new', 'url'];
+export const CSV_COLUMNS = ['first_seen', 'posted', 'company', 'title', 'location', 'matched_on', 'visa', 'new', 'url'];
 
 /** data/openings.csv: every open posting, newest first seen first. */
 export function renderCsv(rows, results, info) {
@@ -201,7 +203,7 @@ export function renderCsv(rows, results, info) {
   const lines = [CSV_COLUMNS.join(',')];
   for (const r of [...open].sort(byNewest)) {
     const isNew = freshIds.has(`${r.source}\u0000${r.key}`) ? 'yes' : '';
-    lines.push([r.first_seen, r.posted, r.company, r.title, r.location, r.matched_on, isNew, mdUrl(r.url) ? r.url : ''].map(csvCell).join(','));
+    lines.push([r.first_seen, r.posted, r.company, r.title, r.location, r.matched_on, r.visa, isNew, mdUrl(r.url) ? r.url : ''].map(csvCell).join(','));
   }
   return `${lines.join('\n')}\n`;
 }

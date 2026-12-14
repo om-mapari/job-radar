@@ -52,6 +52,7 @@ if (opts.help) {
 }
 
 try {
+  const startedAt = Date.now();
   const config = loadConfig(opts.config);
   const providers = await loadProviders(path.join(root, 'providers'));
   const run = await runScan({
@@ -70,6 +71,11 @@ try {
       console.log(`\n${r.name} (${r.jobs.length})`);
       for (const j of r.jobs) console.log(`  - ${j.title}${j.location ? ` [${j.location}]` : ''}${j.posted ? ` (posted ${j.posted})` : ''}${j.matchedOn ? ` {${j.matchedOn}}` : ''}\n    ${j.url}`);
     }
+  }
+  const slowest = [...run.results].filter((r) => Number.isFinite(r.ms)).sort((a, b) => b.ms - a.ms).slice(0, 12);
+  if (run.results.length > 5) {
+    console.log(`\nTotal time ${Math.round((Date.now() - startedAt) / 1000)}s for ${run.results.length} companies. Slowest:`);
+    for (const r of slowest) console.log(`  ${String(Math.round(r.ms / 1000)).padStart(5)}s  ${r.name} (${r.status}, ${r.fetched} read)`);
   }
   const failed = run.results.filter((r) => r.status !== 'ok').length;
   const open = run.rows.filter((r) => r.status === 'open').length;

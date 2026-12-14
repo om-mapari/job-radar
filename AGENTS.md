@@ -64,6 +64,7 @@ Providers are written upstream, not here, so every other install gets them too.
 1. `data/openings.md` lists it under "Could not check" with the reason.
 2. `npm run scan -- --dry-run --company "<name>"` to reproduce.
 3. Typical causes: the company moved to another job-board software (change `provider:` and `careers_url`), the board slug changed, or the provider broke because the site changed. The last one is fixed upstream, then synced.
+   If the failure is HTTP 429 with a `cf-mitigated` challenge, try `transport: curl` (or `auto`) on the entry. It needs curl installed. `radar/curl-transport.mjs` is our own file, not copied.
 4. Postings for a failed company are never closed, so no cleanup is needed.
 
 ## Operations
