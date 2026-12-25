@@ -47,6 +47,14 @@ npm run scan -- --company Name  # scan one company
 
 The first run on a fresh checkout is a baseline automatically, so the report is not flooded with every posting that is already open.
 
+## Experience cutoff
+
+Set `experience_filter.drop_at_or_above` in `portals.yml` to apply the same experience cutoff to all companies. At `5`, a stated overall requirement of five or more years hides a posting from the reports, while `4–8 years` stays visible. The scanner keeps open jobs in its state so changing the setting can bring a posting back into view. Openings with an unknown overall requirement stay visible, and the CSV shows `min_years` when the scanner found a clear minimum.
+
+The scanner reads available listing descriptions first. Where a provider has a detail reader, it uses the detail API or public job page over HTTP and caches successful lookups. For IBM, the scanner checks the job page’s Years of Experience field with Playwright when the search API has no clear minimum. The scheduled workflow installs Chromium. For local scans, run `npx playwright install --only-shell chromium` after installing the project dependencies.
+
+The scan uses public descriptions supplied by the board. It can also read public details from supported boards within the company scan budget. IBM’s short search previews leave its overall requirements unknown.
+
 ## Adding a company
 
 Add an entry to `tracked_companies` in `portals.yml`:

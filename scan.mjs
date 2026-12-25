@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { loadProviders } from './providers/_registry.mjs';
 import { loadConfig } from './radar/config.mjs';
 import { runScan } from './radar/run.mjs';
+import { meetsExperienceCutoff } from './radar/experience.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const HELP = `Usage: node scan.mjs [--baseline] [--dry-run] [--company <name>]... [--config <file>] [--data-dir <dir>]`;
@@ -68,8 +69,9 @@ try {
   if (opts.dryRun) {
     console.log('\nMatching postings (dry run, nothing written):');
     for (const r of run.results.filter((x) => x.status === 'ok')) {
-      console.log(`\n${r.name} (${r.jobs.length})`);
-      for (const j of r.jobs) console.log(`  - ${j.title}${j.location ? ` [${j.location}]` : ''}${j.posted ? ` (posted ${j.posted})` : ''}${j.matchedOn ? ` {${j.matchedOn}}` : ''}\n    ${j.url}`);
+      const jobs = r.jobs.filter((j) => !meetsExperienceCutoff({ min_years: String(j.minYears ?? '') }, config.experience_filter?.drop_at_or_above));
+      console.log(`\n${r.name} (${jobs.length})`);
+      for (const j of jobs) console.log(`  - ${j.title}${j.location ? ` [${j.location}]` : ''}${j.posted ? ` (posted ${j.posted})` : ''}${j.matchedOn ? ` {${j.matchedOn}}` : ''}\n    ${j.url}`);
     }
   }
   const slowest = [...run.results].filter((r) => Number.isFinite(r.ms)).sort((a, b) => b.ms - a.ms).slice(0, 12);
@@ -78,8 +80,8 @@ try {
     for (const r of slowest) console.log(`  ${String(Math.round(r.ms / 1000)).padStart(5)}s  ${r.name} (${r.status}, ${r.fetched} read)`);
   }
   const failed = run.results.filter((r) => r.status !== 'ok').length;
-  const open = run.rows.filter((r) => r.status === 'open').length;
-  console.log(`\n${run.results.length - failed}/${run.results.length} companies ok, ${open} postings open`
+  console.log(`\n${run.results.length - failed}/${run.results.length} companies ok, ${run.visibleOpen} postings open`
+    + `${config.experience_filter ? `, ${run.experienceHidden} hidden by experience` : ''}`
     + `${run.baseline ? ' (baseline recorded)' : `, ${run.stats.added + run.stats.reopened} new, ${run.stats.closed} closed`}`
     + `${opts.dryRun ? '' : `. Wrote ${path.relative(process.cwd(), run.reportPath) || run.reportPath}`}`);
   process.exit(failed === run.results.length ? 1 : 0);

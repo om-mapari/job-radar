@@ -9,6 +9,9 @@ import { applyRun, parseState, serializeState } from '../radar/state.mjs';
 import { csvCell, headingAnchor, mdText, mdUrl, renderAllOpen, renderCsv, renderReport, shortLocation } from '../radar/report.mjs';
 import { buildLocationFilter } from '../radar/filters.mjs';
 import { describeVisa, visaTag } from '../radar/visa.mjs';
+import { experienceYears, minRequiredYears } from '../radar/experience.mjs';
+import { loadProviders } from '../providers/_registry.mjs';
+import { ibmPageChecked } from '../radar/ibm-experience.mjs';
 
 // A provider whose postings come from the entry itself, so no network is involved.
 const fake = {
@@ -26,6 +29,222 @@ const makeCtx = () => ({});
 const job = (title, id = title) => ({ title, url: `https://example.com/jobs/${encodeURIComponent(id)}`, location: 'Remote' });
 const entry = (name, jobs, extra = {}) => ({ name, provider: 'fake', _jobs: jobs, ...extra });
 const baseFilter = { positive: ['engineer'], negative: ['intern'] };
+
+// ---- experience cutoff ------------------------------------------------
+{
+  for (const [text, expected] of [
+    ['6 to 10+ years', 6],
+    ['Years of Experience:5 - 10', 5],
+    ['Experience : 8+', 8],
+    ['3+ years required, 8+ years preferred', 3],
+    ['4–8 years of relevant experience', 4],
+    ['Between 3 and 5 years of professional experience', 3],
+    ['0-2 years', 0],
+    ['Relevant 1.5 to 2.5 years of experience.', 1.5],
+    ['At least five years of relevant software development experience.', 5],
+    ['Minimum of 4 years of relevant work experience, typically 5 years or more.', 4],
+    ["Bachelor's degree with 5+ years of software engineering experience or Master's degree with 3+ years.", 3],
+    ["Bachelor's degree with 5+ years of experience; or Master's degree with 3+ years; or a PhD with no previous professional experience.", 0],
+    ['5+ years of professional software development experience, including 1+ year using Linux.', 5],
+    ['Minimum Qualifications:\n2 years of relevant experience\nPreferred Qualifications:\n8 years of relevant experience', 2],
+    ['Preferred qualifications:\n8 years of professional experience', null],
+    ['5+ years of experience in Python', null],
+    ['8-10 years of relevant development experience.', 8],
+    ['Bachelor’s degree in a related field 7+ years of professional coding, at least a year using TypeScript', 7],
+    ['At least 4 years in a senior technical role and a minimum overall experience of 12+ years in UI software development.', 12],
+    ['5–8 years of experience in DevOps, Platform Engineering, or Site Reliability Engineering.', 5],
+    ['5+ years of development experience using Python', null],
+    ['Experience: 5 years in Python', null],
+    ['Looking for up to 5 years of relevant experience', null],
+    ['About 5 years of relevant experience', null],
+    ['5 years of experience, preferred.', null],
+    ['As a bank, we have more than 50 years of experience delivering value.', null],
+    ['We have been building software for over 20 years.', null],
+    ['Our 15 year warranty', null],
+    ['Our 25 years of experience serve customers worldwide.', null],
+    [undefined, null],
+  ]) assert.equal(minRequiredYears(text), expected, text);
+  assert.equal(experienceYears('4 years of experience', '6 to 10+ years'), 4);
+
+  const jobs = [
+    { ...job('Backend Engineer', 'required-five'), description: 'Years of Experience:5 - 10' },
+    { ...job('Backend Engineer', 'required-four'), description: '4–8 years of relevant experience' },
+    job('Backend Engineer', 'unknown'),
+  ];
+  const config = { title_filter: baseFilter, experience_filter: { drop_at_or_above: 5 }, tracked_companies: [entry('A', jobs)] };
+  for (const limit of [0, 2.5, '5', null]) {
+    assert.match(validateConfig({ ...config, experience_filter: { drop_at_or_above: limit } }, providers).errors[0], /positive whole number/);
+  }
+  const dataDir = mkdtempSync(path.join(tmpdir(), 'radar-experience-'));
+  try {
+    const run = await runScan({ config, providers, dataDir, makeCtx });
+    assert.equal(run.rows.filter((row) => row.status === 'open').length, 3);
+    assert.equal(run.visibleOpen, 2);
+    assert.equal(run.experienceHidden, 1);
+    assert.match(run.csv.split('\n')[0], /,min_years$/);
+    assert.doesNotMatch(run.csv, /required-five/);
+    assert.match(run.csv, /required-four,4\n/);
+    const higher = { ...config, experience_filter: { drop_at_or_above: 6 } };
+    const next = await runScan({ config: higher, providers, dataDir, makeCtx, dryRun: true });
+    assert.match(next.csv, /required-five,5\n/);
+    assert.equal(next.stats.reopened, 0);
+  } finally {
+    rmSync(dataDir, { recursive: true, force: true });
+  }
+
+  const oracle = {
+    id: 'oraclecloud',
+    fetch: async () => [{
+      title: 'Infrastructure Engineer',
+      url: 'https://example.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345705',
+    }],
+  };
+  const board = { name: 'Oracle', provider: oracle.id };
+  const catalog = new Map([[oracle.id, oracle]]);
+  let detailCalls = 0;
+  const detailCtx = () => ({
+    async fetchJson(url) {
+      detailCalls++;
+      assert.match(new URL(url).searchParams.get('finder'), /Id="345705",siteNumber=jobsearch/);
+      return { items: [{
+        ExternalResponsibilitiesStr: '<li>5+ years of professional software development experience, including 1+ year in infrastructure.</li>',
+        requisitionFlexFields: [{ Prompt: 'Years', Value: '6 to 10+ years' }],
+      }] };
+    },
+  });
+  const first = await scanEntry(board, config, catalog, { makeCtx: detailCtx });
+  assert.equal(first.jobs[0].minYears, 5);
+  const cache = new Map([[first.jobs[0].key, '5']]);
+  await scanEntry(board, config, catalog, { makeCtx: detailCtx, experienceCache: cache });
+  assert.equal(detailCalls, 1);
+  const failed = await scanEntry(board, config, catalog, { makeCtx: () => ({
+    fetchJson: async () => { throw new Error('detail unavailable'); },
+  }) });
+  assert.equal(failed.status, 'ok');
+  assert.equal(failed.jobs[0].minYears, undefined);
+}
+
+{
+  const applePage = (jobsData) => '<script>window.__staticRouterHydrationData = JSON.parse('
+    + JSON.stringify(JSON.stringify({ loaderData: { jobDetails: { jobsData } } })) + ');</script>';
+  const siemensField = (body) => '<div class="article__content__view__field tf_replaceFieldVideoTokens">'
+    + '<div class="article__content__view__field__value">' + body + '</div></div>';
+  const cases = [
+    {
+      id: 'apple',
+      baseUrl: 'https://jobs.apple.com/en-us/details/',
+      pages: [
+        ['200000001-0321', applePage({ jobNumber: '200000001-0321', minimumQualifications: 'Years of Experience:5 - 10' }), 5],
+        ['200000002-0321', applePage({ jobNumber: '200000002-0321', preferredQualifications: '8+ years of experience' }), '-'],
+        ['200000003-0321', applePage({ jobNumber: '200000001-0321', minimumQualifications: '5+ years of experience' }), undefined],
+      ],
+    },
+    {
+      id: 'avature',
+      baseUrl: 'https://jobs.siemens.com/en_US/externaljobs/JobDetail/',
+      pages: [
+        ['530549', '<div class="article__content__view__field__value">2 years of experience</div>'
+          + siemensField('<div>Build software.</div><div>10-12 years of experience is required.</div>'), 10],
+        ['531857', siemensField('<p>4 years of professional experience</p>'), 4],
+        ['531651', '<div class="article__content__view__field__value">8 years of experience</div>', undefined],
+      ],
+    },
+  ];
+  for (const { id, baseUrl, pages } of cases) {
+    const urls = pages.map(([posting]) => baseUrl + posting);
+    const provider = {
+      id,
+      fetch: async () => urls.map((url) => ({ ...job('Software Engineer'), url })),
+    };
+    const fetchText = async (url) => pages[urls.indexOf(url)][1];
+    const config = { title_filter: baseFilter, experience_filter: { drop_at_or_above: 5 } };
+    const result = await scanEntry({ name: id, provider: id }, config, new Map([[id, provider]]), {
+      makeCtx: () => ({ fetchText }),
+    });
+    assert.equal(result.status, 'ok');
+    assert.deepEqual(result.jobs.map((row) => row.minYears), pages.map((page) => page[2]));
+  }
+}
+
+{
+  const config = { title_filter: baseFilter, experience_filter: { drop_at_or_above: 5 } };
+  const url = 'https://www.google.com/about/careers/applications/jobs/results/123-software-engineer';
+  const provider = { id: 'google', fetch: async () => [{ ...job('Software Engineer'), url }] };
+  const catalog = new Map([[provider.id, provider]]);
+  let requests = 0;
+  const makeCtx = () => ({ async fetchText(requestUrl) {
+    assert.equal(requestUrl, url);
+    requests++;
+    return '<h3>Minimum qualifications:</h3><ul><li>5 years of experience in software development.</li></ul>'
+      + '<h3>Preferred qualifications:</h3><ul><li>4 years of experience in software development.</li></ul>'
+      + '<h3>About the job</h3><p>Work with our engineering team.</p>';
+  } });
+  const entry = { name: 'Google', provider: 'google' };
+  const result = await scanEntry(entry, config, catalog, { makeCtx });
+  assert.equal(result.jobs[0].minYears, 5);
+  const experienceCache = new Map([[result.jobs[0].key, '5']]);
+  await scanEntry(entry, config, catalog, { makeCtx, experienceCache });
+  assert.equal(requests, 1);
+}
+
+{
+  const catalog = await loadProviders(path.resolve(import.meta.dirname, '../providers'));
+  const board = { name: 'IBM', provider: 'ibm', max_pages: 1 };
+  const metadata = {
+    title: 'Software Engineer',
+    field_keyword_05: 'India',
+    field_keyword_08: 'Software Engineering',
+    field_keyword_17: 'Hybrid',
+    field_keyword_18: 'Professional',
+    field_keyword_19: 'Bangalore, IN',
+  };
+  const sources = [
+    { body: 'Build software with our team Experience: 5+ Years Role: Java Full Stack Developer', description: 'Build software.' },
+    { body: 'Build software Preferred Experience: 8 Years Role: Java Developer India Software Engineering Hybrid Professional Bangalore, IN • 8 years of experience' },
+    { description: 'Build software.' },
+  ];
+  const config = { title_filter: baseFilter, experience_filter: { drop_at_or_above: 5 }, tracked_companies: [board] };
+  let calls = 0;
+  const makeIbmCtx = () => ({
+    async fetchJson(url, options) {
+      calls++;
+      assert.equal(url, 'https://www-api.ibm.com/search/api/v2');
+      assert.ok(JSON.parse(options.body)._source.includes('body'));
+      return { hits: { hits: sources.map((source, i) => ({
+        _source: { ...metadata, ...source, url: 'https://careers.ibm.com/careers/JobDetail?jobId=' + (i + 1) },
+      })) } };
+    },
+    async enrichIbmExperience(pending) {
+      assert.deepEqual(pending.map(({ row }) => new URL(row.url).searchParams.get('jobId')), ['2', '3']);
+      pending[0].row.minYears = ibmPageChecked;
+      return 1;
+    },
+  });
+  const dataDir = mkdtempSync(path.join(tmpdir(), 'radar-ibm-experience-'));
+  try {
+    const run = await runScan({ config, providers: catalog, dataDir, makeCtx: makeIbmCtx, dryRun: true });
+    assert.equal(calls, 1);
+    const jobs = run.results[0].jobs;
+    assert.deepEqual(jobs.map((row) => row.minYears), [5, ibmPageChecked, undefined]);
+    assert.equal(run.experienceHidden, 1);
+    assert.equal(run.visibleOpen, 2);
+    assert.doesNotMatch(run.csv, /-page/);
+    const second = await scanEntry(board, config, catalog, {
+      experienceCache: new Map([[jobs[1].key, ibmPageChecked], [jobs[2].key, '-']]),
+      makeCtx: () => ({
+        ...makeIbmCtx(),
+        async enrichIbmExperience(pending) {
+          assert.deepEqual(pending.map(({ row }) => row.key), [jobs[2].key]);
+          pending[0].row.minYears = 5;
+          return 0;
+        },
+      }),
+    });
+    assert.deepEqual(second.jobs.map((row) => row.minYears), [5, ibmPageChecked, 5]);
+  } finally {
+    rmSync(dataDir, { recursive: true, force: true });
+  }
+}
 
 // ---- config validation -------------------------------------------------
 {
@@ -260,7 +479,7 @@ try {
   assert.equal(st.stats.added, 0);
   assert.equal(st.rows[0].first_seen, '2026-03-01');
   assert.equal(st.rows[0].posted, '2026-02-20');
-  assert.match(serializeState(st.rows).split('\n')[0], /\tposted\tmatched_on\tvisa$/);
+  assert.match(serializeState(st.rows).split('\n')[0], /\tposted\tmatched_on\tvisa\tmin_years$/);
 }
 // ---- report layout --------------------------------------------------------------
 {

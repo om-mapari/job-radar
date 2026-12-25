@@ -10,6 +10,8 @@ import { canonicalJobKey, normalizeUrl } from '../url-key.mjs';
 import { enabledEntries, entryTitleFilter, resolveSettings } from './config.mjs';
 import { buildLocationFilter } from './filters.mjs';
 import { visaTag } from './visa.mjs';
+import { minRequiredYears } from './experience.mjs';
+import { enrichExperience, withIbmExperienceBodies } from './experience-details.mjs';
 
 /**
  * @typedef {object} EntryResult
@@ -49,7 +51,7 @@ async function withDeadline(fn, ms) {
     }, ms);
   });
   try {
-    return await Promise.race([withConnectionScope(fn, { signal: controller.signal }), deadline]);
+    return await Promise.race([withConnectionScope(() => fn(controller.signal), { signal: controller.signal }), deadline]);
   } finally {
     clearTimeout(timer);
   }
@@ -127,7 +129,7 @@ export function ctxForEntry(entry, makeCtx, makeCurlCtx) {
   return { ...ctx, fetchJson: wrap('fetchJson'), fetchText: wrap('fetchText'), fetchResponse: wrap('fetchResponse') };
 }
 /** Scan one entry. Never throws: a failure becomes an `error` result. */
-export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx = makeHttpCtx, makeCurlCtx = defaultMakeCurlCtx } = {}) {
+export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx = makeHttpCtx, makeCurlCtx = defaultMakeCurlCtx, experienceCache = new Map() } = {}) {
   const started = Date.now();
   const base = { name: entry.name, provider: '', status: 'error', jobs: [], fetched: 0, complete: false, note: '', ms: 0 };
   const done = (patch) => ({ ...base, ...patch, ms: Date.now() - started });
@@ -140,11 +142,15 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
     const locationOk = buildLocationFilter(config?.location_filter);
     const keywords = keywordMatchers(config, entry);
     const ctx = { ...ctxForEntry(entry, makeCtx, makeCurlCtx), titleWanted: (title) => filter(title) };
-    const raw = await withDeadline(() => provider.fetch(entry, ctx), entry.timeout_seconds ? entry.timeout_seconds * 1000 : timeoutMs ?? resolveSettings(config).company_timeout_seconds * 1000);
+    const ibmBodies = config.experience_filter && provider.id === 'ibm' ? new Map() : null;
+    const providerCtx = ibmBodies ? withIbmExperienceBodies(ctx, ibmBodies) : ctx;
+    const budget = entry.timeout_seconds ? entry.timeout_seconds * 1000 : timeoutMs ?? resolveSettings(config).company_timeout_seconds * 1000;
+    const raw = await withDeadline(() => provider.fetch(entry, providerCtx), budget);
     if (!Array.isArray(raw)) return done({ provider: provider.id, note: 'provider returned something other than a list' });
 
     const seen = new Set();
     const jobs = [];
+    const experiencePending = [];
     let invalid = 0;
     for (const job of raw) {
       const url = absoluteHttpUrl(job?.url);
@@ -162,6 +168,14 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
         visa: visaTag(job),
       };
       if (Number.isFinite(job.postedAt)) row.postedAt = job.postedAt;
+      if (config.experience_filter) {
+        const cached = experienceCache.get(key);
+        const ibmBody = ibmBodies?.get(job.url.trim());
+        const years = provider.id === 'oraclecloud' ? null : minRequiredYears(ibmBody ?? job.description);
+        if (years !== null) row.minYears = years;
+        else if (cached !== undefined && !(ibmBodies && cached === '-')) row.minYears = cached;
+        else experiencePending.push({ row, description: job.description });
+      }
       jobs.push(row);
     }
 
@@ -175,6 +189,18 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
     if (keywordScoped) notes.push('read through keyword queries only');
     if (invalid) notes.push(`${invalid} posting${invalid === 1 ? '' : 's'} skipped (no title or valid URL)`);
     if (seen.size === 0) { complete = false; notes.push('board returned no postings'); }
+    const detailBudget = Math.min(60_000, budget - (Date.now() - started));
+    if (experiencePending.length && detailBudget > 0) {
+      try {
+        const failures = await withDeadline((signal) => enrichExperience(provider.id, experiencePending, ctx, signal, entry), detailBudget);
+        if (failures) notes.push(`${failures} experience details unavailable`);
+      } catch {
+        for (const { row } of experiencePending) {
+          if (row.minYears === undefined) row.minYears = '';
+        }
+        notes.push('experience detail time budget exhausted');
+      }
+    }
     return done({ provider: provider.id, status: 'ok', jobs, fetched: seen.size, complete, note: notes.join('; ') });
   } catch (err) {
     return done({ note: cleanText(err?.message || err) || 'unknown error' });
@@ -188,7 +214,7 @@ export async function scanEntry(entry, config, providers, { timeoutMs, makeCtx =
  * @param {{only?: string[], onResult?: (r: EntryResult) => void, makeCtx?: Function}} [opts]
  * @returns {Promise<EntryResult[]>}
  */
-export async function scanAll(config, providers, { only = [], onResult, makeCtx } = {}) {
+export async function scanAll(config, providers, { only = [], onResult, makeCtx, experienceCache = new Map() } = {}) {
   const settings = resolveSettings(config);
   const wanted = only.map((n) => n.trim().toLowerCase()).filter(Boolean);
   const entries = enabledEntries(config).filter((e) => wanted.length === 0 || wanted.includes(String(e.name).trim().toLowerCase()));
@@ -204,7 +230,9 @@ export async function scanAll(config, providers, { only = [], onResult, makeCtx 
     return resolved && !('error' in resolved) ? resolved.provider.id : '';
   };
   const ordered = await runPool(ranked, settings.concurrency, async ({ entry }) => {
-    const result = await scanEntry(entry, config, providers, { timeoutMs: settings.company_timeout_seconds * 1000, makeCtx });
+    const result = await scanEntry(entry, config, providers, {
+      timeoutMs: settings.company_timeout_seconds * 1000, makeCtx, experienceCache: experienceCache.get(entry.name),
+    });
     onResult?.(result);
     return result;
   }, { groupOf, groupLimits: settings.provider_limits ?? {} });

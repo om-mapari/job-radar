@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { writeFileAtomic } from './fsutil.mjs';
 
-export const COLUMNS = ['key', 'source', 'company', 'title', 'url', 'location', 'first_seen', 'last_seen', 'status', 'missed', 'miss_date', 'closed_at', 'origin', 'posted', 'matched_on', 'visa'];
+export const COLUMNS = ['key', 'source', 'company', 'title', 'url', 'location', 'first_seen', 'last_seen', 'status', 'missed', 'miss_date', 'closed_at', 'origin', 'posted', 'matched_on', 'visa', 'min_years'];
 
 const clean = (v) => String(v ?? '').replace(/[\t\r\n\u0000-\u001f]+/g, ' ').trim();
 
@@ -69,6 +69,7 @@ export function applyRun(rows, results, { today, baseline = false, closeAfterMis
         posted: job.posted || prev?.posted || '',
         matched_on: job.matchedOn ?? prev?.matched_on ?? '',
         visa: job.visa ?? prev?.visa ?? '',
+        min_years: String(job.minYears ?? (prev?.status === 'open' ? prev.min_years : '') ?? ''),
       };
       if (!prev) {
         byId.set(id, {

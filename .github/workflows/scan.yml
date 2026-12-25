@@ -33,6 +33,9 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Install Chromium for IBM details
+        run: npx playwright install --with-deps --only-shell chromium
+        continue-on-error: true
 
       # Keep going after a failed scan so the "Could not check" section still gets committed.
       - name: Scan

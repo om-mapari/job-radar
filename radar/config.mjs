@@ -23,7 +23,7 @@ const SETTING_RANGES = {
 
 /** Values accepted for an entry's transport key. Without the key, requests use the normal transport. */
 export const TRANSPORTS = ['curl', 'auto'];
-const TOP_LEVEL_KEYS = new Set(['title_filter', 'location_filter', 'tracked_companies', 'job_boards', 'settings']);
+const TOP_LEVEL_KEYS = new Set(['title_filter', 'location_filter', 'experience_filter', 'tracked_companies', 'job_boards', 'settings']);
 
 /** Parse portals.yml. Throws a readable error when the file is missing or malformed. */
 export function loadConfig(file) {
@@ -98,6 +98,20 @@ export function validateConfig(config, providers) {
 
   checkFilterBlock(config?.title_filter, 'title_filter', errors, { requirePositive: true });
   if (config?.title_filter === undefined) errors.push('title_filter is missing: add title_filter.positive with your keywords');
+
+  const experience = config?.experience_filter;
+  if (experience !== undefined) {
+    if (!experience || typeof experience !== 'object' || Array.isArray(experience)) {
+      errors.push('experience_filter must be a mapping');
+    } else {
+      if (!Number.isSafeInteger(experience.drop_at_or_above) || experience.drop_at_or_above < 1) {
+        errors.push('experience_filter.drop_at_or_above must be a positive whole number');
+      }
+      for (const key of Object.keys(experience)) {
+        if (key !== 'drop_at_or_above') warnings.push(`experience_filter.${key} is not recognised and is ignored`);
+      }
+    }
+  }
 
   const loc = config?.location_filter;
   if (loc !== undefined) {

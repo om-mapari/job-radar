@@ -4,6 +4,7 @@
 //   data/openings.csv  the same postings, one per row (GitHub shows it as a searchable table)
 // Every file holds dates but no times, so a run that finds nothing new changes only the date line.
 import { daysBetween } from './state.mjs';
+import { meetsExperienceCutoff } from './experience.mjs';
 
 const MD_SPECIAL = /[\\`*_[\]<>|~#]/g;
 
@@ -55,7 +56,7 @@ const byNewest = (a, b) => b.first_seen.localeCompare(a.first_seen) || byPostedD
 /** Rows and counts every renderer needs. */
 function viewOf(rows, results, info) {
   const enabled = new Set(info.enabledNames);
-  const visible = rows.filter((r) => enabled.has(r.source));
+  const visible = rows.filter((r) => enabled.has(r.source) && !meetsExperienceCutoff(r, info.experienceCutoff));
   const open = visible.filter((r) => r.status === 'open');
   const closed = visible.filter((r) => r.status === 'closed');
   const fresh = open.filter((r) => r.origin === 'scan' && daysBetween(r.first_seen, info.today) < info.newWindowDays).sort(byNewest);
@@ -93,6 +94,7 @@ export function renderReport(rows, results, info) {
     + `${baseline ? 'Baseline run: everything currently open was recorded as already seen. ' : ''}`
     + `${count(fresh.length, 'new posting')} in the last ${count(newWindowDays, 'day')}, ${count(open.length, 'posting')} open now._`, '');
   out.push('Every open posting: [all-open.md](all-open.md). Searchable table: [openings.csv](openings.csv).', '');
+  if (info.experienceCutoff) out.push(`Reports hide postings with a stated overall minimum of ${info.experienceCutoff} years or more. Postings with an unknown minimum stay visible.`, '');
   out.push('**Posted** is the date the job board gives (`-` when it gives none). **First seen** is the day this scanner first found the posting. '
     + '**Matched on** is the title keyword that let the posting in. '
     + '**Visa** is filled only for postings outside India, from keywords in the job description: `visa`, `relocation`, `remote-anywhere`, `remote`, '
@@ -109,7 +111,7 @@ export function renderReport(rows, results, info) {
   out.push('');
 
   out.push('## Companies', '');
-  out.push('**On board** is every posting the board listed. **Matching** is how many passed your title and location filters and are open now.', '');
+  out.push(`**On board** is every posting the board listed. **Matching** is how many passed your ${info.experienceCutoff ? 'title, location, and experience' : 'title and location'} filters and are open now.`, '');
   if (results.length === 0) out.push('_No companies were checked._');
   else {
     const openBy = tally(open);
@@ -200,10 +202,13 @@ export const CSV_COLUMNS = ['first_seen', 'posted', 'company', 'title', 'locatio
 export function renderCsv(rows, results, info) {
   const { open, fresh } = viewOf(rows, results, info);
   const freshIds = new Set(fresh.map((r) => `${r.source}\u0000${r.key}`));
-  const lines = [CSV_COLUMNS.join(',')];
+  const showYears = Boolean(info.experienceCutoff);
+  const lines = [[...CSV_COLUMNS, ...(showYears ? ['min_years'] : [])].join(',')];
   for (const r of [...open].sort(byNewest)) {
     const isNew = freshIds.has(`${r.source}\u0000${r.key}`) ? 'yes' : '';
-    lines.push([r.first_seen, r.posted, r.company, r.title, r.location, r.matched_on, r.visa, isNew, mdUrl(r.url) ? r.url : ''].map(csvCell).join(','));
+    const cells = [r.first_seen, r.posted, r.company, r.title, r.location, r.matched_on, r.visa, isNew, mdUrl(r.url) ? r.url : ''];
+    if (showYears) cells.push(/^\d+(?:\.\d+)?$/.test(r.min_years) ? r.min_years : '');
+    lines.push(cells.map(csvCell).join(','));
   }
   return `${lines.join('\n')}\n`;
 }

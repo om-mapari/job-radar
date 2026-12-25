@@ -9,6 +9,9 @@
 # location_filter (optional): allow / block lists matched against the posting's location.
 #   A posting with no location is kept. "allow" wins over "block".
 #
+# experience_filter (optional): one inclusive minimum-years cutoff for all reports.
+#   Postings with no clear overall requirement stay visible.
+#
 # tracked_companies: one entry per company.
 #   name         label shown in the report (required, unique)
 #   careers_url  the company's public careers page, used to pick the provider
@@ -33,7 +36,6 @@ title_filter:
         - "SRE"
         - "Infrastructure Engineer"
         - "Cloud Architect"
-        - "Solutions Architect"
         - "DevSecOps"
         - "MLOps"
         - "DataOps"
@@ -55,8 +57,6 @@ title_filter:
         - "Software Development Engineer"
         - "Software Developer"
         - "Developer"
-        - "Staff Engineer"
-        - "Principal Engineer"
         - "Senior Engineer"
         - "Lead Engineer"
         - "Tech Lead"
@@ -135,6 +135,127 @@ title_filter:
         - "Sales Executive"
         - "Regional Sales"
         - "Head of"
+        # Too senior for about 3.5 years of experience
+        - "Principal"
+        - "Distinguished"
+        - "Fellow"
+        - "Technical Leader"
+        - "Leader,"
+        - "Senior Lead"
+        - "Sr Lead"
+        - "Sr. Lead"
+        - "Staff Engineer"
+        - "Staff Software"
+        - "Staff SRE"
+        - "Staff Site"
+        - "Staff Platform"
+        - "Staff Backend"
+        - "Staff Full"
+        - "Staff Infrastructure"
+        - "Staff Cloud"
+        - "Staff DevSecOps"
+        - "Staff Data"
+        - "Staff AI"
+        - "Staff+"
+        - "Senior Staff"
+        - "Sr Staff"
+        - "Sr. Staff"
+        - "Manager"
+        # Experience written in the title: 6 or more years
+        - "6+"
+        - "7+"
+        - "8+"
+        - "9+"
+        - "10+"
+        - "12+"
+        - "15+"
+        - "7 +"
+        - "8 +"
+        - "10 +"
+        - "12 +"
+        - "6 to"
+        - "7 to"
+        - "8 to"
+        - "9 to"
+        - "10 to"
+        - "6-"
+        - "7-"
+        - "8-"
+        - "9-"
+        - "10-"
+        - "12-"
+        # Cleared or federal roles
+        - "TS/SCI"
+        - "Clearance"
+        - "Classified"
+        - "Federal"
+        # Domains and tech outside your stack, customer-facing architects, QA
+        - "Fusion"
+        - "Oracle Integration"
+        - "EPM"
+        - "CPQ"
+        - "JDE"
+        - "ABAP"
+        - "word:ERP"
+        - "Dynamics"
+        - "Power BI"
+        - "STIBO"
+        - "RPA"
+        - "Kernel"
+        - "BIOS"
+        - "Compiler"
+        - "Device Drivers"
+        - "Datapath"
+        - "Wi-Fi"
+        - "Wireless"
+        - "L2/L3"
+        - "Protocol"
+        - "SONiC"
+        - "Flash"
+        - "FA Files"
+        - "Network Developer"
+        - "Flutter"
+        - "word:Mobile"
+        - "macOS"
+        - "Windows"
+        - "C#"
+        - "Quantitative"
+        - "Brakes"
+        - "Braking"
+        - "Vehicle"
+        - "ADAS"
+        - "AUTOSAR"
+        - "Airbag"
+        - "Steering"
+        - "MATLAB"
+        - "EDC3"
+        - "EAD2"
+        - "HMI"
+        - "Electronic Control"
+        - "HW Developer"
+        - "Verification"
+        - "Precision Instrumentation"
+        - "Logic Equivalence"
+        - "SASE"
+        - "Smart Switch"
+        - "Low-Level"
+        - "GPU"
+        - "Supervisor"
+        - "word:Advisor"
+        - "in Test"
+        - "Engineer Test"
+        - "word:QA"
+        - "Quality Engineer"
+        - "Solutions Architect"
+        - "Solution Architect"
+        - "Applied AI Architect"
+        - "Software Architect"
+        - "Enterprise Architect"
+        - "Platform Architect"
+        - "5 to"
+        - "8 -"
+        - "word:IV"
+        - "Software Developer 4"
 
 location_filter:
     allow:
@@ -149,9 +270,7 @@ location_filter:
         - "Gurugram"
         - "Gurgaon"
         - "Noida"
-        - "Remote"
-        - "Remote India"
-        - "Hybrid"
+        - "IND"
     block:
         - "United States"
         - "United Kingdom"
@@ -162,6 +281,9 @@ location_filter:
         - "Singapore"
         - "Dubai"
         - "UAE"
+
+experience_filter:
+    drop_at_or_above: 5
 
 settings:
     concurrency: 12
@@ -235,6 +357,11 @@ tracked_companies:
       salary: "avg 46.2L total comp for 3-5 YOE (71 LeetCode posts, range 24-77L)"
       careers_url: "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch"
       notes: "Oracle Recruiting Cloud tenant eeho, site jobsearch, same board as careers.oracle.com. All 2875 read. Global board, location filter needed."
+      title_filter:
+          negative:
+              - "Systems Software Engineer"
+              - "Application Solution Developer"
+              - "Senior Python Developer"
     - name: "Booking Holdings"
       salary: "avg 55.0L total comp for 3-5 YOE (7 LeetCode posts, range 26-84L)"
       careers_url: "https://jobs.booking.com/booking/jobs"
@@ -264,6 +391,15 @@ tracked_companies:
       careers_url: "https://careers.cisco.com/global/en/search-results"
       provider: "phenom"
       notes: "Phenom careers.cisco.com, provider phenom. Global board ~1300 jobs; reads ~90% per run because paging shifts."
+      title_filter:
+          negative:
+              - "C++"
+              - "Routing"
+              - "Industrial IoT"
+              - "Optical"
+              - "BNG"
+              - "Product Security"
+              - "Cloud Security"
     - name: "CoinDCX"
       salary: "avg 35.0L total comp for 3-5 YOE (2 LeetCode posts, range 30-40L)"
       careers_url: "https://careers.coindcx.com/"
@@ -476,6 +612,10 @@ tracked_companies:
     - name: "Databricks"
       careers_url: "https://databricks.com/company/careers"
       api: "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
+      notes: "Most postings are customer-facing Solutions Architect roles, so those are blocked here."
+      title_filter:
+          negative:
+              - "Solutions Architect"
     - name: "Datadog"
       careers_url: "https://careers.datadoghq.com/all-jobs"
       api: "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
@@ -547,6 +687,41 @@ tracked_companies:
       max_pages: 200
       provider: "ibm"
       notes: "IBM search API. About 4900 postings need about 163 pages, so max_pages 200 reads all. Could add an ibm: categories filter to cut requests."
+      title_filter:
+          negative:
+              - "Azure Cloud"
+              - "Google Cloud"
+              - "Microsoft"
+              - "EAI"
+              - "Hybrid Cloud Manage"
+              - "Cloud Integration"
+              - "Open Source"
+              - "Java & Web"
+              - "Commerce"
+              - "IT Automation"
+              - "Z Security"
+              - "Contact Center"
+              - "Front End"
+              - "System i"
+              - "IT Service Management"
+              - "RDBMS"
+              - "Asset Management"
+              - "Industry Packages"
+              - "Real Estate"
+              - "IBM Integration"
+              - "AIX"
+              - "TXSeries"
+              - "Application Consultant"
+              - "Technical Architect"
+              - "Process Management"
+              - "Data Ingestion"
+              - "PeopleSoft"
+              - "Db2"
+              - "Test Automation"
+              - "Test Lead"
+              - "zDevOps"
+              - "Delivery Consultant"
+              - "Storage and Virtualization"
     - name: "InMobi"
       careers_url: "https://boards.greenhouse.io/inmobi"
       notes: "Greenhouse board inmobi, 63 postings read, 0 match currently."
@@ -608,6 +783,12 @@ tracked_companies:
       provider: "eightfold"
       eightfold_host: "careers.qualcomm.com"
       notes: "Eightfold on branded host careers.qualcomm.com. Needs company_timeout_seconds 300+. Default read caps at 2000 of 2072; max_pages 250 would cover all but is untested."
+      title_filter:
+          negative:
+              - "word:CAD"
+              - "Chipset"
+              - "CPU"
+              - "(B&I)"
     - name: "Rubrik"
       careers_url: "https://www.rubrik.com/company/careers"
       api: "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs"
@@ -747,7 +928,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Software Development Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Netskope"
@@ -767,8 +947,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
-              - "Principal Engineer"
               - "Software Development Engineer"
           negative:
               - "Sales"
@@ -789,7 +967,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Manager, Engineering"
           negative:
               - "Sales"
     - name: "HackerRank"
@@ -811,7 +988,6 @@ tracked_companies:
               - "AI Engineer"
               - "Research Engineer"
               - "Forward Deployed"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Samsara"
@@ -856,30 +1032,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Developer"
-              - "Engineering Manager"
-          negative:
-              - "Sales"
-    - name: "Barclays"
-      salary: "50.0L total comp for 3-5 YOE (1 LeetCode post)"
-      careers_url: "https://search.jobs.barclays/search-jobs"
-      provider: "radancy"
-      notes: "Radancy TalentBrew board. Needs explicit provider. 567 postings globally, mostly Pune and Bengaluru in India. Per-company filter adds Developer and Data Engineer titles."
-      title_filter:
-          positive:
-              - "Software Engineer"
-              - "Backend Engineer"
-              - "Full Stack Engineer"
-              - "DevOps"
-              - "SRE"
-              - "Site Reliability"
-              - "Platform Engineer"
-              - "Cloud Engineer"
-              - "Infrastructure Engineer"
-              - "AI Engineer"
-              - "Developer"
-              - "Staff Engineer"
-              - "Principal Engineer"
-              - "Tech Lead"
           negative:
               - "Sales"
     - name: "AMD"
@@ -943,7 +1095,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Manager Software Development"
           negative:
               - "Sales"
     - name: "Cerebras Systems"
@@ -1025,10 +1176,7 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
-              - "Principal Engineer"
               - "Software Development Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Bloomreach"
@@ -1106,9 +1254,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
-              - "Principal Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Smartsheet"
@@ -1130,8 +1275,6 @@ tracked_companies:
               - "AI Engineer"
               - "ML Ops Engineer"
               - "Machine Learning Operations"
-              - "Engineering Manager"
-              - "Staff Engineer"
           negative:
               - "Sales"
     - name: "Veeam Software"
@@ -1220,7 +1363,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Blink Health"
@@ -1240,7 +1382,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Coupang"
@@ -1260,7 +1401,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
           negative:
               - "Sales"
     - name: "Cyberhaven"
@@ -1303,7 +1443,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Apna"
@@ -1343,10 +1482,7 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Engineering Manager"
               - "Lead Engineer"
-              - "Staff"
-              - "Director of Engineering"
           negative:
               - "Sales"
     - name: "LG Ads"
@@ -1365,7 +1501,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
           negative:
               - "Sales"
     - name: "Glance"
@@ -1386,7 +1521,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "SDE"
-              - "Staff Engineer"
           negative:
               - "Sales"
     - name: "Albert Invent"
@@ -1405,8 +1539,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
-              - "Senior Staff"
           negative:
               - "Sales"
     - name: "DP World"
@@ -1466,7 +1598,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Front-End Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Bristol Myers Squibb"
@@ -1515,7 +1646,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Technical Architect"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Netgear"
@@ -1534,7 +1664,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Staff Engineer"
               - "Senior Engineer"
               - "SW Developer"
           negative:
@@ -1559,7 +1688,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "JioStar"
@@ -1581,7 +1709,6 @@ tracked_companies:
               - "AI Engineer"
               - "Software Development Engineer"
               - "SDE"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "OnlineSales.ai (Osmos)"
@@ -1647,7 +1774,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Software Development Engineer"
-              - "Principal Engineer"
               - "Production Engineer"
           negative:
               - "Sales"
@@ -1670,7 +1796,6 @@ tracked_companies:
               - "Member of Technical Staff"
               - "MTS"
               - "Site Reliability Engineering"
-              - "Engineering Manager"
           negative:
               - "Sales"
     - name: "Elastic"
@@ -1912,7 +2037,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Software Development Engineer"
-              - "Staff Devops Engineer"
           negative:
               - "Sales"
     - name: "Dell Technologies"
@@ -1931,7 +2055,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Software Principal Engineer"
               - "Software Senior Engineer"
               - "Systems Development Engineer"
           negative:
@@ -1952,7 +2075,6 @@ tracked_companies:
               - "Cloud Engineer"
               - "Infrastructure Engineer"
               - "AI Engineer"
-              - "Distinguished Engineer"
           negative:
               - "Sales"
     - name: "State Street"
@@ -2052,7 +2174,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Applied AI"
-              - "Solutions Architect"
           negative:
               - "Sales"
     - name: "OpenAI"
@@ -2075,7 +2196,6 @@ tracked_companies:
               - "AI Engineer"
               - "Software Development Engineer"
               - "SDE"
-              - "Staff Engineer"
               - "Machine Learning Operations Engineer"
               - "Performance Engineer"
               - "Deployment Engineer"
@@ -2136,7 +2256,6 @@ tracked_companies:
               - "Software Development Engineer"
               - "SDE"
               - "Forward Deployed Engineer"
-              - "Manager - Forward Deployed Engineer"
           negative:
               - "Sales"
     - name: "Innovaccer"
@@ -2155,7 +2274,6 @@ tracked_companies:
               - "Infrastructure Engineer"
               - "AI Engineer"
               - "Software Development Engineer"
-              - "Staff Engineer"
               - "Data Ops Engineer"
               - "Engineering"
           negative:
@@ -2196,7 +2314,6 @@ tracked_companies:
               - "AI Engineer"
               - "Developer"
               - "Quality Engineer"
-              - "Principal Developer"
           negative:
               - "Sales"
     - name: "Honeywell"
@@ -2220,6 +2337,7 @@ tracked_companies:
               - "Cloud Developer"
           negative:
               - "Sales"
+              - "SW Architect"
     - name: "Bosch"
       careers_url: "https://jobs.smartrecruiters.com/BoschGroup"
       max_pages: 60
@@ -2266,6 +2384,13 @@ tracked_companies:
               - "Solution Engineer"
           negative:
               - "Sales"
+              - "Solution Engineer"
+              - "Analytics Engineer"
+              - "TCMS"
+              - "COMOS"
+              - "Simcenter"
+              - "Questa"
+              - "Train"
     - name: "Red Hat"
       careers_url: "https://redhat.wd5.myworkdayjobs.com/Jobs"
       transport: curl
@@ -2273,6 +2398,9 @@ tracked_companies:
       notes: "Workday tenant redhat, site Jobs. With transport: curl the dry run reads 143 postings but 0 match the India and title filters. Left disabled."
     - name: "Cadence Design Systems"
       careers_url: "https://cadence.wd1.myworkdayjobs.com/External_Careers"
+      title_filter:
+          negative:
+              - "word:Lead"
       transport: curl
       notes: "Workday tenant cadence. Scanner gets Cloudflare 429, so transport: curl is needed. Dry run: 714 postings read, 33 match, about 107s."
     - name: "Applied Materials"
@@ -2328,10 +2456,14 @@ tracked_companies:
       enabled: false
       notes: "Workday tenant browserstack. With transport: curl the dry run reads 18 postings, 0 match. Left disabled."
     - name: "Evernorth"
+      enabled: false
       salary: "32.0L total comp for 3-5 YOE (1 LeetCode post)"
       careers_url: "https://cigna.wd5.myworkdayjobs.com/cignacareers"
       transport: curl
       notes: "Workday tenant cigna (Cigna and Evernorth). transport: curl needed (Cloudflare 429). Dry run: 542 postings read, 27 match, about 55s."
+      title_filter:
+          negative:
+              - "word:Analyst"
     - name: "Amgen"
       careers_url: "https://amgen.wd1.myworkdayjobs.com/Careers"
       transport: curl

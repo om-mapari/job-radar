@@ -6,6 +6,7 @@ import { scanAll } from './scanner.mjs';
 import { applyRun, loadState, saveState } from './state.mjs';
 import { renderAllOpen, renderCsv, renderReport } from './report.mjs';
 import { writeFileAtomic } from './fsutil.mjs';
+import { meetsExperienceCutoff } from './experience.mjs';
 
 /**
  * @param {object} o
@@ -35,6 +36,14 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
   const csvPath = path.join(dataDir, 'openings.csv');
 
   const previous = loadState(statePath);
+  const experienceCache = new Map();
+  if (config.experience_filter) {
+    for (const row of previous ?? []) {
+      if (row.status !== 'open' || !row.min_years) continue;
+      if (!experienceCache.has(row.source)) experienceCache.set(row.source, new Map());
+      experienceCache.get(row.source).set(row.key, row.min_years);
+    }
+  }
   let isBaseline = baseline;
   if (previous === null && !baseline) {
     isBaseline = true;
@@ -44,6 +53,7 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
   const results = await scanAll(config, providers, {
     only,
     makeCtx,
+    experienceCache,
     onResult: (r) => {
       const detail = r.status === 'ok'
         ? `${r.fetched} postings read, ${r.jobs.length} match${r.note ? ` (${r.note})` : ''}`
@@ -69,7 +79,12 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
     baseline: isBaseline,
     stats,
     enabledNames: enabledEntries(config).map((e) => e.name),
+    experienceCutoff: config.experience_filter?.drop_at_or_above,
   };
+  const enabled = new Set(info.enabledNames);
+  const openRows = rows.filter((row) => row.status === 'open' && enabled.has(row.source));
+  const experienceHidden = openRows.filter((row) => meetsExperienceCutoff(row, info.experienceCutoff)).length;
+  const visibleOpen = openRows.length - experienceHidden;
   const report = renderReport(rows, results, info);
   const allOpen = renderAllOpen(rows, results, info);
   const csv = renderCsv(rows, results, info);
@@ -82,5 +97,5 @@ export async function runScan({ config, providers, dataDir, dryRun = false, base
       if (!same) writeFileAtomic(file, text);
     }
   }
-  return { results, rows, stats, report, allOpen, csv, baseline: isBaseline, today, statePath, reportPath, allOpenPath, csvPath };
+  return { results, rows, stats, report, allOpen, csv, experienceHidden, visibleOpen, baseline: isBaseline, today, statePath, reportPath, allOpenPath, csvPath };
 }
